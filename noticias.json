@@ -1,7 +1,7 @@
 {
  "fuente": "Policía Nacional de Colombia",
  "url": "https://www.policia.gov.co/noticias",
- "descargado": "2026-11-29T19:24:18.534701Z",
+ "descargado": "2026-12-01T00:09:04.865646Z",
  "noticias": [
   {
    "id": "fortalecemos-memoria-historica-nuestros-policias-en-medellin",
@@ -10,6 +10,142 @@
    "publicado": "2026-11-29T15:51:54.000Z",
    "resumen": "En articulación con el Museo Casa de la Memoria de Medellín, la Policía Metropolitana del Valle de Aburrá, a través del Grupo Territorial para la…",
    "enlace": "https://www.policia.gov.co/noticia/fortalecemos-memoria-historica-nuestros-policias-en-medellin"
+  },
+  {
+   "id": "capturado-en-risaralda-hombre-que-transportaba-28000-detonadores-en-un-vehiculo-carga",
+   "titulo": "Capturado en Risaralda hombre que transportaba 28.000 detonadores en un vehículo de carga",
+   "lugar": "Santa Rosa de Cabal",
+   "publicado": "2026-11-28T22:49:22.000Z",
+   "resumen": "Mediante actividades de registro y control en los corredores viales, la Policía Nacional, a través de la Seccional de Tránsito y Transporte de…",
+   "enlace": "https://www.policia.gov.co/noticia/capturado-en-risaralda-hombre-que-transportaba-28000-detonadores-en-un-vehiculo-carga"
+  },
+  {
+   "id": "megaoperativos-bosur-dejan-importantes-resultados-contra-delincuencia-en-tunja-municipios",
+   "titulo": "Megaoperativos BOSUR dejan importantes resultados contra la delincuencia en Tunja y municipios de Boyacá",
+   "lugar": "Tunja",
+   "publicado": "2026-11-28T15:42:49.000Z",
+   "resumen": "En el marco de los megaoperativos BOSUR, la Policía Nacional, en coordinación con las autoridades político-administrativas y demás instituciones,…",
+   "enlace": "https://www.policia.gov.co/noticia/megaoperativos-bosur-dejan-importantes-resultados-contra-delincuencia-en-tunja-municipios"
+  },
+  {
+   "id": "villamaria-fortalece-seguridad-con-moderno-circuito-videovigilancia-e-inteligencia",
+   "titulo": "Villamaría fortalece la seguridad con moderno circuito de videovigilancia e inteligencia vehicular",
+   "lugar": "Manizales",
+   "publicado": "2026-11-28T13:24:35.000Z",
+   "resumen": "En el marco de las estrategias orientadas a fortalecer la seguridad y la convivencia ciudadana, el municipio de Villamaría cuenta con un moderno…",
+   "enlace": "https://www.policia.gov.co/noticia/villamaria-fortalece-seguridad-con-moderno-circuito-videovigilancia-e-inteligencia"
+  },
+  {
+   "id": "capturado-en-cerete-por-receptacion-recuperada-motocicleta-reportada-como-hurtada",
+   "titulo": "Capturado en Cereté por receptación y recuperada motocicleta reportada como hurtada",
+   "lugar": "Cereté",
+   "publicado": "2026-11-27T23:51:19.000Z",
+   "resumen": "En desarrollo de las estrategias de prevención, control y verificación de antecedentes a personas y vehículos, la Policía Nacional logró la…",
+   "enlace": "https://www.policia.gov.co/noticia/capturado-en-cerete-por-receptacion-recuperada-motocicleta-reportada-como-hurtada"
+  },
+  {
+   "id": "policia-nacional-acompano-gran-desfile-comparsas-las-fiestas-del-rio-monteria-2026",
+   "titulo": "Policía Nacional acompañó el gran desfile de comparsas de las Fiestas del Río Montería 2026",
+   "lugar": "Montería",
+   "publicado": "2026-11-27T21:54:53.000Z",
+   "resumen": "En el marco de las tradicionales Fiestas del Río Montería 2026, miles de ciudadanos y visitantes disfrutaron de una noche llena de alegría,…",
+   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-acompano-gran-desfile-comparsas-las-fiestas-del-rio-monteria-2026"
+  },
+  {
+   "id": "policia-fortalece-controles-acciones-preventivas-en-hoteles-agencias-viajes-monteria",
+   "titulo": "Policía fortalece controles y acciones preventivas en hoteles y agencias de viajes de Montería",
+   "lugar": "Montería",
+   "publicado": "2026-11-27T21:24:35.000Z",
+   "resumen": "La Policía Nacional, a través del Grupo de Protección al Turismo y Patrimonio Nacional, fortaleció las acciones de vigilancia, control y…",
+   "enlace": "https://www.policia.gov.co/noticia/policia-fortalece-controles-acciones-preventivas-en-hoteles-agencias-viajes-monteria"
+  },
+  {
+   "id": "capturado-hombre-21-anos-con-arma-fuego-en-barrio-samaria-en-monteria",
+   "titulo": "Capturado hombre de 21 años con arma de fuego en el barrio La Samaria, en Montería",
+   "lugar": "Montería",
+   "publicado": "2026-11-27T21:19:06.000Z",
+   "resumen": "En desarrollo de la ofensiva institucional contra los delitos que afectan la seguridad y la convivencia ciudadana, la Policía Nacional logró la…",
+   "enlace": "https://www.policia.gov.co/noticia/capturado-hombre-21-anos-con-arma-fuego-en-barrio-samaria-en-monteria"
+  },
+  {
+   "id": "policia-nacional-fortalece-acciones-prevencion-control-para-garantizar-una-navidad-segura",
+   "titulo": "Policía Nacional fortalece acciones de prevención y control para garantizar una Navidad segura en el Valle del Cauca",
+   "lugar": "Guadalajara de Buga",
+   "publicado": "2026-11-27T21:03:00.000Z",
+   "resumen": "Con el propósito de garantizar una temporada decembrina segura, tranquila y en sana convivencia, la Policía Nacional, en articulación con la…",
+   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-fortalece-acciones-prevencion-control-para-garantizar-una-navidad-segura"
+  },
+  {
+   "id": "jefatura-nacional-administracion-recursos-exalto-compromiso-trayectoria-servicio-sus",
+   "titulo": "Jefatura Nacional de Administración de Recursos exaltó el compromiso, la trayectoria y el servicio de sus integrantes",
+   "lugar": "Bogotá",
+   "publicado": "2026-11-27T20:02:41.000Z",
+   "resumen": "La Jefatura Nacional de Administración de Recursos conmemoró su labor institucional con una ceremonia especial, presidida por el señor Brigadier…",
+   "enlace": "https://www.policia.gov.co/noticia/jefatura-nacional-administracion-recursos-exalto-compromiso-trayectoria-servicio-sus"
+  },
+  {
+   "id": "policia-nacional-promueve-integracion-sana-convivencia-traves-del-deporte-en-puerto-narino",
+   "titulo": "Policía Nacional promueve la integración y la sana convivencia a través del deporte en Puerto Nariño",
+   "lugar": "Leticia",
+   "publicado": "2026-11-27T16:33:26.000Z",
+   "resumen": "En el municipio de Puerto Nariño, Amazonas, la Policía Nacional acompañó el desarrollo de un minicampeonato deportivo, realizado en articulación…",
+   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-promueve-integracion-sana-convivencia-traves-del-deporte-en-puerto-narino"
+  },
+  {
+   "id": "policia-nacional-promueve-bienestar-los-adultos-mayores-en-puerto-narino",
+   "titulo": "Policía Nacional promueve el bienestar de los adultos mayores en Puerto Nariño",
+   "lugar": "Leticia",
+   "publicado": "2026-11-27T16:27:47.000Z",
+   "resumen": "En el municipio de Puerto Nariño, Amazonas, la Policía Nacional, en articulación con la Fundación Actuemos, desarrolló una jornada de bienestar,…",
+   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-promueve-bienestar-los-adultos-mayores-en-puerto-narino"
+  },
+  {
+   "id": "capturado-en-quibdo-hombre-requerido-por-presunta-violencia-intrafamiliar",
+   "titulo": "Capturado en Quibdó hombre requerido por presunta violencia intrafamiliar",
+   "lugar": "Quibdó",
+   "publicado": "2026-11-27T15:46:22.000Z",
+   "resumen": "Los hechos se registraron sobre la vía principal del sector, donde los policías observaron a un hombre y procedieron a realizar un procedimiento…",
+   "enlace": "https://www.policia.gov.co/noticia/capturado-en-quibdo-hombre-requerido-por-presunta-violencia-intrafamiliar"
+  },
+  {
+   "id": "policia-captura-un-hombre-e-incauta-500-gramos-marihuana-en-cucuta",
+   "titulo": "Policía captura a un hombre e incauta 500 gramos de marihuana en Cúcuta",
+   "lugar": "Cúcuta",
+   "publicado": "2026-11-27T15:23:30.000Z",
+   "resumen": "En desarrollo del Bloque Operativo de Seguridad Urbana (BOSUR), la Policía Nacional, mediante actividades de registro, control y solicitud de…",
+   "enlace": "https://www.policia.gov.co/noticia/policia-captura-un-hombre-e-incauta-500-gramos-marihuana-en-cucuta"
+  },
+  {
+   "id": "policia-nacional-fortalece-sus-capacidades-tecnologicas-con-puesta-en-funcionamiento-del",
+   "titulo": "Policía Nacional fortalece sus capacidades tecnológicas con la puesta en funcionamiento del SIES en Valledupar",
+   "lugar": "Valledupar",
+   "publicado": "2026-11-27T15:21:09.000Z",
+   "resumen": "La Gobernación del Cesar, bajo el liderazgo de la gobernadora Elvia Milena Sanjuán Dávila, inauguró el Sistema Integrado de Emergencias y…",
+   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-fortalece-sus-capacidades-tecnologicas-con-puesta-en-funcionamiento-del"
+  },
+  {
+   "id": "policia-nacional-fortalece-acercamiento-con-lideres-comunitarios-en-quibdo",
+   "titulo": "Policía Nacional fortalece acercamiento con líderes comunitarios en Quibdó",
+   "lugar": "Quibdó",
+   "publicado": "2026-11-27T14:51:44.000Z",
+   "resumen": "En el marco de las estrategias de acercamiento ciudadano y fortalecimiento del trabajo articulado con las comunidades, la Policía Nacional realizó…",
+   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-fortalece-acercamiento-con-lideres-comunitarios-en-quibdo"
+  },
+  {
+   "id": "policia-captura-un-hombre-por-uso-documento-falso-en-vias-del-guaviare",
+   "titulo": "Policía captura a un hombre por uso de documento falso en vías del Guaviare",
+   "lugar": "San José del Guaviare",
+   "publicado": "2026-11-27T13:56:18.000Z",
+   "resumen": "En desarrollo de las actividades de prevención, registro y control orientadas a fortalecer la seguridad en los corredores viales del departamento…",
+   "enlace": "https://www.policia.gov.co/noticia/policia-captura-un-hombre-por-uso-documento-falso-en-vias-del-guaviare"
+  },
+  {
+   "id": "policia-nacional-incauta-marihuana-medicamentos-control-especial-en-armenia",
+   "titulo": "Policía Nacional incauta marihuana y medicamentos de control especial en Armenia",
+   "lugar": "Armenia",
+   "publicado": "2026-11-27T12:41:23.000Z",
+   "resumen": "En el marco de las acciones permanentes contra el tráfico local de estupefacientes y los delitos asociados, la Policía Nacional, a través de…",
+   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-incauta-marihuana-medicamentos-control-especial-en-armenia"
   },
   {
    "id": "policia-captura-tres-adultos-aprehende-una-adolescente-con-marihuana-en-terminal-neiva",
@@ -106,142 +242,6 @@
    "publicado": "2026-11-26T13:43:49.000Z",
    "resumen": "“Gracias al trabajo articulado entre la Policía y la Fiscalía General de la Nación, este año se han logrado 323 capturas por delitos relacionados…",
    "enlace": "https://www.policia.gov.co/noticia/prision-presunto-agresor-por-violencia-intrafamiliar-en-guadalajara-buga"
-  },
-  {
-   "id": "capturado-alias-jhojan-con-300-gramos-base-coca",
-   "titulo": "Capturado alias “jhojan” con 300 gramos de base de coca",
-   "lugar": "Manizales",
-   "publicado": "2026-11-26T01:14:59.000Z",
-   "resumen": "En desarrollo de la ofensiva permanente contra el multicrimen y el delito, la Policía Nacional en Manizales logró la captura en flagrancia de un…",
-   "enlace": "https://www.policia.gov.co/noticia/capturado-alias-jhojan-con-300-gramos-base-coca"
-  },
-  {
-   "id": "tres-capturados-en-operacion-contra-trafico-estupefacientes-en-manizales",
-   "titulo": "Tres capturados en operación contra el tráfico de estupefacientes en manizales",
-   "lugar": "Manizales",
-   "publicado": "2026-11-26T01:02:59.000Z",
-   "resumen": "En desarrollo de la ofensiva permanente contra el multicrimen y el delito , la Policía Nacional en Manizales logró la captura…",
-   "enlace": "https://www.policia.gov.co/noticia/tres-capturados-en-operacion-contra-trafico-estupefacientes-en-manizales"
-  },
-  {
-   "id": "desarticulado-grupo-delincuencial-los-empaquetadores-en-manizales",
-   "titulo": "Desarticulado el grupo delincuencial “Los Empaquetadores” en manizales",
-   "lugar": "Manizales",
-   "publicado": "2026-11-26T00:58:46.000Z",
-   "resumen": "En desarrollo de la ofensiva permanente contra el multicrimen y el delito, la Policía Nacional en Manizales logró la desarticulación del…",
-   "enlace": "https://www.policia.gov.co/noticia/desarticulado-grupo-delincuencial-los-empaquetadores-en-manizales"
-  },
-  {
-   "id": "le-cumplimos-colombia-protegimos-vida-0",
-   "titulo": "Le cumplimos a Colombia y protegimos la vida",
-   "lugar": "Manizales",
-   "publicado": "2026-11-26T00:56:17.000Z",
-   "resumen": "Luego de cerca de 18 horas de secuestro, la Policía Nacional de Colombia, en coordinación con las Fuerzas Militares, logró el rescate de las…",
-   "enlace": "https://www.policia.gov.co/noticia/le-cumplimos-colombia-protegimos-vida-0"
-  },
-  {
-   "id": "policia-nacional-esclarece-homicidio-jorge-cebra-en-manizales",
-   "titulo": "Policía Nacional esclarece homicidio de ‘Jorge Cebra’ en Manizales",
-   "lugar": "Manizales",
-   "publicado": "2026-11-26T00:49:58.000Z",
-   "resumen": "Gracias a un riguroso trabajo investigativo adelantado por la Unidad Básica de Investigación Criminal de la Seccional de Protección y Servicios…",
-   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-esclarece-homicidio-jorge-cebra-en-manizales"
-  },
-  {
-   "id": "controles-viales-continuan-afectando-economias-ilegales-en-choco",
-   "titulo": "Controles viales continúan afectando economías ilegales en el Chocó",
-   "lugar": "Unión Panamericana",
-   "publicado": "2026-11-25T21:53:02.000Z",
-   "resumen": "En desarrollo de actividades de registro, control y verificación realizadas por la Policía Nacional a través de Seccional de Tránsito y Transporte…",
-   "enlace": "https://www.policia.gov.co/noticia/controles-viales-continuan-afectando-economias-ilegales-en-choco"
-  },
-  {
-   "id": "policia-capturo-en-flagrancia-un-hombre-recuperando-dinero-elementos-hurtados-en-ipiales",
-   "titulo": "Policía capturó en flagrancia a un hombre, recuperando dinero y elementos hurtados en Ipiales.",
-   "lugar": "Pupiales",
-   "publicado": "2026-11-25T20:42:56.000Z",
-   "resumen": "La acción inmediata de los uniformados permitió recuperar varias pertenencias y poner a disposición de la justicia a un hombre señalado de un…",
-   "enlace": "https://www.policia.gov.co/noticia/policia-capturo-en-flagrancia-un-hombre-recuperando-dinero-elementos-hurtados-en-ipiales"
-  },
-  {
-   "id": "policia-capturo-dos-hombres-en-una-motocicleta-con-un-arma-fuego-en-neiva",
-   "titulo": "Policía capturó a dos hombres en una motocicleta con un arma de fuego en Neiva",
-   "lugar": "Neiva",
-   "publicado": "2026-11-25T20:25:45.000Z",
-   "resumen": "En desarrollo de actividades de patrullaje, prevención y control, la Policía Nacional en Neiva logró la captura en flagrancia de dos hombres de 19…",
-   "enlace": "https://www.policia.gov.co/noticia/policia-capturo-dos-hombres-en-una-motocicleta-con-un-arma-fuego-en-neiva"
-  },
-  {
-   "id": "plan-candado-permitio-capturar-en-flagrancia-presunto-homicida",
-   "titulo": "Plan candado permitió capturar en flagrancia a presunto homicida",
-   "lugar": "Palmira",
-   "publicado": "2026-11-25T19:19:03.000Z",
-   "resumen": "La oportuna reacción de las unidades de vigilancia de la Policía Nacional permitió la captura en flagrancia de un joven de 19 años, conocido como…",
-   "enlace": "https://www.policia.gov.co/noticia/plan-candado-permitio-capturar-en-flagrancia-presunto-homicida"
-  },
-  {
-   "id": "policia-nacional-capacito-31-ninos-ninas-villamaria-traves-del-programa-abre-tus-ojos",
-   "titulo": "La Policía Nacional capacitó a 31 niños y niñas de Villamaría a través del programa “Abre tus ojos\"",
-   "lugar": "Manizales",
-   "publicado": "2026-11-25T18:48:50.000Z",
-   "resumen": "Con el propósito de promover desde la infancia una cultura de respeto, tolerancia y sana convivencia, la Policía Nacional en Manizales, a…",
-   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-capacito-31-ninos-ninas-villamaria-traves-del-programa-abre-tus-ojos"
-  },
-  {
-   "id": "alejandro-capturado-por-orden-judicial-por-hurto-traves-medios-informaticos",
-   "titulo": "'Alejandro' capturado por orden judicial por hurto a través de medios informáticos",
-   "lugar": "Manizales",
-   "publicado": "2026-11-25T18:45:10.000Z",
-   "resumen": "En desarrollo de la ofensiva permanente contra el multicrimen y el delito, la Policía Nacional en Manizales, a través de la Seccional de…",
-   "enlace": "https://www.policia.gov.co/noticia/alejandro-capturado-por-orden-judicial-por-hurto-traves-medios-informaticos"
-  },
-  {
-   "id": "balance-del-fin-semana-en-manizales-villamaria-16",
-   "titulo": "Balance del fin de semana en Manizales y Villamaria",
-   "lugar": "Manizales",
-   "publicado": "2026-11-25T18:24:30.000Z",
-   "resumen": "En articulación con la alcaldía de Manizales y las autoridades locales, la Policía Nacional desplegó durante el fin de semana diferentes acciones…",
-   "enlace": "https://www.policia.gov.co/noticia/balance-del-fin-semana-en-manizales-villamaria-16"
-  },
-  {
-   "id": "policia-capturo-un-hombre-en-pio-xii-por-violencia-contra-servidor-publico",
-   "titulo": "Policía capturó a un hombre en Pío XII por violencia contra servidor público",
-   "lugar": "Manizales",
-   "publicado": "2026-11-25T18:18:48.000Z",
-   "resumen": "En el marco de las acciones permanentes para garantizar la seguridad y la convivencia ciudadana, la Policía Nacional en Manizales logró la captura…",
-   "enlace": "https://www.policia.gov.co/noticia/policia-capturo-un-hombre-en-pio-xii-por-violencia-contra-servidor-publico"
-  },
-  {
-   "id": "le-cumplimos-colombia-protegimos-vida",
-   "titulo": "¡Le cumplimos a Colombia y protegimos la vida!",
-   "lugar": "Cartagena",
-   "publicado": "2026-11-25T16:29:17.000Z",
-   "resumen": "En una operación de filigrana, comandos de la Policía Nacional rescataron sanas y salvas a las personas que permanecían secuestradas en un…",
-   "enlace": "https://www.policia.gov.co/noticia/le-cumplimos-colombia-protegimos-vida"
-  },
-  {
-   "id": "policia-realizo-jornada-ecologica-en-cerro-altagracia",
-   "titulo": "Policía realizó jornada ecológica en el cerro de Altagracia.",
-   "lugar": "Pereira",
-   "publicado": "2026-11-25T16:08:45.000Z",
-   "resumen": "En un espacio de encuentro con la comunidad y conexión con el medioambiente, integrantes del Grupo de Protección al Turismo y Patrimonio Nacional…",
-   "enlace": "https://www.policia.gov.co/noticia/policia-realizo-jornada-ecologica-en-cerro-altagracia"
-  },
-  {
-   "id": "en-mocoa-policia-nacional-acompana-jornada-sensibilizacion-compromiso-institucional",
-   "titulo": "En Mocoa la Policía Nacional acompaña jornada de sensibilización y compromiso institucional",
-   "lugar": "Mocoa",
-   "publicado": "2026-11-25T15:15:55.000Z",
-   "resumen": "La Policía Nacional en el departamento del Putumayo conmemoró el Día Internacional de la Eliminación de la Violencia Contra la Mujer…",
-   "enlace": "https://www.policia.gov.co/noticia/en-mocoa-policia-nacional-acompana-jornada-sensibilizacion-compromiso-institucional"
-  },
-  {
-   "id": "respuesta-oportuna-policia-permitio-captura-un-hombre-armado-en-quibdo",
-   "titulo": "Respuesta oportuna de la Policía permitió la captura de un hombre armado en Quibdó",
-   "lugar": "Quibdó",
-   "publicado": "2026-11-25T14:26:24.000Z",
-   "resumen": "La rápida reacción de los uniformados de la Policía Nacional permitió la captura de un hombre que intentó huir tras arrojar un revólver calibre 38…",
-   "enlace": "https://www.policia.gov.co/noticia/respuesta-oportuna-policia-permitio-captura-un-hombre-armado-en-quibdo"
   }
  ]
 }
