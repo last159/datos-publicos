@@ -1,8 +1,136 @@
 {
  "fuente": "Policía Nacional de Colombia",
  "url": "https://www.policia.gov.co/noticias",
- "descargado": "2026-12-01T00:09:04.865646Z",
+ "descargado": "2026-12-02T09:08:05.089133Z",
  "noticias": [
+  {
+   "id": "incautada-arma-traumatica-durante-diligencia-allanamiento-en-monteria",
+   "titulo": "Incautada arma traumática durante diligencia de allanamiento en Montería",
+   "lugar": "Montería",
+   "publicado": "2026-11-30T23:54:50.000Z",
+   "resumen": "La Policía Nacional en Montería, en articulación con la Fiscalía General de la Nación, continúa adelantando acciones contra las conductas…",
+   "enlace": "https://www.policia.gov.co/noticia/incautada-arma-traumatica-durante-diligencia-allanamiento-en-monteria"
+  },
+  {
+   "id": "397-jovenes-inician-su-formacion-como-futuros-patrulleros-policia-en-escuela-simon-bolivar",
+   "titulo": "397 jóvenes inician su formación como futuros patrulleros de Policía en la Escuela Simón Bolívar de Tuluá",
+   "lugar": "Tuluá",
+   "publicado": "2026-11-30T21:31:20.000Z",
+   "resumen": "La Escuela de Policía Simón Bolívar (ESBOL) recibió a 397 jóvenes, entre ellos 238 hombres y 159 mujeres, quienes comienzan oficialmente su…",
+   "enlace": "https://www.policia.gov.co/noticia/397-jovenes-inician-su-formacion-como-futuros-patrulleros-policia-en-escuela-simon-bolivar"
+  },
+  {
+   "id": "capturado-en-flagrancia-un-hombre-por-receptacion-recuperada-una-motocicleta-en-calima",
+   "titulo": "Capturado en flagrancia un hombre por receptación y recuperada una motocicleta en Calima El Darién",
+   "lugar": "Calima",
+   "publicado": "2026-11-30T20:39:08.000Z",
+   "resumen": "En desarrollo de las actividades de prevención, registro y control adelantadas por la Policía Nacional en este municipio, uniformados lograron la…",
+   "enlace": "https://www.policia.gov.co/noticia/capturado-en-flagrancia-un-hombre-por-receptacion-recuperada-una-motocicleta-en-calima"
+  },
+  {
+   "id": "capturada-mujer-que-transportaba-cerca-25-kilogramos-cocaina-impregnados-en-prendas-vestir",
+   "titulo": "Capturada mujer que transportaba cerca de 25 kilogramos de cocaína impregnados en prendas de vestir en el aeropuerto Alfonso Bonilla Aragón",
+   "lugar": "Palmira",
+   "publicado": "2026-11-30T20:37:21.000Z",
+   "resumen": "En desarrollo de los controles preventivos y de verificación de equipajes en el Aeropuerto Internacional Alfonso Bonilla Aragón, la Policía…",
+   "enlace": "https://www.policia.gov.co/noticia/capturada-mujer-que-transportaba-cerca-25-kilogramos-cocaina-impregnados-en-prendas-vestir"
+  },
+  {
+   "id": "capturado-hombre-senalado-causar-muerte-una-mujer-durante-una-discusion-en-union-valle-del",
+   "titulo": "Capturado hombre señalado de causar la muerte de una mujer durante una discusión en La Unión, Valle del Cauca",
+   "lugar": "Valle del Cauca",
+   "publicado": "2026-11-30T20:35:44.000Z",
+   "resumen": "En una oportuna reacción policial, uniformados lograron la captura de un hombre de 48 años, señalado como presunto responsable del homicidio de…",
+   "enlace": "https://www.policia.gov.co/noticia/capturado-hombre-senalado-causar-muerte-una-mujer-durante-una-discusion-en-union-valle-del"
+  },
+  {
+   "id": "capturadas-dos-personas-aprehendido-un-adolescente-por-porte-ilegal-armas-trafico",
+   "titulo": "Capturadas dos personas y aprehendido un adolescente por porte ilegal de armas y tráfico de estupefacientes en Florida, Valle",
+   "lugar": "Palmira",
+   "publicado": "2026-11-30T20:33:29.000Z",
+   "resumen": "En el marco de las acciones permanentes para fortalecer la seguridad y la convivencia ciudadana, uniformados del Grupo de Operaciones Especiales (…",
+   "enlace": "https://www.policia.gov.co/noticia/capturadas-dos-personas-aprehendido-un-adolescente-por-porte-ilegal-armas-trafico"
+  },
+  {
+   "id": "en-monteria-policia-nacional-capturo-un-hombre-por-presunto-trafico-estupefacientes",
+   "titulo": "En Montería, la Policía Nacional capturó a un hombre por presunto tráfico de estupefacientes",
+   "lugar": "Montería",
+   "publicado": "2026-11-30T17:02:33.000Z",
+   "resumen": "En desarrollo de las actividades de vigilancia y control, la Policía Nacional, a través de uniformados de la Estación de Policía Margen Izquierda…",
+   "enlace": "https://www.policia.gov.co/noticia/en-monteria-policia-nacional-capturo-un-hombre-por-presunto-trafico-estupefacientes"
+  },
+  {
+   "id": "policia-nacional-fortalece-estrategias-para-prevenir-explotacion-sexual-menores-en-entornos",
+   "titulo": "Policía Nacional fortalece estrategias para prevenir la explotación sexual de menores en entornos turísticos",
+   "lugar": "Antioquia",
+   "publicado": "2026-11-30T16:12:35.000Z",
+   "resumen": "Con el propósito de fortalecer la protección de niños, niñas y adolescentes en los destinos turísticos del país, la Policía Nacional participará…",
+   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-fortalece-estrategias-para-prevenir-explotacion-sexual-menores-en-entornos"
+  },
+  {
+   "id": "en-armenia-policia-nacional-incauto-mas-17-kilogramos-marihuana-en-operativo-control-en",
+   "titulo": "En Armenia, la Policía Nacional incautó más de 17 kilogramos de marihuana en operativo de control en la terminal de transportes",
+   "lugar": "Armenia",
+   "publicado": "2026-11-30T15:23:41.000Z",
+   "resumen": "En desarrollo de las estrategias de control y prevención adelantadas por la Policía Nacional en el departamento del Quindío, uniformados lograron…",
+   "enlace": "https://www.policia.gov.co/noticia/en-armenia-policia-nacional-incauto-mas-17-kilogramos-marihuana-en-operativo-control-en"
+  },
+  {
+   "id": "en-consaca-policia-nacional-promovio-carrera-25n-por-una-vida-libre-violencias-contra-las",
+   "titulo": "En Consacá, la Policía Nacional promovió la Carrera 25N por una vida libre de violencias contra las mujeres",
+   "lugar": "Consaca",
+   "publicado": "2026-11-30T14:05:39.000Z",
+   "resumen": "Con un mensaje de respeto, igualdad y rechazo a todas las formas de violencia contra las mujeres, el Departamento de Policía Nariño lideró en el…",
+   "enlace": "https://www.policia.gov.co/noticia/en-consaca-policia-nacional-promovio-carrera-25n-por-una-vida-libre-violencias-contra-las"
+  },
+  {
+   "id": "policia-nacional-fortalece-controles-en-centros-recreacionales-para-prevenir-accidentes-por",
+   "titulo": "Policía Nacional fortalece controles en centros recreacionales para prevenir accidentes por inmersión en Montería",
+   "lugar": "Montería",
+   "publicado": "2026-11-29T23:07:13.000Z",
+   "resumen": "En desarrollo de las estrategias institucionales orientadas a la prevención y protección de la vida, la Policía Nacional de Colombia, a través del…",
+   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-fortalece-controles-en-centros-recreacionales-para-prevenir-accidentes-por"
+  },
+  {
+   "id": "policia-nacional-captura-un-hombre-por-receptacion-recupera-motocicleta-hurtada-en-cerete",
+   "titulo": "Policía Nacional captura a un hombre por receptación y recupera motocicleta hurtada en Cereté",
+   "lugar": "Cereté",
+   "publicado": "2026-11-29T23:04:30.000Z",
+   "resumen": "En desarrollo de las estrategias institucionales orientadas a contrarrestar los delitos que afectan el patrimonio económico de los ciudadanos, la…",
+   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-captura-un-hombre-por-receptacion-recupera-motocicleta-hurtada-en-cerete"
+  },
+  {
+   "id": "policia-nacional-captura-alias-guapo-por-trafico-estupefacientes-en-monteria",
+   "titulo": "Policía Nacional captura a alias “El Guapo” por tráfico de estupefacientes en Montería",
+   "lugar": "Montería",
+   "publicado": "2026-11-29T22:55:42.000Z",
+   "resumen": "En desarrollo de las actividades de vigilancia y control para contrarrestar el tráfico de estupefacientes, la Policía Nacional de Colombia, a…",
+   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-captura-alias-guapo-por-trafico-estupefacientes-en-monteria"
+  },
+  {
+   "id": "policia-nacional-despliega-dispositivo-especial-seguridad-para-coronacion-reina-las-fiestas",
+   "titulo": "Policía Nacional despliega dispositivo especial de seguridad para la coronación de la reina de las Fiestas del Río 2026 en Montería",
+   "lugar": "Montería",
+   "publicado": "2026-11-29T22:53:38.000Z",
+   "resumen": "La Policía Nacional de Colombia, a través de la Policía Metropolitana San Jerónimo de Montería, adelanta un amplio despliegue de seguridad en la…",
+   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-despliega-dispositivo-especial-seguridad-para-coronacion-reina-las-fiestas"
+  },
+  {
+   "id": "dona-ana-un-corazon-generoso-que-no-conoce-cansancio-amar",
+   "titulo": "Doña Ana, un corazón generoso que no conoce el cansancio de amar",
+   "lugar": "Villanueva",
+   "publicado": "2026-11-29T21:19:53.000Z",
+   "resumen": "Hay corazones a los que el paso de los años no les ha marchitado la bondad. El de doña Ana Castro es uno de ellos.",
+   "enlace": "https://www.policia.gov.co/noticia/dona-ana-un-corazon-generoso-que-no-conoce-cansancio-amar"
+  },
+  {
+   "id": "policia-nacional-fortalece-controles-en-peajes-corredores-viales-neiva-mediante-plan",
+   "titulo": "Policía Nacional fortalece controles en peajes y corredores viales de Neiva mediante el Plan Cazador",
+   "lugar": "Neiva",
+   "publicado": "2026-11-29T16:44:13.000Z",
+   "resumen": "En desarrollo del Plan Cazador, la Policía Nacional de Colombia, a través del Grupo de Operaciones Especiales (GOES) de la Policía Metropolitana…",
+   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-fortalece-controles-en-peajes-corredores-viales-neiva-mediante-plan"
+  },
   {
    "id": "fortalecemos-memoria-historica-nuestros-policias-en-medellin",
    "titulo": "Fortalecemos la memoria histórica de nuestros policías en Medellín",
@@ -10,6 +138,14 @@
    "publicado": "2026-11-29T15:51:54.000Z",
    "resumen": "En articulación con el Museo Casa de la Memoria de Medellín, la Policía Metropolitana del Valle de Aburrá, a través del Grupo Territorial para la…",
    "enlace": "https://www.policia.gov.co/noticia/fortalecemos-memoria-historica-nuestros-policias-en-medellin"
+  },
+  {
+   "id": "policia-nacional-captura-por-orden-judicial-alias-niche-o-ni-presunto-integrante-del-clan",
+   "titulo": "Policía Nacional captura por orden judicial a alias “Niche” o “Ñi”, presunto integrante del Clan del Golfo en Montería",
+   "lugar": "Montería",
+   "publicado": "2026-11-29T00:12:10.000Z",
+   "resumen": "En desarrollo de la ofensiva institucional contra las estructuras multicrimen que afectan la seguridad y la convivencia ciudadana en el…",
+   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-captura-por-orden-judicial-alias-niche-o-ni-presunto-integrante-del-clan"
   },
   {
    "id": "capturado-en-risaralda-hombre-que-transportaba-28000-detonadores-en-un-vehiculo-carga",
@@ -106,142 +242,6 @@
    "publicado": "2026-11-27T15:46:22.000Z",
    "resumen": "Los hechos se registraron sobre la vía principal del sector, donde los policías observaron a un hombre y procedieron a realizar un procedimiento…",
    "enlace": "https://www.policia.gov.co/noticia/capturado-en-quibdo-hombre-requerido-por-presunta-violencia-intrafamiliar"
-  },
-  {
-   "id": "policia-captura-un-hombre-e-incauta-500-gramos-marihuana-en-cucuta",
-   "titulo": "Policía captura a un hombre e incauta 500 gramos de marihuana en Cúcuta",
-   "lugar": "Cúcuta",
-   "publicado": "2026-11-27T15:23:30.000Z",
-   "resumen": "En desarrollo del Bloque Operativo de Seguridad Urbana (BOSUR), la Policía Nacional, mediante actividades de registro, control y solicitud de…",
-   "enlace": "https://www.policia.gov.co/noticia/policia-captura-un-hombre-e-incauta-500-gramos-marihuana-en-cucuta"
-  },
-  {
-   "id": "policia-nacional-fortalece-sus-capacidades-tecnologicas-con-puesta-en-funcionamiento-del",
-   "titulo": "Policía Nacional fortalece sus capacidades tecnológicas con la puesta en funcionamiento del SIES en Valledupar",
-   "lugar": "Valledupar",
-   "publicado": "2026-11-27T15:21:09.000Z",
-   "resumen": "La Gobernación del Cesar, bajo el liderazgo de la gobernadora Elvia Milena Sanjuán Dávila, inauguró el Sistema Integrado de Emergencias y…",
-   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-fortalece-sus-capacidades-tecnologicas-con-puesta-en-funcionamiento-del"
-  },
-  {
-   "id": "policia-nacional-fortalece-acercamiento-con-lideres-comunitarios-en-quibdo",
-   "titulo": "Policía Nacional fortalece acercamiento con líderes comunitarios en Quibdó",
-   "lugar": "Quibdó",
-   "publicado": "2026-11-27T14:51:44.000Z",
-   "resumen": "En el marco de las estrategias de acercamiento ciudadano y fortalecimiento del trabajo articulado con las comunidades, la Policía Nacional realizó…",
-   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-fortalece-acercamiento-con-lideres-comunitarios-en-quibdo"
-  },
-  {
-   "id": "policia-captura-un-hombre-por-uso-documento-falso-en-vias-del-guaviare",
-   "titulo": "Policía captura a un hombre por uso de documento falso en vías del Guaviare",
-   "lugar": "San José del Guaviare",
-   "publicado": "2026-11-27T13:56:18.000Z",
-   "resumen": "En desarrollo de las actividades de prevención, registro y control orientadas a fortalecer la seguridad en los corredores viales del departamento…",
-   "enlace": "https://www.policia.gov.co/noticia/policia-captura-un-hombre-por-uso-documento-falso-en-vias-del-guaviare"
-  },
-  {
-   "id": "policia-nacional-incauta-marihuana-medicamentos-control-especial-en-armenia",
-   "titulo": "Policía Nacional incauta marihuana y medicamentos de control especial en Armenia",
-   "lugar": "Armenia",
-   "publicado": "2026-11-27T12:41:23.000Z",
-   "resumen": "En el marco de las acciones permanentes contra el tráfico local de estupefacientes y los delitos asociados, la Policía Nacional, a través de…",
-   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-incauta-marihuana-medicamentos-control-especial-en-armenia"
-  },
-  {
-   "id": "policia-captura-tres-adultos-aprehende-una-adolescente-con-marihuana-en-terminal-neiva",
-   "titulo": "Policía captura a tres adultos y aprehende a una adolescente con marihuana en terminal de Neiva",
-   "lugar": "Neiva",
-   "publicado": "2026-11-26T23:13:37.000Z",
-   "resumen": "En desarrollo del Plan Encomiendas, estrategia de la Policía Nacional orientada a fortalecer los controles sobre equipajes, paquetes y elementos…",
-   "enlace": "https://www.policia.gov.co/noticia/policia-captura-tres-adultos-aprehende-una-adolescente-con-marihuana-en-terminal-neiva"
-  },
-  {
-   "id": "policia-nacional-en-neiva-realiza-velaton-en-memoria-las-victimas-violencia-contra-las",
-   "titulo": "Policía Nacional en Neiva realiza velatón en memoria de las víctimas de violencia contra las mujeres",
-   "lugar": "Neiva",
-   "publicado": "2026-11-26T22:42:59.000Z",
-   "resumen": "En el marco de la conmemoración del 25 de noviembre, Día Internacional de la Eliminación de la Violencia contra la Mujer, la Policía Nacional en…",
-   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-en-neiva-realiza-velaton-en-memoria-las-victimas-violencia-contra-las"
-  },
-  {
-   "id": "capturado-alias-terry-por-presuntas-amenazas-contra-defensores-derechos-humanos-en",
-   "titulo": "Capturado alias “Terry” por presuntas amenazas contra defensores de derechos humanos en Barrancabermeja",
-   "lugar": "Barrancabermeja",
-   "publicado": "2026-11-26T22:07:28.000Z",
-   "resumen": "En desarrollo de las acciones investigativas y operativas para contrarrestar las amenazas contra líderes sociales y defensores de derechos humanos…",
-   "enlace": "https://www.policia.gov.co/noticia/capturado-alias-terry-por-presuntas-amenazas-contra-defensores-derechos-humanos-en"
-  },
-  {
-   "id": "operacion-perseo-dos-capturados-siete-motocicletas-recuperadas-25-hechos-delictivos",
-   "titulo": "Operación Perseo: dos capturados, siete motocicletas recuperadas y 25 hechos delictivos esclarecidos en Pereira y Dosquebradas",
-   "lugar": "Pereira",
-   "publicado": "2026-11-26T21:55:03.000Z",
-   "resumen": "Una presunta modalidad de hurto que combinaba engaños sentimentales, suministro de sustancias químicas y fraude bancario fue desarticulada por la…",
-   "enlace": "https://www.policia.gov.co/noticia/operacion-perseo-dos-capturados-siete-motocicletas-recuperadas-25-hechos-delictivos"
-  },
-  {
-   "id": "policia-metropolitana-pereira-reafirma-su-compromiso-con-proteccion-del-rio-otun",
-   "titulo": "Policía Metropolitana de Pereira reafirma su compromiso con la protección del río Otún",
-   "lugar": "Pereira",
-   "publicado": "2026-11-26T21:41:29.000Z",
-   "resumen": "El señor coronel Óscar Leonel Ochoa Sánchez, comandante de la Policía Metropolitana de Pereira, participó en el III Conversatorio Voces del Otún,…",
-   "enlace": "https://www.policia.gov.co/noticia/policia-metropolitana-pereira-reafirma-su-compromiso-con-proteccion-del-rio-otun"
-  },
-  {
-   "id": "capturado-en-acacias-por-presunta-agresion-con-arma-traumatica-un-uniformado",
-   "titulo": "Capturado en Acacías por presunta agresión con arma traumática a un uniformado",
-   "lugar": "Acacías",
-   "publicado": "2026-11-26T20:16:31.000Z",
-   "resumen": "La Policía Nacional, a través de uniformados de la Estación de Policía Acacías, capturó en flagrancia a un hombre señalado de presuntamente…",
-   "enlace": "https://www.policia.gov.co/noticia/capturado-en-acacias-por-presunta-agresion-con-arma-traumatica-un-uniformado"
-  },
-  {
-   "id": "lomo-caballo-carabineros-fortalecen-seguridad-en-campo-bolivarense",
-   "titulo": "A lomo de caballo, carabineros fortalecen la seguridad en el campo bolivarense",
-   "lugar": "Arjona",
-   "publicado": "2026-11-26T15:33:13.000Z",
-   "resumen": "Son los uniformados de la Seccional de Carabineros y Protección Ambiental, que recorren la geografía rural de Arjona, llevando seguridad y…",
-   "enlace": "https://www.policia.gov.co/noticia/lomo-caballo-carabineros-fortalecen-seguridad-en-campo-bolivarense"
-  },
-  {
-   "id": "dia-internacional-eliminacion-violencia-contra-mujer-25n",
-   "titulo": "Día Internacional de la Eliminación de la Violencia contra la Mujer '25N'",
-   "lugar": "Quibdó",
-   "publicado": "2026-11-26T14:50:43.000Z",
-   "resumen": "Gracias al trabajo articulado entre la Policía Nacional, la gobernación del Chocó y la alcaldía de Quibdó, la Patrulla Púrpura llegó a distintos…",
-   "enlace": "https://www.policia.gov.co/noticia/dia-internacional-eliminacion-violencia-contra-mujer-25n"
-  },
-  {
-   "id": "capturado-hombre-senalado-agredir-con-arma-cortopunzante-su-pareja-sentimental-una-mascota",
-   "titulo": "Capturado hombre señalado de agredir con arma cortopunzante a su pareja sentimental y a una mascota",
-   "lugar": "Pereira",
-   "publicado": "2026-11-26T14:42:46.000Z",
-   "resumen": "La captura por orden judicial se materializó en el sector Cuchilla de los Castro, en Cuba.",
-   "enlace": "https://www.policia.gov.co/noticia/capturado-hombre-senalado-agredir-con-arma-cortopunzante-su-pareja-sentimental-una-mascota"
-  },
-  {
-   "id": "pereira-no-es-refugio-delincuentes-expulsado-del-pais-ciudadano-extranjero",
-   "titulo": "Pereira no es refugio de delincuentes: expulsado del país ciudadano extranjero",
-   "lugar": "Pereira",
-   "publicado": "2026-11-26T14:26:47.000Z",
-   "resumen": "En un operativo articulado entre la Policía Nacional y Migración Colombia, fue expulsado del territorio nacional un ciudadano de nacionalidad…",
-   "enlace": "https://www.policia.gov.co/noticia/pereira-no-es-refugio-delincuentes-expulsado-del-pais-ciudadano-extranjero"
-  },
-  {
-   "id": "golpe-al-grupo-delincuencial-los-tatas",
-   "titulo": "Golpe al grupo delincuencial ‘Los Tatas’",
-   "lugar": "Pradera",
-   "publicado": "2026-11-26T13:45:41.000Z",
-   "resumen": "En desarrollo de las acciones investigativas y operativas contra el tráfico local de estupefacientes, la Policía Nacional logró la captura de tres…",
-   "enlace": "https://www.policia.gov.co/noticia/golpe-al-grupo-delincuencial-los-tatas"
-  },
-  {
-   "id": "prision-presunto-agresor-por-violencia-intrafamiliar-en-guadalajara-buga",
-   "titulo": "A prisión presunto agresor por violencia intrafamiliar en Guadalajara - Buga",
-   "lugar": "Guadalajara de Buga",
-   "publicado": "2026-11-26T13:43:49.000Z",
-   "resumen": "“Gracias al trabajo articulado entre la Policía y la Fiscalía General de la Nación, este año se han logrado 323 capturas por delitos relacionados…",
-   "enlace": "https://www.policia.gov.co/noticia/prision-presunto-agresor-por-violencia-intrafamiliar-en-guadalajara-buga"
   }
  ]
 }
