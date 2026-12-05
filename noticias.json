@@ -1,8 +1,16 @@
 {
  "fuente": "Policía Nacional de Colombia",
  "url": "https://www.policia.gov.co/noticias",
- "descargado": "2026-12-04T19:47:23.939098Z",
+ "descargado": "2026-12-05T04:27:50.820498Z",
  "noticias": [
+  {
+   "id": "trayectoria-que-trasciende-director-policia-asciende-al-maximo-grado-con-cuatro-nuevos",
+   "titulo": "Trayectoria que trasciende: el Director de la Policía asciende al máximo grado y con él cuatro nuevos señores Generales",
+   "lugar": "Bogotá",
+   "publicado": "2026-12-04T19:49:11.000Z",
+   "resumen": "En el Campo de Ceremonias de la Escuela de Cadetes de Policía” General Francisco de Paula Santander” el señor Presidente de la República, Doctor…",
+   "enlace": "https://www.policia.gov.co/noticia/trayectoria-que-trasciende-director-policia-asciende-al-maximo-grado-con-cuatro-nuevos"
+  },
   {
    "id": "acciones-control-vigilancia-permiten-retirar-estupefacientes-las-calles-armenia",
    "titulo": "Acciones de control y vigilancia permiten retirar estupefacientes de las calles de Armenia",
@@ -234,14 +242,6 @@
    "publicado": "2026-12-01T13:19:15.000Z",
    "resumen": "En el marco de las acciones contra el tráfico local de estupefacientes, la Policía Nacional, en coordinación con la Fiscalía General de la Nación…",
    "enlace": "https://www.policia.gov.co/noticia/policia-nacional-capturo-un-hombre-e-incauto-130-gramos-base-coca-en-armenia"
-  },
-  {
-   "id": "policia-nacional-afecto-30-bienes-avaluados-en-13000-millones-vinculados-las-finanzas-del",
-   "titulo": "Policía Nacional afectó 30 bienes avaluados en $13.000 millones vinculados a las finanzas del Clan del Golfo",
-   "lugar": "Bogotá",
-   "publicado": "2026-12-01T12:20:00.000Z",
-   "resumen": "En el marco de la ofensiva contra el narcotráfico y las rentas criminales, la Policía Nacional, a través de la Dirección de Investigación Criminal…",
-   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-afecto-30-bienes-avaluados-en-13000-millones-vinculados-las-finanzas-del"
   }
  ]
 }
