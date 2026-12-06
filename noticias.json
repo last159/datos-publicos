@@ -1,8 +1,48 @@
 {
  "fuente": "Policía Nacional de Colombia",
  "url": "https://www.policia.gov.co/noticias",
- "descargado": "2026-12-05T04:27:50.820498Z",
+ "descargado": "2026-12-06T04:01:09.986106Z",
  "noticias": [
+  {
+   "id": "policia-nacional-desarticula-grupo-delincuencial-familia-clan-en-bosconia-cesar",
+   "titulo": "Policía Nacional desarticula el grupo delincuencial ‘La Familia Clan’ en Bosconia, Cesar",
+   "lugar": "Bosconia",
+   "publicado": "2026-12-05T00:11:15.000Z",
+   "resumen": "En desarrollo de operaciones coordinadas entre la Policía Nacional, a través de la Seccional de Investigación Criminal y la Seccional de…",
+   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-desarticula-grupo-delincuencial-familia-clan-en-bosconia-cesar"
+  },
+  {
+   "id": "policia-nacional-recupera-elementos-hurtados-captura-un-hombre-por-receptacion-en-aguachica",
+   "titulo": "Policía Nacional recupera elementos hurtados y captura a un hombre por receptación en Aguachica",
+   "lugar": "Aguachica",
+   "publicado": "2026-12-04T23:51:35.000Z",
+   "resumen": "En desarrollo de las actividades de prevención, vigilancia y control, la Policía Nacional logró la captura en flagrancia de un hombre de 37 años…",
+   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-recupera-elementos-hurtados-captura-un-hombre-por-receptacion-en-aguachica"
+  },
+  {
+   "id": "policia-nacional-fortalece-las-competencias-sus-uniformados-en-enfoque-genero-atencion",
+   "titulo": "Policía Nacional fortalece las competencias de sus uniformados en enfoque de género y atención de violencias basadas en género",
+   "lugar": "Bogotá",
+   "publicado": "2026-12-04T23:43:21.000Z",
+   "resumen": "La capacitación permanente es fundamental para fortalecer las capacidades institucionales y garantizar un servicio de policía respetuoso de los…",
+   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-fortalece-las-competencias-sus-uniformados-en-enfoque-genero-atencion"
+  },
+  {
+   "id": "policia-nacional-despliega-plan-navidad-en-huila-para-proteger-vida-brindar-seguridad-las",
+   "titulo": "Policía Nacional despliega el Plan Navidad en el Huila para proteger la vida y brindar seguridad a las familias",
+   "lugar": "Neiva",
+   "publicado": "2026-12-04T23:05:33.000Z",
+   "resumen": "En el marco de la estrategia nacional «En Navidad, servir es estar presentes» , la Policía Nacional pone en marcha el Plan Navidad…",
+   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-despliega-plan-navidad-en-huila-para-proteger-vida-brindar-seguridad-las"
+  },
+  {
+   "id": "policia-metropolitana-monteria-despliega-todas-sus-capacidades-para-garantizar-una-navidad",
+   "titulo": "Policía Metropolitana de Montería despliega todas sus capacidades para garantizar una Navidad segura y en paz",
+   "lugar": "Montería",
+   "publicado": "2026-12-04T19:56:54.000Z",
+   "resumen": "Con el propósito de proteger la vida, fortalecer la seguridad ciudadana y garantizar la convivencia durante las festividades de Navidad, Año Nuevo…",
+   "enlace": "https://www.policia.gov.co/noticia/policia-metropolitana-monteria-despliega-todas-sus-capacidades-para-garantizar-una-navidad"
+  },
   {
    "id": "trayectoria-que-trasciende-director-policia-asciende-al-maximo-grado-con-cuatro-nuevos",
    "titulo": "Trayectoria que trasciende: el Director de la Policía asciende al máximo grado y con él cuatro nuevos señores Generales",
@@ -10,6 +50,22 @@
    "publicado": "2026-12-04T19:49:11.000Z",
    "resumen": "En el Campo de Ceremonias de la Escuela de Cadetes de Policía” General Francisco de Paula Santander” el señor Presidente de la República, Doctor…",
    "enlace": "https://www.policia.gov.co/noticia/trayectoria-que-trasciende-director-policia-asciende-al-maximo-grado-con-cuatro-nuevos"
+  },
+  {
+   "id": "policia-nacional-presenta-plan-integral-seguridad-convivencia-ciudadana-para-temporada",
+   "titulo": "Policía Nacional presenta el Plan Integral de Seguridad y Convivencia Ciudadana para la temporada decembrina en Guaviare",
+   "lugar": "San José del Guaviare",
+   "publicado": "2026-12-04T16:30:03.000Z",
+   "resumen": "En el parque principal La Constitución de San José del Guaviare, la Policía Nacional realizó el lanzamiento del Plan Integral de Seguridad…",
+   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-presenta-plan-integral-seguridad-convivencia-ciudadana-para-temporada"
+  },
+  {
+   "id": "policia-nacional-fortalece-seguridad-vial-en-guaviare-durante-temporada-decembrina",
+   "titulo": "Policía Nacional fortalece la seguridad vial en el Guaviare durante la temporada decembrina",
+   "lugar": "San José del Guaviare",
+   "publicado": "2026-12-04T16:09:27.000Z",
+   "resumen": "Con el propósito de proteger la vida y brindar seguridad y tranquilidad a quienes se movilizan por las vías del departamento durante la temporada…",
+   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-fortalece-seguridad-vial-en-guaviare-durante-temporada-decembrina"
   },
   {
    "id": "acciones-control-vigilancia-permiten-retirar-estupefacientes-las-calles-armenia",
@@ -82,6 +138,14 @@
    "publicado": "2026-12-04T13:19:01.000Z",
    "resumen": "Gracias a la oportuna denuncia de la ciudadanía y a la rápida reacción de la Policía Nacional, fue posible recuperar varios elementos hurtados de…",
    "enlace": "https://www.policia.gov.co/noticia/oportuna-reaccion-policial-apoyo-ciudadano-permiten-recuperar-elementos-hurtados-en"
+  },
+  {
+   "id": "policia-nacional-incauta-tres-densimetros-nucleares-con-material-radiactivo-en-bogota",
+   "titulo": "Policía Nacional incauta tres densímetros nucleares con material radiactivo en Bogotá",
+   "lugar": "Bogotá",
+   "publicado": "2026-12-04T12:50:00.000Z",
+   "resumen": "En desarrollo de las acciones contra las conductas que atentan contra la seguridad pública y de los controles sobre materiales peligrosos, la…",
+   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-incauta-tres-densimetros-nucleares-con-material-radiactivo-en-bogota"
   },
   {
    "id": "policia-nacional-incauto-tres-toneladas-cocaina-en-guajira-afecto-las-finanzas-del-clan-del",
@@ -178,70 +242,6 @@
    "publicado": "2026-12-01T23:18:46.000Z",
    "resumen": "Con el propósito de prevenir el consumo de sustancias psicoactivas desde edades tempranas y brindar herramientas para la toma de decisiones…",
    "enlace": "https://www.policia.gov.co/noticia/policia-nacional-fortalece-prevencion-del-consumo-drogas-en-estudiantes-monteria"
-  },
-  {
-   "id": "policia-nacional-recupero-en-monteria-motocicleta-hurtada-en-sincelejo-capturo-un-hombre",
-   "titulo": "Policía Nacional recuperó en Montería motocicleta hurtada en Sincelejo y capturó a un hombre por receptación",
-   "lugar": "Montería",
-   "publicado": "2026-12-01T23:15:38.000Z",
-   "resumen": "La Policía Nacional capturó a un hombre por el delito de receptación durante actividades de patrullaje y control, luego de establecer que la…",
-   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-recupero-en-monteria-motocicleta-hurtada-en-sincelejo-capturo-un-hombre"
-  },
-  {
-   "id": "policia-nacional-fortalece-dialogo-comunitario-para-atender-necesidades-seguridad-en-sur",
-   "titulo": "Policía Nacional fortalece el diálogo comunitario para atender necesidades de seguridad en el sur de Montería",
-   "lugar": "Montería",
-   "publicado": "2026-12-01T23:11:57.000Z",
-   "resumen": "Con el propósito de fortalecer los canales de comunicación entre la ciudadanía y las autoridades, la Policía Nacional, a través del Grupo de…",
-   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-fortalece-dialogo-comunitario-para-atender-necesidades-seguridad-en-sur"
-  },
-  {
-   "id": "policia-nacional-fortalece-campana-para-prevenir-uso-polvora-proteger-los-animales-en",
-   "titulo": "Policía Nacional fortalece campaña para prevenir el uso de pólvora y proteger a los animales en Montería",
-   "lugar": "Montería",
-   "publicado": "2026-12-01T23:06:47.000Z",
-   "resumen": "La Policía Nacional de Colombia, a través de la Seccional de Carabineros y Protección Ambiental de la Policía Metropolitana de San Jerónimo de…",
-   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-fortalece-campana-para-prevenir-uso-polvora-proteger-los-animales-en"
-  },
-  {
-   "id": "policia-nacional-capturo-por-orden-judicial-un-hombre-por-acto-sexual-violento-en-monteria",
-   "titulo": "Policía Nacional capturó por orden judicial a un hombre por acto sexual violento en Montería",
-   "lugar": "Montería",
-   "publicado": "2026-12-01T23:04:39.000Z",
-   "resumen": "En desarrollo de las acciones institucionales orientadas a garantizar el acceso a la justicia y la protección de los derechos de las víctimas, la…",
-   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-capturo-por-orden-judicial-un-hombre-por-acto-sexual-violento-en-monteria"
-  },
-  {
-   "id": "policia-nacional-capturo-un-hombre-por-hurto-recupero-30-latas-atun",
-   "titulo": "Policía Nacional capturó a un hombre por hurto y recuperó 30 latas de atún",
-   "lugar": "Montería",
-   "publicado": "2026-12-01T23:00:36.000Z",
-   "resumen": "La Policía Nacional capturó en flagrancia a un hombre de 23 años, señalado de cometer un hurto en un establecimiento comercial del barrio El Edén…",
-   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-capturo-un-hombre-por-hurto-recupero-30-latas-atun"
-  },
-  {
-   "id": "policia-nacional-lanzo-en-choco-plan-navidad-2026-ano-nuevo-2027",
-   "titulo": "Policía Nacional lanzó en Chocó el Plan Navidad 2026 - Año Nuevo 2027",
-   "lugar": "Quibdó",
-   "publicado": "2026-12-01T22:00:24.000Z",
-   "resumen": "Bajo el lema “En Navidad, servir es estar presentes”, la Policía Nacional lanzó en el Malecón de Quibdó su estrategia integral de seguridad para…",
-   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-lanzo-en-choco-plan-navidad-2026-ano-nuevo-2027"
-  },
-  {
-   "id": "teniente-coronel-frank-buitrago-gonzalez-asumio-mando-del-departamento-policia-choco",
-   "titulo": "Teniente coronel Frank Buitrago González asumió el mando del Departamento de Policía Chocó",
-   "lugar": "Quibdó",
-   "publicado": "2026-12-01T21:52:05.000Z",
-   "resumen": "En una solemne ceremonia realizada en el Malecón de Quibdó, la Policía Nacional llevó a cabo la transmisión de mando del Departamento de Policía…",
-   "enlace": "https://www.policia.gov.co/noticia/teniente-coronel-frank-buitrago-gonzalez-asumio-mando-del-departamento-policia-choco"
-  },
-  {
-   "id": "policia-nacional-capturo-un-hombre-e-incauto-130-gramos-base-coca-en-armenia",
-   "titulo": "Policía Nacional capturó a un hombre e incautó 130 gramos de base de coca en Armenia",
-   "lugar": "Armenia",
-   "publicado": "2026-12-01T13:19:15.000Z",
-   "resumen": "En el marco de las acciones contra el tráfico local de estupefacientes, la Policía Nacional, en coordinación con la Fiscalía General de la Nación…",
-   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-capturo-un-hombre-e-incauto-130-gramos-base-coca-en-armenia"
   }
  ]
 }
