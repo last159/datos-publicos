@@ -1,8 +1,152 @@
 {
  "fuente": "Policía Nacional de Colombia",
  "url": "https://www.policia.gov.co/noticias",
- "descargado": "2026-12-06T04:01:09.986106Z",
+ "descargado": "2026-12-08T01:32:41.578735Z",
  "noticias": [
+  {
+   "id": "policia-acompana-las-familias-para-vivir-una-noche-velitas-segura-en-manizales-villamaria",
+   "titulo": "Policía acompaña a las familias para vivir una Noche de Velitas segura en Manizales y Villamaría",
+   "lugar": "Manizales",
+   "publicado": "2026-12-07T19:50:23.000Z",
+   "resumen": "En el marco de la celebración del Día de las Velitas, la Policía Metropolitana de Manizales fortalece su presencia y acompañamiento en Manizales y…",
+   "enlace": "https://www.policia.gov.co/noticia/policia-acompana-las-familias-para-vivir-una-noche-velitas-segura-en-manizales-villamaria"
+  },
+  {
+   "id": "controles-policiales-permiten-ubicar-en-armenia-condenado-por-violencia-intrafamiliar",
+   "titulo": "Controles policiales permiten ubicar en Armenia a condenado por violencia intrafamiliar",
+   "lugar": "Armenia",
+   "publicado": "2026-12-07T16:38:10.000Z",
+   "resumen": "Las actividades permanentes de control y verificación de antecedentes que adelanta la Policía Nacional permitieron ubicar y capturar en el centro…",
+   "enlace": "https://www.policia.gov.co/noticia/controles-policiales-permiten-ubicar-en-armenia-condenado-por-violencia-intrafamiliar"
+  },
+  {
+   "id": "gaula-afecta-liderazgo-dos-estructuras-delincuenciales-en-villa-hermosa",
+   "titulo": "GAULA afecta el liderazgo de dos estructuras delincuenciales en Villa Hermosa",
+   "lugar": "Medellín",
+   "publicado": "2026-12-07T00:10:08.000Z",
+   "resumen": "La Policía Nacional, a través del Grupo de Acción Unificada por la Libertad Personal (GAULA), en coordinación con la Fiscalía General de la Nación…",
+   "enlace": "https://www.policia.gov.co/noticia/gaula-afecta-liderazgo-dos-estructuras-delincuenciales-en-villa-hermosa"
+  },
+  {
+   "id": "inteligencia-policial-permitio-ubicar-capturar-alias-arroz-en-norte-santander",
+   "titulo": "Inteligencia policial permitió ubicar y capturar a alias “Arroz” en Norte de Santander",
+   "lugar": "Medellín",
+   "publicado": "2026-12-06T23:33:54.000Z",
+   "resumen": "Mediante labores especializadas de inteligencia y seguimiento, la Policía Nacional ubicó y capturó en Norte de Santander a alias “Arroz”, también…",
+   "enlace": "https://www.policia.gov.co/noticia/inteligencia-policial-permitio-ubicar-capturar-alias-arroz-en-norte-santander"
+  },
+  {
+   "id": "operacion-del-gaula-frena-modalidad-falsa-encomienda-protege-patrimonio-ciudadano",
+   "titulo": "Operación del GAULA frena modalidad de “falsa encomienda” y protege el patrimonio ciudadano",
+   "lugar": "Manizales",
+   "publicado": "2026-12-06T19:17:22.000Z",
+   "resumen": "La capacidad investigativa del GAULA de la Policía Nacional permitió afectar la estructura delincuencial denominada “Los Extranjeros”,…",
+   "enlace": "https://www.policia.gov.co/noticia/operacion-del-gaula-frena-modalidad-falsa-encomienda-protege-patrimonio-ciudadano"
+  },
+  {
+   "id": "operacion-los-andes-fortalece-seguridad-en-bajo-andes-bajo-cervantes",
+   "titulo": "Operación “Los Andes” fortalece la seguridad en Bajo Andes y Bajo Cervantes",
+   "lugar": "Manizales",
+   "publicado": "2026-12-06T16:57:00.000Z",
+   "resumen": "La Policía Nacional, a través de la Seccional de Investigación Criminal (SIJIN), en articulación con la Fiscalía General de la Nación, la Alcaldía…",
+   "enlace": "https://www.policia.gov.co/noticia/operacion-los-andes-fortalece-seguridad-en-bajo-andes-bajo-cervantes"
+  },
+  {
+   "id": "diez-puntos-expendio-fueron-afectados-con-operacion-villa-en-villamaria",
+   "titulo": "Diez puntos de expendio fueron afectados con la operación “La Villa” en Villamaría",
+   "lugar": "Manizales",
+   "publicado": "2026-12-06T16:46:39.000Z",
+   "resumen": "Un trabajo investigativo y operativo de la Policía Nacional permitió afectar 10 puntos fijos de expendio de estupefacientes y retirar de…",
+   "enlace": "https://www.policia.gov.co/noticia/diez-puntos-expendio-fueron-afectados-con-operacion-villa-en-villamaria"
+  },
+  {
+   "id": "controles-policiales-permiten-retirar-circulacion-17-dosis-presunta-cocaina-en-cerete",
+   "titulo": "Controles policiales permiten retirar de circulación 17 dosis de presunta cocaína en Cereté",
+   "lugar": "Montería",
+   "publicado": "2026-12-06T15:46:11.000Z",
+   "resumen": "Las acciones permanentes de prevención y control que adelanta la Policía Nacional en Cereté permitieron retirar de circulación 17 bolsas con una…",
+   "enlace": "https://www.policia.gov.co/noticia/controles-policiales-permiten-retirar-circulacion-17-dosis-presunta-cocaina-en-cerete"
+  },
+  {
+   "id": "plan-avispa-refuerza-presencia-policial-prevencion-en-norte-monteria",
+   "titulo": "Plan Avispa refuerza la presencia policial y la prevención en el norte de Montería",
+   "lugar": "Montería",
+   "publicado": "2026-12-06T15:33:36.000Z",
+   "resumen": "La Policía Nacional fortalece su presencia en las calles del norte de Montería mediante el Plan Avispa, una estrategia que despliega patrullajes y…",
+   "enlace": "https://www.policia.gov.co/noticia/plan-avispa-refuerza-presencia-policial-prevencion-en-norte-monteria"
+  },
+  {
+   "id": "presencia-institucional-fortalece-seguridad-confianza-las-comunidades-en-uraba",
+   "titulo": "Presencia institucional fortalece la seguridad y la confianza de las comunidades en Urabá",
+   "lugar": "Dabeiba",
+   "publicado": "2026-12-05T23:37:14.000Z",
+   "resumen": "Con el propósito de fortalecer la seguridad ciudadana y acompañar a las comunidades durante la temporada decembrina, la Policía Nacional, a través…",
+   "enlace": "https://www.policia.gov.co/noticia/presencia-institucional-fortalece-seguridad-confianza-las-comunidades-en-uraba"
+  },
+  {
+   "id": "siete-capturas-permiten-esclarecer-12-hurtos-fortalecen-seguridad-en-uraba",
+   "titulo": "Siete capturas permiten esclarecer 12 hurtos y fortalecen la seguridad en Urabá",
+   "lugar": "Apartadó",
+   "publicado": "2026-12-05T22:59:53.000Z",
+   "resumen": "La Policía Nacional, a través del Departamento de Policía Urabá, logró la desarticulación del Grupo de Delincuencia Común Organizado (GDCO)…",
+   "enlace": "https://www.policia.gov.co/noticia/siete-capturas-permiten-esclarecer-12-hurtos-fortalecen-seguridad-en-uraba"
+  },
+  {
+   "id": "controles-policiales-evitan-circulacion-20-dosis-presunta-base-coca-en-cerete",
+   "titulo": "Controles policiales evitan la circulación de 20 dosis de presunta base de coca en Cereté",
+   "lugar": "Montería",
+   "publicado": "2026-12-05T20:11:06.000Z",
+   "resumen": "Las acciones permanentes de prevención y control que adelanta la Policía Nacional en Cereté permitieron retirar de circulación 20 papeletas con…",
+   "enlace": "https://www.policia.gov.co/noticia/controles-policiales-evitan-circulacion-20-dosis-presunta-base-coca-en-cerete"
+  },
+  {
+   "id": "mas-cuatro-toneladas-cocaina-fueron-interceptadas-mediante-operacion-internacional-liderada",
+   "titulo": "Más de cuatro toneladas de cocaína fueron interceptadas mediante operación internacional liderada desde Cartagena",
+   "lugar": "Cartagena",
+   "publicado": "2026-12-05T17:04:59.000Z",
+   "resumen": "La Policía Nacional de Colombia, a través de la Dirección de Antinarcóticos, en el marco de la Estrategia Esmeralda, desarrolló la Operación “…",
+   "enlace": "https://www.policia.gov.co/noticia/mas-cuatro-toneladas-cocaina-fueron-interceptadas-mediante-operacion-internacional-liderada"
+  },
+  {
+   "id": "policia-nacional-despide-marana-heroe-canino-que-acompano-los-comandos-jungla-en-lucha",
+   "titulo": "La Policía Nacional despide a “Maraña”, el héroe canino que acompañó a los comandos Jungla en la lucha contra el narcotráfico",
+   "lugar": "Cundinamarca",
+   "publicado": "2026-12-05T16:12:58.000Z",
+   "resumen": "La Policía Nacional de Colombia, a través de la Dirección de Antinarcóticos, rinde homenaje a “Maraña”, el canino criollo que durante casi 17 años…",
+   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-despide-marana-heroe-canino-que-acompano-los-comandos-jungla-en-lucha"
+  },
+  {
+   "id": "policia-recupero-motocicleta-hurtada-protegio-patrimonio-un-ciudadano-en-cerete",
+   "titulo": "Policía recuperó motocicleta hurtada y protegió el patrimonio de un ciudadano en Cereté",
+   "lugar": "Montería",
+   "publicado": "2026-12-05T14:55:22.000Z",
+   "resumen": "La rápida reacción de la Policía Nacional, apoyada en la denuncia ciudadana y el sistema de geolocalización GPS, permitió recuperar una…",
+   "enlace": "https://www.policia.gov.co/noticia/policia-recupero-motocicleta-hurtada-protegio-patrimonio-un-ciudadano-en-cerete"
+  },
+  {
+   "id": "en-minutos-policia-recupera-motocicleta-hurtada-protege-patrimonio-una-familia-en-neiva",
+   "titulo": "En minutos, Policía recupera motocicleta hurtada y protege el patrimonio de una familia en Neiva",
+   "lugar": "Neiva",
+   "publicado": "2026-12-05T14:09:49.000Z",
+   "resumen": "En desarrollo del Plan Cazador, la Policía Nacional logró la captura en flagrancia de un hombre de 30 años por su presunta participación en un…",
+   "enlace": "https://www.policia.gov.co/noticia/en-minutos-policia-recupera-motocicleta-hurtada-protege-patrimonio-una-familia-en-neiva"
+  },
+  {
+   "id": "mas-seguridad-acompanamiento-para-las-familias-que-disfrutan-temporada-decembrina-en-neiva",
+   "titulo": "Más seguridad y acompañamiento para las familias que disfrutan la temporada decembrina en Neiva",
+   "lugar": "Neiva",
+   "publicado": "2026-12-05T13:29:41.000Z",
+   "resumen": "En el marco del Plan “En Navidad Servir es Estar Presentes”, la Policía Nacional dispuso un componente especial de uniformados en los diferentes…",
+   "enlace": "https://www.policia.gov.co/noticia/mas-seguridad-acompanamiento-para-las-familias-que-disfrutan-temporada-decembrina-en-neiva"
+  },
+  {
+   "id": "plan-avispa-fortalece-presencia-policial-prevencion-en-sectores-estrategicos-monteria",
+   "titulo": "Plan Avispa fortalece la presencia policial y la prevención en sectores estratégicos de Montería",
+   "lugar": "Montería",
+   "publicado": "2026-12-05T13:04:51.000Z",
+   "resumen": "La Policía Metropolitana de Montería fortalece las acciones de prevención y seguridad ciudadana mediante el Plan Avispa, una estrategia que…",
+   "enlace": "https://www.policia.gov.co/noticia/plan-avispa-fortalece-presencia-policial-prevencion-en-sectores-estrategicos-monteria"
+  },
   {
    "id": "policia-nacional-desarticula-grupo-delincuencial-familia-clan-en-bosconia-cesar",
    "titulo": "Policía Nacional desarticula el grupo delincuencial ‘La Familia Clan’ en Bosconia, Cesar",
@@ -98,150 +242,6 @@
    "publicado": "2026-12-04T13:56:49.000Z",
    "resumen": "En el marco de las acciones orientadas a fortalecer la seguridad vial y el cumplimiento de la normatividad vigente, uniformados de la Seccional de…",
    "enlace": "https://www.policia.gov.co/noticia/seccional-transito-transporte-fortalece-los-controles-en-las-vias-cordoba-con-captura-por"
-  },
-  {
-   "id": "475-nuevos-graduados-fortalecen-las-capacidades-seguridad-vial-en-colombia",
-   "titulo": "475 nuevos graduados fortalecen las capacidades de seguridad vial en Colombia",
-   "lugar": "Tunja",
-   "publicado": "2026-12-04T13:56:21.000Z",
-   "resumen": "En un ambiente de orgullo, satisfacción y compromiso institucional, la Sede Universitaria Escuela de Seguridad Vial (ESEVI) realizó la ceremonia…",
-   "enlace": "https://www.policia.gov.co/noticia/475-nuevos-graduados-fortalecen-las-capacidades-seguridad-vial-en-colombia"
-  },
-  {
-   "id": "policia-nacional-acompana-espacio-participacion-ciudadana-para-acercar-justicia-los",
-   "titulo": "Policía Nacional acompaña espacio de participación ciudadana para acercar la justicia a los cordobeses",
-   "lugar": "Montería",
-   "publicado": "2026-12-04T13:49:00.000Z",
-   "resumen": "La Policía Nacional acompañó el desarrollo de una importante audiencia pública, un escenario de participación ciudadana que promueve la…",
-   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-acompana-espacio-participacion-ciudadana-para-acercar-justicia-los"
-  },
-  {
-   "id": "policia-nacional-promueve-celebraciones-seguras-con-campana-prevencion-frente-al-uso",
-   "titulo": "Policía Nacional promueve celebraciones seguras con campaña de prevención frente al uso de pólvora",
-   "lugar": "Montería",
-   "publicado": "2026-12-04T13:31:04.000Z",
-   "resumen": "Con el propósito de proteger la vida y salvaguardar la integridad de niños, niñas y adolescentes durante la temporada decembrina, la Policía…",
-   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-promueve-celebraciones-seguras-con-campana-prevencion-frente-al-uso"
-  },
-  {
-   "id": "policia-nacional-fortalece-seguridad-en-cerete-con-presencia-permanente-en-sectores",
-   "titulo": "Policía Nacional fortalece la seguridad en Cereté con presencia permanente en sectores priorizados",
-   "lugar": "Montería",
-   "publicado": "2026-12-04T13:23:43.000Z",
-   "resumen": "La Policía Nacional, a través de la Estación de Policía Cereté, continúa desarrollando acciones operativas y preventivas en distintos sectores del…",
-   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-fortalece-seguridad-en-cerete-con-presencia-permanente-en-sectores"
-  },
-  {
-   "id": "oportuna-reaccion-policial-apoyo-ciudadano-permiten-recuperar-elementos-hurtados-en",
-   "titulo": "Oportuna reacción policial y apoyo ciudadano permiten recuperar elementos hurtados en Montería",
-   "lugar": "Montería",
-   "publicado": "2026-12-04T13:19:01.000Z",
-   "resumen": "Gracias a la oportuna denuncia de la ciudadanía y a la rápida reacción de la Policía Nacional, fue posible recuperar varios elementos hurtados de…",
-   "enlace": "https://www.policia.gov.co/noticia/oportuna-reaccion-policial-apoyo-ciudadano-permiten-recuperar-elementos-hurtados-en"
-  },
-  {
-   "id": "policia-nacional-incauta-tres-densimetros-nucleares-con-material-radiactivo-en-bogota",
-   "titulo": "Policía Nacional incauta tres densímetros nucleares con material radiactivo en Bogotá",
-   "lugar": "Bogotá",
-   "publicado": "2026-12-04T12:50:00.000Z",
-   "resumen": "En desarrollo de las acciones contra las conductas que atentan contra la seguridad pública y de los controles sobre materiales peligrosos, la…",
-   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-incauta-tres-densimetros-nucleares-con-material-radiactivo-en-bogota"
-  },
-  {
-   "id": "policia-nacional-incauto-tres-toneladas-cocaina-en-guajira-afecto-las-finanzas-del-clan-del",
-   "titulo": "La Policía Nacional incautó tres toneladas de cocaína en la guajira y afectó las finanzas del clan del golfo en más de 101 millones de dólares",
-   "lugar": "La Guajira",
-   "publicado": "2026-12-04T01:51:26.000Z",
-   "resumen": "Dibulla – La Guajira, Colombia. La Policía Nacional de Colombia, a través de la Dirección de Antinarcóticos, en el marco de la…",
-   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-incauto-tres-toneladas-cocaina-en-guajira-afecto-las-finanzas-del-clan-del"
-  },
-  {
-   "id": "policia-fortalece-seguridad-en-magdalena-con-contundente-resultado-contra-clan-del-golfo",
-   "titulo": "Policía fortalece la seguridad en Magdalena con contundente resultado contra el Clan del Golfo",
-   "lugar": "Santa Marta",
-   "publicado": "2026-12-03T22:21:09.000Z",
-   "resumen": "Las acciones sostenidas de la Policía Nacional para fortalecer la seguridad y tranquilidad de los habitantes del Magdalena permitieron lograr un…",
-   "enlace": "https://www.policia.gov.co/noticia/policia-fortalece-seguridad-en-magdalena-con-contundente-resultado-contra-clan-del-golfo"
-  },
-  {
-   "id": "policia-nacional-despliega-en-villavicencio-area-metropolitana-plan-integral-seguridad",
-   "titulo": "La Policía Nacional despliega en Villavicencio y el área metropolitana el plan integral de seguridad y prevención para las festividades de Navidad, Año Nuevo y Reyes",
-   "lugar": "Villavicencio",
-   "publicado": "2026-12-03T21:00:09.000Z",
-   "resumen": "Con el propósito de proteger la vida, fortalecer la seguridad ciudadana y garantizar la convivencia durante las festividades de Navidad, Año Nuevo…",
-   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-despliega-en-villavicencio-area-metropolitana-plan-integral-seguridad"
-  },
-  {
-   "id": "recuperada-camioneta-hurtada-gracias-los-controles-policiales-en-armenia",
-   "titulo": "Recuperada camioneta hurtada gracias a los controles policiales en Armenia",
-   "lugar": "Armenia",
-   "publicado": "2026-12-03T16:13:20.000Z",
-   "resumen": "En desarrollo de actividades de policía judicial y controles orientados a la protección del patrimonio ciudadano, la Policía Nacional logró la…",
-   "enlace": "https://www.policia.gov.co/noticia/recuperada-camioneta-hurtada-gracias-los-controles-policiales-en-armenia"
-  },
-  {
-   "id": "accion-investigativa-fortalece-seguridad-ciudadana-en-archipielago",
-   "titulo": "Acción investigativa fortalece la seguridad ciudadana en el Archipiélago",
-   "lugar": "Archipiélago de San Andrés",
-   "publicado": "2026-12-03T15:44:12.000Z",
-   "resumen": "La Policía Nacional, en desarrollo de actividades investigativas y de inteligencia, logró la captura mediante orden judicial de un ciudadano…",
-   "enlace": "https://www.policia.gov.co/noticia/accion-investigativa-fortalece-seguridad-ciudadana-en-archipielago"
-  },
-  {
-   "id": "captura-alias-joel-fortalece-cooperacion-internacional-contra-crimen-organizado",
-   "titulo": "Captura de alias “Joel” fortalece la cooperación internacional contra el crimen organizado transnacional",
-   "lugar": "Itagüí",
-   "publicado": "2026-12-03T14:25:00.000Z",
-   "resumen": "En el marco de la ofensiva permanente contra las redes criminales transnacionales, la Policía Nacional de Colombia, a través de la Dirección de…",
-   "enlace": "https://www.policia.gov.co/noticia/captura-alias-joel-fortalece-cooperacion-internacional-contra-crimen-organizado"
-  },
-  {
-   "id": "operacion-tridente-cafetero-consolida-importantes-resultados-para-seguridad-en-risaralda",
-   "titulo": "Operación Tridente Cafetero consolida importantes resultados para la seguridad en Risaralda",
-   "lugar": "Mistrató",
-   "publicado": "2026-12-02T23:36:27.000Z",
-   "resumen": "En el marco de la operación Tridente Cafetero y en cumplimiento de la estrategia institucional Bloques de Seguridad Urbana (BOSUR), la Policía…",
-   "enlace": "https://www.policia.gov.co/noticia/operacion-tridente-cafetero-consolida-importantes-resultados-para-seguridad-en-risaralda"
-  },
-  {
-   "id": "capturado-en-quibdo-por-presunta-explotacion-ilicita-yacimiento-minero-enriquecimiento",
-   "titulo": "Capturado en Quibdó por presunta explotación ilícita de yacimiento minero y enriquecimiento ilícito",
-   "lugar": "Quibdó",
-   "publicado": "2026-12-02T22:30:04.000Z",
-   "resumen": "En desarrollo de las acciones institucionales para contrarrestar la explotación ilícita de recursos naturales en el departamento del Chocó, la…",
-   "enlace": "https://www.policia.gov.co/noticia/capturado-en-quibdo-por-presunta-explotacion-ilicita-yacimiento-minero-enriquecimiento"
-  },
-  {
-   "id": "operativo-conjunto-contra-estructuras-criminales-en-san-juan-chocoano",
-   "titulo": "Operativo conjunto contra estructuras criminales en el San Juan chocoano",
-   "lugar": "Istmina",
-   "publicado": "2026-12-02T22:10:34.000Z",
-   "resumen": "Un nuevo resultado operativo contra las estructuras criminales fue alcanzado por la Policía Nacional en el departamento del Chocó, con la captura…",
-   "enlace": "https://www.policia.gov.co/noticia/operativo-conjunto-contra-estructuras-criminales-en-san-juan-chocoano"
-  },
-  {
-   "id": "mas-500-gramos-marihuana-dejaron-llegar-las-calles-monteria",
-   "titulo": "Más de 500 gramos de marihuana dejaron de llegar a las calles de Montería",
-   "lugar": "Montería",
-   "publicado": "2026-12-02T21:07:43.000Z",
-   "resumen": "En desarrollo de acciones operativas orientadas a fortalecer la seguridad y la convivencia ciudadana, la Policía Nacional, a través de la…",
-   "enlace": "https://www.policia.gov.co/noticia/mas-500-gramos-marihuana-dejaron-llegar-las-calles-monteria"
-  },
-  {
-   "id": "policia-nacional-capturo-dos-hombres-por-hurto-recupero-326000-en-calarca",
-   "titulo": "Policía Nacional capturó a dos hombres por hurto y recuperó $326.000 en Calarcá",
-   "lugar": "Calarcá",
-   "publicado": "2026-12-02T14:47:58.000Z",
-   "resumen": "En desarrollo de actividades de vigilancia y atención oportuna a los requerimientos ciudadanos, uniformados adscritos a la Estación de Policía…",
-   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-capturo-dos-hombres-por-hurto-recupero-326000-en-calarca"
-  },
-  {
-   "id": "policia-nacional-fortalece-prevencion-del-consumo-drogas-en-estudiantes-monteria",
-   "titulo": "Policía Nacional fortalece la prevención del consumo de drogas en estudiantes de Montería",
-   "lugar": "Montería",
-   "publicado": "2026-12-01T23:18:46.000Z",
-   "resumen": "Con el propósito de prevenir el consumo de sustancias psicoactivas desde edades tempranas y brindar herramientas para la toma de decisiones…",
-   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-fortalece-prevencion-del-consumo-drogas-en-estudiantes-monteria"
   }
  ]
 }
