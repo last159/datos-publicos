@@ -1,7 +1,7 @@
 {
  "fuente": "Policía Nacional de Colombia",
  "url": "https://www.policia.gov.co/noticias",
- "descargado": "2026-12-10T01:34:54.975549Z",
+ "descargado": "2026-12-11T04:29:51.565939Z",
  "noticias": [
   {
    "id": "presencia-policial-fortalece-seguridad-comerciantes-ciudadanos-en-monteria",
@@ -50,6 +50,14 @@
    "publicado": "2026-12-09T12:56:54.000Z",
    "resumen": "Como resultado de las acciones operativas para proteger la tranquilidad de las familias y prevenir el tráfico de estupefacientes, la Policía…",
    "enlace": "https://www.policia.gov.co/noticia/policia-nacional-retira-circulacion-50-bolsas-con-marihuana-protege-seguridad-en-montenegro"
+  },
+  {
+   "id": "desarticulada-estructura-criminal-que-generaba-violencia-rentas-ilegales-en-centro-cali",
+   "titulo": "Desarticulada estructura criminal que generaba violencia y rentas ilegales en el centro de Cali",
+   "lugar": "Cali",
+   "publicado": "2026-12-08T23:20:00.000Z",
+   "resumen": "En desarrollo de la estrategia institucional contra el crimen y la corrupción, la Policía Nacional de Colombia, a través de la Dirección de…",
+   "enlace": "https://www.policia.gov.co/noticia/desarticulada-estructura-criminal-que-generaba-violencia-rentas-ilegales-en-centro-cali"
   },
   {
    "id": "policia-nacional-protege-vida-silvestre-con-rescate-un-mono-titi-en-narino",
@@ -116,6 +124,30 @@
    "enlace": "https://www.policia.gov.co/noticia/policia-nacional-avanza-en-prevencion-del-trafico-estupefacientes-con-una-captura-en"
   },
   {
+   "id": "policia-nacional-ilumina-seguridad-navidad-las-familias-en-avenida-toma-neiva",
+   "titulo": "Policía Nacional ilumina de seguridad la Navidad de las familias en la avenida La Toma de Neiva",
+   "lugar": "Neiva",
+   "publicado": "2026-12-08T20:11:34.000Z",
+   "resumen": "Para que las familias neivanas y los visitantes disfruten de la magia de la Navidad con seguridad y tranquilidad, la Policía Nacional, a través de…",
+   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-ilumina-seguridad-navidad-las-familias-en-avenida-toma-neiva"
+  },
+  {
+   "id": "policia-nacional-acompana-las-compras-navidenas-protege-las-familias-en-neiva",
+   "titulo": "Policía Nacional acompaña las compras navideñas y protege a las familias en Neiva",
+   "lugar": "Neiva",
+   "publicado": "2026-12-08T19:53:50.000Z",
+   "resumen": "Con el propósito de que las familias neivanas disfruten de sus compras navideñas con tranquilidad y confianza, la Policía Nacional, a través de la…",
+   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-acompana-las-compras-navidenas-protege-las-familias-en-neiva"
+  },
+  {
+   "id": "policia-nacional-acompana-los-viajeros-para-una-navidad-segura-en-las-vias-neiva",
+   "titulo": "Policía Nacional acompaña a los viajeros para una Navidad segura en las vías de Neiva",
+   "lugar": "Neiva",
+   "publicado": "2026-12-08T19:41:43.000Z",
+   "resumen": "Con el propósito de proteger a quienes se movilizan durante las festividades de fin de año, la Policía Nacional, a través de la Policía…",
+   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-acompana-los-viajeros-para-una-navidad-segura-en-las-vias-neiva"
+  },
+  {
    "id": "mas-1400-policias-acompanaran-las-familias-del-uraba-darien-durante-las-festividades",
    "titulo": "Más de 1.400 policías acompañarán a las familias del Urabá y el Darién durante las festividades navideñas",
    "lugar": "Necoclí",
@@ -146,6 +178,14 @@
    "publicado": "2026-12-08T14:27:23.000Z",
    "resumen": "Gracias a la rápida reacción de la Policía Nacional, a través de la Policía Metropolitana de Villavicencio, fue capturado un hombre presuntamente…",
    "enlace": "https://www.policia.gov.co/noticia/rapida-reaccion-policia-nacional-permite-capturar-presunto-responsable-homicidio-en"
+  },
+  {
+   "id": "mas-1400-policias-acompanaron-las-familias-del-putumayo-durante-noche-velitas",
+   "titulo": "Más de 1.400 policías acompañaron a las familias del Putumayo durante la Noche de Velitas",
+   "lugar": "Putumayo",
+   "publicado": "2026-12-08T14:17:40.000Z",
+   "resumen": "Con un despliegue de 1.412 uniformados, la Policía Nacional acompañó a las familias del departamento del Putumayo durante la celebración de la…",
+   "enlace": "https://www.policia.gov.co/noticia/mas-1400-policias-acompanaron-las-familias-del-putumayo-durante-noche-velitas"
   },
   {
    "id": "policia-acompana-las-familias-para-vivir-una-noche-velitas-segura-en-manizales-villamaria",
@@ -202,46 +242,6 @@
    "publicado": "2026-12-06T16:46:39.000Z",
    "resumen": "Un trabajo investigativo y operativo de la Policía Nacional permitió afectar 10 puntos fijos de expendio de estupefacientes y retirar de…",
    "enlace": "https://www.policia.gov.co/noticia/diez-puntos-expendio-fueron-afectados-con-operacion-villa-en-villamaria"
-  },
-  {
-   "id": "controles-policiales-permiten-retirar-circulacion-17-dosis-presunta-cocaina-en-cerete",
-   "titulo": "Controles policiales permiten retirar de circulación 17 dosis de presunta cocaína en Cereté",
-   "lugar": "Montería",
-   "publicado": "2026-12-06T15:46:11.000Z",
-   "resumen": "Las acciones permanentes de prevención y control que adelanta la Policía Nacional en Cereté permitieron retirar de circulación 17 bolsas con una…",
-   "enlace": "https://www.policia.gov.co/noticia/controles-policiales-permiten-retirar-circulacion-17-dosis-presunta-cocaina-en-cerete"
-  },
-  {
-   "id": "plan-avispa-refuerza-presencia-policial-prevencion-en-norte-monteria",
-   "titulo": "Plan Avispa refuerza la presencia policial y la prevención en el norte de Montería",
-   "lugar": "Montería",
-   "publicado": "2026-12-06T15:33:36.000Z",
-   "resumen": "La Policía Nacional fortalece su presencia en las calles del norte de Montería mediante el Plan Avispa, una estrategia que despliega patrullajes y…",
-   "enlace": "https://www.policia.gov.co/noticia/plan-avispa-refuerza-presencia-policial-prevencion-en-norte-monteria"
-  },
-  {
-   "id": "presencia-institucional-fortalece-seguridad-confianza-las-comunidades-en-uraba",
-   "titulo": "Presencia institucional fortalece la seguridad y la confianza de las comunidades en Urabá",
-   "lugar": "Dabeiba",
-   "publicado": "2026-12-05T23:37:14.000Z",
-   "resumen": "Con el propósito de fortalecer la seguridad ciudadana y acompañar a las comunidades durante la temporada decembrina, la Policía Nacional, a través…",
-   "enlace": "https://www.policia.gov.co/noticia/presencia-institucional-fortalece-seguridad-confianza-las-comunidades-en-uraba"
-  },
-  {
-   "id": "siete-capturas-permiten-esclarecer-12-hurtos-fortalecen-seguridad-en-uraba",
-   "titulo": "Siete capturas permiten esclarecer 12 hurtos y fortalecen la seguridad en Urabá",
-   "lugar": "Apartadó",
-   "publicado": "2026-12-05T22:59:53.000Z",
-   "resumen": "La Policía Nacional, a través del Departamento de Policía Urabá, logró la desarticulación del Grupo de Delincuencia Común Organizado (GDCO)…",
-   "enlace": "https://www.policia.gov.co/noticia/siete-capturas-permiten-esclarecer-12-hurtos-fortalecen-seguridad-en-uraba"
-  },
-  {
-   "id": "controles-policiales-evitan-circulacion-20-dosis-presunta-base-coca-en-cerete",
-   "titulo": "Controles policiales evitan la circulación de 20 dosis de presunta base de coca en Cereté",
-   "lugar": "Montería",
-   "publicado": "2026-12-05T20:11:06.000Z",
-   "resumen": "Las acciones permanentes de prevención y control que adelanta la Policía Nacional en Cereté permitieron retirar de circulación 20 papeletas con…",
-   "enlace": "https://www.policia.gov.co/noticia/controles-policiales-evitan-circulacion-20-dosis-presunta-base-coca-en-cerete"
   }
  ]
 }
