@@ -1,8 +1,120 @@
 {
  "fuente": "Policía Nacional de Colombia",
  "url": "https://www.policia.gov.co/noticias",
- "descargado": "2026-12-11T04:29:51.565939Z",
+ "descargado": "2026-12-12T04:19:58.868759Z",
  "noticias": [
+  {
+   "id": "policia-nacional-retira-mas-29-kilogramos-polvora-circulacion-para-proteger-las-familias",
+   "titulo": "Policía Nacional retira más de 29 kilogramos de pólvora de circulación para proteger a las familias de La Guajira",
+   "lugar": "Riohacha",
+   "publicado": "2026-12-11T12:39:52.000Z",
+   "resumen": "Con el propósito de proteger la vida y contribuir a que las familias guajiras disfruten de unas celebraciones navideñas seguras, la Policía…",
+   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-retira-mas-29-kilogramos-polvora-circulacion-para-proteger-las-familias"
+  },
+  {
+   "id": "policia-nacional-protege-las-comunidades-guajira-con-siete-capturas-incautacion-un-arsenal",
+   "titulo": "Policía Nacional protege a las comunidades de La Guajira con siete capturas y la incautación de un arsenal de guerra",
+   "lugar": "Riohacha",
+   "publicado": "2026-12-11T12:31:12.000Z",
+   "resumen": "En una operación de alto impacto orientada a proteger la vida, la integridad y la tranquilidad de las comunidades, la Policía Nacional logró la…",
+   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-protege-las-comunidades-guajira-con-siete-capturas-incautacion-un-arsenal"
+  },
+  {
+   "id": "rapida-reaccion-policia-nacional-permite-proteger-un-ciudadano-capturar-presunto-agresor-en",
+   "titulo": "Rápida reacción de la Policía Nacional permite proteger a un ciudadano y capturar a presunto agresor en San Pelayo",
+   "lugar": "San Pelayo",
+   "publicado": "2026-12-10T21:29:13.000Z",
+   "resumen": "San Pelayo, Córdoba. En una acción orientada a proteger la vida, la integridad y la tranquilidad de los ciudadanos, la Policía…",
+   "enlace": "https://www.policia.gov.co/noticia/rapida-reaccion-policia-nacional-permite-proteger-un-ciudadano-capturar-presunto-agresor-en"
+  },
+  {
+   "id": "60-ninos-ninas-adolescentes-culminan-su-formacion-en-civica-juvenil-policia-nacional-en",
+   "titulo": "60 niños, niñas y adolescentes culminan su formación en Cívica Juvenil de la Policía Nacional en Montería",
+   "lugar": "Montería",
+   "publicado": "2026-12-10T21:24:31.000Z",
+   "resumen": "Montería, Córdoba. Con un resultado positivo para la formación de las nuevas generaciones y la construcción de una sociedad más…",
+   "enlace": "https://www.policia.gov.co/noticia/60-ninos-ninas-adolescentes-culminan-su-formacion-en-civica-juvenil-policia-nacional-en"
+  },
+  {
+   "id": "policia-nacional-protege-los-derechos-ninez-con-una-captura-por-orden-judicial-en-monteria",
+   "titulo": "Policía Nacional protege los derechos de la niñez con una captura por orden judicial en Montería",
+   "lugar": "Montería",
+   "publicado": "2026-12-10T21:20:08.000Z",
+   "resumen": "Montería, Córdoba. En desarrollo de las acciones institucionales orientadas a proteger la integridad y los derechos de niños,…",
+   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-protege-los-derechos-ninez-con-una-captura-por-orden-judicial-en-monteria"
+  },
+  {
+   "id": "policia-nacional-reafirma-su-compromiso-con-proteccion-los-derechos-humanos-dignidad-los",
+   "titulo": "Policía Nacional reafirma su compromiso con la protección de los derechos humanos y la dignidad de los ciudadanos en Montería",
+   "lugar": "Montería",
+   "publicado": "2026-12-10T21:16:19.000Z",
+   "resumen": "Montería, Córdoba. En el marco de la conmemoración del Día Internacional de los Derechos Humanos, la Policía Nacional, a través…",
+   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-reafirma-su-compromiso-con-proteccion-los-derechos-humanos-dignidad-los"
+  },
+  {
+   "id": "carabineros-policia-nacional-protegen-las-comunidades-medio-ambiente-con-patrullajes",
+   "titulo": "Carabineros de la Policía Nacional protegen a las comunidades y el medio ambiente con patrullajes montados en Montería",
+   "lugar": "Montería",
+   "publicado": "2026-12-10T21:12:57.000Z",
+   "resumen": "Montería, Córdoba. Con el propósito de proteger la tranquilidad de las familias, preservar los recursos naturales y promover…",
+   "enlace": "https://www.policia.gov.co/noticia/carabineros-policia-nacional-protegen-las-comunidades-medio-ambiente-con-patrullajes"
+  },
+  {
+   "id": "policia-nacional-defiende-legalidad-evita-presunto-intento-soborno-durante-procedimiento-en",
+   "titulo": "Policía Nacional defiende la legalidad y evita presunto intento de soborno durante procedimiento en Ipiales",
+   "lugar": "Ipiales",
+   "publicado": "2026-12-10T20:29:45.000Z",
+   "resumen": "En una acción que refleja el compromiso de la Policía Nacional con la transparencia, la legalidad y la confianza ciudadana, uniformados de…",
+   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-defiende-legalidad-evita-presunto-intento-soborno-durante-procedimiento-en"
+  },
+  {
+   "id": "rapida-reaccion-policia-nacional-permite-capturar-presunto-agresor-proteger-seguridad-en",
+   "titulo": "Rápida reacción de la Policía Nacional permite capturar a presunto agresor y proteger la seguridad en Montería",
+   "lugar": "Montería",
+   "publicado": "2026-12-10T20:24:14.000Z",
+   "resumen": "Montería, Córdoba. En una acción orientada a proteger la vida, la integridad y la tranquilidad de los ciudadanos, la Policía…",
+   "enlace": "https://www.policia.gov.co/noticia/rapida-reaccion-policia-nacional-permite-capturar-presunto-agresor-proteger-seguridad-en"
+  },
+  {
+   "id": "policia-nacional-retira-circulacion-un-arma-fuego-nueve-cartuchos-para-proteger-seguridad",
+   "titulo": "Policía Nacional retira de circulación un arma de fuego y nueve cartuchos para proteger la seguridad en Taminango",
+   "lugar": "Taminango",
+   "publicado": "2026-12-10T19:27:09.000Z",
+   "resumen": "Como resultado de las acciones permanentes para proteger la vida y brindar tranquilidad a los ciudadanos, la Policía Nacional logró retirar de…",
+   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-retira-circulacion-un-arma-fuego-nueve-cartuchos-para-proteger-seguridad"
+  },
+  {
+   "id": "mas-6000-articulos-pirotecnicos-fuera-circulacion-para-proteger-las-familias-en-villa-del",
+   "titulo": "Más de 6.000 artículos pirotécnicos fuera de circulación para proteger a las familias en Villa del Rosario",
+   "lugar": "Cúcuta",
+   "publicado": "2026-12-10T18:45:33.000Z",
+   "resumen": "Con el propósito de proteger la vida y la integridad de las familias durante las celebraciones de Navidad y fin de año, la Policía Nacional, a…",
+   "enlace": "https://www.policia.gov.co/noticia/mas-6000-articulos-pirotecnicos-fuera-circulacion-para-proteger-las-familias-en-villa-del"
+  },
+  {
+   "id": "rapida-respuesta-policia-nacional-permite-ubicar-capturar-dos-presuntos-implicados-en-un",
+   "titulo": "Rápida respuesta de la Policía Nacional permite ubicar y capturar a dos presuntos implicados en un homicidio en Manizales",
+   "lugar": "Manizales",
+   "publicado": "2026-12-10T17:06:02.000Z",
+   "resumen": "La Policía Nacional continúa entregando resultados para la protección de la vida y la seguridad de los habitantes de Manizales.",
+   "enlace": "https://www.policia.gov.co/noticia/rapida-respuesta-policia-nacional-permite-ubicar-capturar-dos-presuntos-implicados-en-un"
+  },
+  {
+   "id": "policia-nacional-protege-ninos-ninas-adolescentes-del-trafico-drogas-en-ipiales",
+   "titulo": "Policía Nacional protege a niños, niñas y adolescentes del tráfico de drogas en Ipiales",
+   "lugar": "Ipiales",
+   "publicado": "2026-12-10T16:13:27.000Z",
+   "resumen": "En desarrollo de acciones investigativas y operativas orientadas a proteger la integridad de niños, niñas y adolescentes, la Policía Nacional…",
+   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-protege-ninos-ninas-adolescentes-del-trafico-drogas-en-ipiales"
+  },
+  {
+   "id": "controles-policia-nacional-en-terminal-transporte-armenia-permiten-capturar-un-requerido",
+   "titulo": "Controles de la Policía Nacional en la Terminal de Transporte de Armenia permiten capturar a un requerido por la justicia",
+   "lugar": "Armenia",
+   "publicado": "2026-12-10T15:57:53.000Z",
+   "resumen": "Como resultado de las actividades de prevención y control desarrolladas para garantizar la seguridad de los ciudadanos, la Policía Nacional, en…",
+   "enlace": "https://www.policia.gov.co/noticia/controles-policia-nacional-en-terminal-transporte-armenia-permiten-capturar-un-requerido"
+  },
   {
    "id": "presencia-policial-fortalece-seguridad-comerciantes-ciudadanos-en-monteria",
    "titulo": "Presencia policial fortalece la seguridad de comerciantes y ciudadanos en Montería",
@@ -50,6 +162,22 @@
    "publicado": "2026-12-09T12:56:54.000Z",
    "resumen": "Como resultado de las acciones operativas para proteger la tranquilidad de las familias y prevenir el tráfico de estupefacientes, la Policía…",
    "enlace": "https://www.policia.gov.co/noticia/policia-nacional-retira-circulacion-50-bolsas-con-marihuana-protege-seguridad-en-montenegro"
+  },
+  {
+   "id": "camaras-vigilancia-rapida-reaccion-policial-permiten-tres-capturas-en-manizales",
+   "titulo": "Cámaras de vigilancia y rápida reacción policial permiten tres capturas en Manizales",
+   "lugar": "Manizales",
+   "publicado": "2026-12-09T12:26:27.000Z",
+   "resumen": "La articulación entre el sistema de videovigilancia y las patrullas de la Policía Nacional continúa entregando resultados positivos para la…",
+   "enlace": "https://www.policia.gov.co/noticia/camaras-vigilancia-rapida-reaccion-policial-permiten-tres-capturas-en-manizales"
+  },
+  {
+   "id": "mas-4000-policias-acompanaran-las-familias-cundinamarca-durante-navidad-ano-nuevo",
+   "titulo": "Más de 4.000 policías acompañarán a las familias de Cundinamarca durante Navidad y Año Nuevo",
+   "lugar": "Cundinamarca",
+   "publicado": "2026-12-09T10:08:50.000Z",
+   "resumen": "La Policía Nacional tiene preparado un amplio dispositivo de seguridad para acompañar y proteger a las familias cundinamarquesas durante las…",
+   "enlace": "https://www.policia.gov.co/noticia/mas-4000-policias-acompanaran-las-familias-cundinamarca-durante-navidad-ano-nuevo"
   },
   {
    "id": "desarticulada-estructura-criminal-que-generaba-violencia-rentas-ilegales-en-centro-cali",
@@ -114,134 +242,6 @@
    "publicado": "2026-12-08T20:28:38.000Z",
    "resumen": "En una noche llena de luz, alegría y unión familiar, la Policía Nacional acompañó a cientos de ciudadanos durante la tradicional Noche de Velitas…",
    "enlace": "https://www.policia.gov.co/noticia/policia-nacional-ilumina-seguridad-confianza-noche-velitas-en-monteria"
-  },
-  {
-   "id": "policia-nacional-avanza-en-prevencion-del-trafico-estupefacientes-con-una-captura-en",
-   "titulo": "Policía Nacional avanza en la prevención del tráfico de estupefacientes con una captura en Montería",
-   "lugar": "Montería",
-   "publicado": "2026-12-08T20:26:57.000Z",
-   "resumen": "En desarrollo de las acciones permanentes para proteger la seguridad y la convivencia ciudadana, la Policía Nacional, a través de la Estación de…",
-   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-avanza-en-prevencion-del-trafico-estupefacientes-con-una-captura-en"
-  },
-  {
-   "id": "policia-nacional-ilumina-seguridad-navidad-las-familias-en-avenida-toma-neiva",
-   "titulo": "Policía Nacional ilumina de seguridad la Navidad de las familias en la avenida La Toma de Neiva",
-   "lugar": "Neiva",
-   "publicado": "2026-12-08T20:11:34.000Z",
-   "resumen": "Para que las familias neivanas y los visitantes disfruten de la magia de la Navidad con seguridad y tranquilidad, la Policía Nacional, a través de…",
-   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-ilumina-seguridad-navidad-las-familias-en-avenida-toma-neiva"
-  },
-  {
-   "id": "policia-nacional-acompana-las-compras-navidenas-protege-las-familias-en-neiva",
-   "titulo": "Policía Nacional acompaña las compras navideñas y protege a las familias en Neiva",
-   "lugar": "Neiva",
-   "publicado": "2026-12-08T19:53:50.000Z",
-   "resumen": "Con el propósito de que las familias neivanas disfruten de sus compras navideñas con tranquilidad y confianza, la Policía Nacional, a través de la…",
-   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-acompana-las-compras-navidenas-protege-las-familias-en-neiva"
-  },
-  {
-   "id": "policia-nacional-acompana-los-viajeros-para-una-navidad-segura-en-las-vias-neiva",
-   "titulo": "Policía Nacional acompaña a los viajeros para una Navidad segura en las vías de Neiva",
-   "lugar": "Neiva",
-   "publicado": "2026-12-08T19:41:43.000Z",
-   "resumen": "Con el propósito de proteger a quienes se movilizan durante las festividades de fin de año, la Policía Nacional, a través de la Policía…",
-   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-acompana-los-viajeros-para-una-navidad-segura-en-las-vias-neiva"
-  },
-  {
-   "id": "mas-1400-policias-acompanaran-las-familias-del-uraba-darien-durante-las-festividades",
-   "titulo": "Más de 1.400 policías acompañarán a las familias del Urabá y el Darién durante las festividades navideñas",
-   "lugar": "Necoclí",
-   "publicado": "2026-12-08T19:07:08.000Z",
-   "resumen": "Con el propósito de que las familias disfruten de unas festividades seguras, tranquilas y en convivencia, la Policía Nacional, a través del…",
-   "enlace": "https://www.policia.gov.co/noticia/mas-1400-policias-acompanaran-las-familias-del-uraba-darien-durante-las-festividades"
-  },
-  {
-   "id": "policia-comunitaria-fortalece-confianza-ciudadana-con-visitas-puerta-puerta-en-san-pelayo",
-   "titulo": "Policía Comunitaria fortalece la confianza ciudadana con visitas puerta a puerta en San Pelayo",
-   "lugar": "San Pelayo",
-   "publicado": "2026-12-08T16:20:11.000Z",
-   "resumen": "Con el propósito de fortalecer los lazos de confianza entre la Institución y la ciudadanía, promover la participación comunitaria y prevenir…",
-   "enlace": "https://www.policia.gov.co/noticia/policia-comunitaria-fortalece-confianza-ciudadana-con-visitas-puerta-puerta-en-san-pelayo"
-  },
-  {
-   "id": "policia-nacional-retira-256-kilogramos-polvora-ilegal-para-proteger-las-familias-del-tolima",
-   "titulo": "Policía Nacional retira 256 kilogramos de pólvora ilegal para proteger a las familias del Tolima en Navidad",
-   "lugar": "Líbano",
-   "publicado": "2026-12-08T14:38:15.000Z",
-   "resumen": "Con el propósito de proteger la vida y contribuir a que las familias tolimenses disfruten de unas celebraciones navideñas seguras, la Policía…",
-   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-retira-256-kilogramos-polvora-ilegal-para-proteger-las-familias-del-tolima"
-  },
-  {
-   "id": "rapida-reaccion-policia-nacional-permite-capturar-presunto-responsable-homicidio-en",
-   "titulo": "Rápida reacción de la Policía Nacional permite capturar a presunto responsable de homicidio en Villavicencio",
-   "lugar": "Villavicencio",
-   "publicado": "2026-12-08T14:27:23.000Z",
-   "resumen": "Gracias a la rápida reacción de la Policía Nacional, a través de la Policía Metropolitana de Villavicencio, fue capturado un hombre presuntamente…",
-   "enlace": "https://www.policia.gov.co/noticia/rapida-reaccion-policia-nacional-permite-capturar-presunto-responsable-homicidio-en"
-  },
-  {
-   "id": "mas-1400-policias-acompanaron-las-familias-del-putumayo-durante-noche-velitas",
-   "titulo": "Más de 1.400 policías acompañaron a las familias del Putumayo durante la Noche de Velitas",
-   "lugar": "Putumayo",
-   "publicado": "2026-12-08T14:17:40.000Z",
-   "resumen": "Con un despliegue de 1.412 uniformados, la Policía Nacional acompañó a las familias del departamento del Putumayo durante la celebración de la…",
-   "enlace": "https://www.policia.gov.co/noticia/mas-1400-policias-acompanaron-las-familias-del-putumayo-durante-noche-velitas"
-  },
-  {
-   "id": "policia-acompana-las-familias-para-vivir-una-noche-velitas-segura-en-manizales-villamaria",
-   "titulo": "Policía acompaña a las familias para vivir una Noche de Velitas segura en Manizales y Villamaría",
-   "lugar": "Manizales",
-   "publicado": "2026-12-07T19:50:23.000Z",
-   "resumen": "En el marco de la celebración del Día de las Velitas, la Policía Metropolitana de Manizales fortalece su presencia y acompañamiento en Manizales y…",
-   "enlace": "https://www.policia.gov.co/noticia/policia-acompana-las-familias-para-vivir-una-noche-velitas-segura-en-manizales-villamaria"
-  },
-  {
-   "id": "controles-policiales-permiten-ubicar-en-armenia-condenado-por-violencia-intrafamiliar",
-   "titulo": "Controles policiales permiten ubicar en Armenia a condenado por violencia intrafamiliar",
-   "lugar": "Armenia",
-   "publicado": "2026-12-07T16:38:10.000Z",
-   "resumen": "Las actividades permanentes de control y verificación de antecedentes que adelanta la Policía Nacional permitieron ubicar y capturar en el centro…",
-   "enlace": "https://www.policia.gov.co/noticia/controles-policiales-permiten-ubicar-en-armenia-condenado-por-violencia-intrafamiliar"
-  },
-  {
-   "id": "gaula-afecta-liderazgo-dos-estructuras-delincuenciales-en-villa-hermosa",
-   "titulo": "GAULA afecta el liderazgo de dos estructuras delincuenciales en Villa Hermosa",
-   "lugar": "Medellín",
-   "publicado": "2026-12-07T00:10:08.000Z",
-   "resumen": "La Policía Nacional, a través del Grupo de Acción Unificada por la Libertad Personal (GAULA), en coordinación con la Fiscalía General de la Nación…",
-   "enlace": "https://www.policia.gov.co/noticia/gaula-afecta-liderazgo-dos-estructuras-delincuenciales-en-villa-hermosa"
-  },
-  {
-   "id": "inteligencia-policial-permitio-ubicar-capturar-alias-arroz-en-norte-santander",
-   "titulo": "Inteligencia policial permitió ubicar y capturar a alias “Arroz” en Norte de Santander",
-   "lugar": "Medellín",
-   "publicado": "2026-12-06T23:33:54.000Z",
-   "resumen": "Mediante labores especializadas de inteligencia y seguimiento, la Policía Nacional ubicó y capturó en Norte de Santander a alias “Arroz”, también…",
-   "enlace": "https://www.policia.gov.co/noticia/inteligencia-policial-permitio-ubicar-capturar-alias-arroz-en-norte-santander"
-  },
-  {
-   "id": "operacion-del-gaula-frena-modalidad-falsa-encomienda-protege-patrimonio-ciudadano",
-   "titulo": "Operación del GAULA frena modalidad de “falsa encomienda” y protege el patrimonio ciudadano",
-   "lugar": "Manizales",
-   "publicado": "2026-12-06T19:17:22.000Z",
-   "resumen": "La capacidad investigativa del GAULA de la Policía Nacional permitió afectar la estructura delincuencial denominada “Los Extranjeros”,…",
-   "enlace": "https://www.policia.gov.co/noticia/operacion-del-gaula-frena-modalidad-falsa-encomienda-protege-patrimonio-ciudadano"
-  },
-  {
-   "id": "operacion-los-andes-fortalece-seguridad-en-bajo-andes-bajo-cervantes",
-   "titulo": "Operación “Los Andes” fortalece la seguridad en Bajo Andes y Bajo Cervantes",
-   "lugar": "Manizales",
-   "publicado": "2026-12-06T16:57:00.000Z",
-   "resumen": "La Policía Nacional, a través de la Seccional de Investigación Criminal (SIJIN), en articulación con la Fiscalía General de la Nación, la Alcaldía…",
-   "enlace": "https://www.policia.gov.co/noticia/operacion-los-andes-fortalece-seguridad-en-bajo-andes-bajo-cervantes"
-  },
-  {
-   "id": "diez-puntos-expendio-fueron-afectados-con-operacion-villa-en-villamaria",
-   "titulo": "Diez puntos de expendio fueron afectados con la operación “La Villa” en Villamaría",
-   "lugar": "Manizales",
-   "publicado": "2026-12-06T16:46:39.000Z",
-   "resumen": "Un trabajo investigativo y operativo de la Policía Nacional permitió afectar 10 puntos fijos de expendio de estupefacientes y retirar de…",
-   "enlace": "https://www.policia.gov.co/noticia/diez-puntos-expendio-fueron-afectados-con-operacion-villa-en-villamaria"
   }
  ]
 }
