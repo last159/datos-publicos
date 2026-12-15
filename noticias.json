@@ -1,8 +1,72 @@
 {
  "fuente": "Policía Nacional de Colombia",
  "url": "https://www.policia.gov.co/noticias",
- "descargado": "2026-12-12T04:19:58.868759Z",
+ "descargado": "2026-12-15T08:45:27.785651Z",
  "noticias": [
+  {
+   "id": "policia-nacional-graduo-16-ciudadanos-en-formacion-en-derechos-humanos-en-sachica-boyaca",
+   "titulo": "Policía Nacional graduó a 16 ciudadanos en formación en Derechos Humanos en Sáchica, Boyacá",
+   "lugar": "Sáchica",
+   "publicado": "2026-12-14T18:42:01.000Z",
+   "resumen": "En el municipio de Sáchica, Boyacá, la Policía Nacional, en articulación con las autoridades político-administrativas, desarrolló el taller en…",
+   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-graduo-16-ciudadanos-en-formacion-en-derechos-humanos-en-sachica-boyaca"
+  },
+  {
+   "id": "policia-nacional-golpea-las-finanzas-criminales-los-m-retira-375-kilos-marihuana",
+   "titulo": "Policía Nacional golpea las finanzas criminales de “Los de la M” y retira 37,5 kilos de marihuana de circulación",
+   "lugar": "Barrancabermeja",
+   "publicado": "2026-12-13T16:01:05.000Z",
+   "resumen": "La Policía Nacional continúa obteniendo resultados contundentes para proteger a las comunidades y contrarrestar las economías ilícitas.",
+   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-golpea-las-finanzas-criminales-los-m-retira-375-kilos-marihuana"
+  },
+  {
+   "id": "policia-nacional-fortalece-convivencia-participacion-juvenil-durante-festival-comunitario",
+   "titulo": "Policía Nacional fortalece la convivencia y la participación juvenil durante festival comunitario en Montería",
+   "lugar": "Montería",
+   "publicado": "2026-12-11T15:28:15.000Z",
+   "resumen": "La Policía Nacional continúa promoviendo espacios de integración y participación ciudadana que contribuyen a la construcción de entornos seguros…",
+   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-fortalece-convivencia-participacion-juvenil-durante-festival-comunitario"
+  },
+  {
+   "id": "policia-nacional-promueve-una-navidad-sin-polvora-para-proteger-las-familias-en-tumaco",
+   "titulo": "Policía Nacional promueve una Navidad sin pólvora para proteger a las familias en Tumaco",
+   "lugar": "Tumaco",
+   "publicado": "2026-12-11T14:44:58.000Z",
+   "resumen": "Con el propósito de proteger la vida y contribuir a que las familias disfruten de unas festividades decembrinas seguras, la Policía Nacional, a…",
+   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-promueve-una-navidad-sin-polvora-para-proteger-las-familias-en-tumaco"
+  },
+  {
+   "id": "policia-nacional-protege-patrimonio-ganaderos-transportadores-con-seis-detenciones-por",
+   "titulo": "Policía Nacional protege el patrimonio de ganaderos y transportadores con seis detenciones por extorsión en el Meta",
+   "lugar": "Puerto Lleras",
+   "publicado": "2026-12-11T14:06:30.000Z",
+   "resumen": "La Policía Nacional continúa entregando resultados contundentes para proteger la tranquilidad y el patrimonio económico de los ciudadanos.",
+   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-protege-patrimonio-ganaderos-transportadores-con-seis-detenciones-por"
+  },
+  {
+   "id": "policia-nacional-impide-transporte-17-kilogramos-marihuana-por-aeropuerto-monteria",
+   "titulo": "Policía Nacional impide el transporte de 17 kilogramos de marihuana por el aeropuerto de Montería",
+   "lugar": "Montería",
+   "publicado": "2026-12-11T13:45:35.000Z",
+   "resumen": "La Policía Nacional continúa entregando resultados que contribuyen a la seguridad ciudadana y a la prevención del tráfico de estupefacientes.",
+   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-impide-transporte-17-kilogramos-marihuana-por-aeropuerto-monteria"
+  },
+  {
+   "id": "policia-nacional-fortalece-seguridad-en-monteria-con-captura-e-incautacion-estupefacientes",
+   "titulo": "Policía Nacional fortalece la seguridad en Montería con captura e incautación de estupefacientes en el barrio Sucre",
+   "lugar": "Montería",
+   "publicado": "2026-12-11T13:23:18.000Z",
+   "resumen": "La Policía Nacional continúa entregando resultados que contribuyen a la seguridad y tranquilidad de las familias monterianas.",
+   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-fortalece-seguridad-en-monteria-con-captura-e-incautacion-estupefacientes"
+  },
+  {
+   "id": "policia-nacional-honra-legado-quienes-dedicaron-su-vida-seguridad-los-colombianos",
+   "titulo": "Policía Nacional honra el legado de quienes dedicaron su vida a la seguridad de los colombianos",
+   "lugar": "Montería",
+   "publicado": "2026-12-11T13:18:09.000Z",
+   "resumen": "La Policía Nacional continúa exaltando el legado de los hombres y mujeres que, con honor, disciplina y vocación de servicio, dedicaron años de su…",
+   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-honra-legado-quienes-dedicaron-su-vida-seguridad-los-colombianos"
+  },
   {
    "id": "policia-nacional-retira-mas-29-kilogramos-polvora-circulacion-para-proteger-las-familias",
    "titulo": "Policía Nacional retira más de 29 kilogramos de pólvora de circulación para proteger a las familias de La Guajira",
@@ -18,6 +82,38 @@
    "publicado": "2026-12-11T12:31:12.000Z",
    "resumen": "En una operación de alto impacto orientada a proteger la vida, la integridad y la tranquilidad de las comunidades, la Policía Nacional logró la…",
    "enlace": "https://www.policia.gov.co/noticia/policia-nacional-protege-las-comunidades-guajira-con-siete-capturas-incautacion-un-arsenal"
+  },
+  {
+   "id": "policia-nacional-fortalece-prevencion-para-proteger-las-familias-durante-las-festividades",
+   "titulo": "Policía Nacional fortalece la prevención para proteger a las familias durante las festividades decembrinas",
+   "lugar": "San José del Guaviare",
+   "publicado": "2026-12-11T00:29:58.000Z",
+   "resumen": "La Policía Nacional continúa desarrollando acciones preventivas para proteger la vida, la salud y la tranquilidad de las familias durante las…",
+   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-fortalece-prevencion-para-proteger-las-familias-durante-las-festividades"
+  },
+  {
+   "id": "policia-nacional-reconoce-lideres-sociales-que-trabajan-por-los-derechos-humanos",
+   "titulo": "Policía Nacional reconoce a líderes sociales que trabajan por los derechos humanos y la construcción de paz en Guaviare",
+   "lugar": "San José del Guaviare",
+   "publicado": "2026-12-11T00:13:07.000Z",
+   "resumen": "La Policía Nacional, a través del Grupo de Derechos Humanos y el Grupo Territorial para la Paz (UNIPEP), realizó una jornada de reconocimiento a…",
+   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-reconoce-lideres-sociales-que-trabajan-por-los-derechos-humanos"
+  },
+  {
+   "id": "policia-nacional-despliega-1510-uniformados-presenta-nuevas-estrategias-para-proteger-las",
+   "titulo": "Policía Nacional despliega 1.510 uniformados y presenta nuevas estrategias para proteger a las familias durante las festividades en Cali",
+   "lugar": "Cali",
+   "publicado": "2026-12-10T23:11:30.000Z",
+   "resumen": "Bajo el lema “En Navidad, servir es estar presentes”, la Policía Nacional pone en marcha una estrategia integral de seguridad y prevención para…",
+   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-despliega-1510-uniformados-presenta-nuevas-estrategias-para-proteger-las"
+  },
+  {
+   "id": "policia-nacional-protege-ninez-en-villavicencio-capturado-hombre-investigado-por-delito",
+   "titulo": "Policía Nacional protege a la niñez en Villavicencio: capturado hombre investigado por delito sexual contra un menor",
+   "lugar": "Villavicencio",
+   "publicado": "2026-12-10T22:07:59.000Z",
+   "resumen": "Como resultado de las acciones investigativas orientadas a proteger la integridad y los derechos de los niños, niñas y adolescentes, la Policía…",
+   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-protege-ninez-en-villavicencio-capturado-hombre-investigado-por-delito"
   },
   {
    "id": "rapida-reaccion-policia-nacional-permite-proteger-un-ciudadano-capturar-presunto-agresor-en",
@@ -146,102 +242,6 @@
    "publicado": "2026-12-09T16:22:17.000Z",
    "resumen": "En desarrollo de las estrategias de prevención y control orientadas a combatir el delito y fortalecer la seguridad ciudadana, uniformados de la…",
    "enlace": "https://www.policia.gov.co/noticia/motocicleta-requerida-por-hurto-fue-recuperada-puesta-nuevamente-disposicion-las"
-  },
-  {
-   "id": "mas-3356-millones-en-bienes-quedaron-fuera-del-alcance-delincuencia-en-tolima",
-   "titulo": "Más de $3.356 millones en bienes quedaron fuera del alcance de la delincuencia en Tolima",
-   "lugar": "Espinal",
-   "publicado": "2026-12-09T14:55:39.000Z",
-   "resumen": "En el marco de la ofensiva permanente contra las diferentes manifestaciones del multicrimen, la Policía Nacional, a través del Grupo de Acción…",
-   "enlace": "https://www.policia.gov.co/noticia/mas-3356-millones-en-bienes-quedaron-fuera-del-alcance-delincuencia-en-tolima"
-  },
-  {
-   "id": "policia-nacional-retira-circulacion-50-bolsas-con-marihuana-protege-seguridad-en-montenegro",
-   "titulo": "Policía Nacional retira de circulación 50 bolsas con marihuana y protege la seguridad en Montenegro",
-   "lugar": "Montenegro",
-   "publicado": "2026-12-09T12:56:54.000Z",
-   "resumen": "Como resultado de las acciones operativas para proteger la tranquilidad de las familias y prevenir el tráfico de estupefacientes, la Policía…",
-   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-retira-circulacion-50-bolsas-con-marihuana-protege-seguridad-en-montenegro"
-  },
-  {
-   "id": "camaras-vigilancia-rapida-reaccion-policial-permiten-tres-capturas-en-manizales",
-   "titulo": "Cámaras de vigilancia y rápida reacción policial permiten tres capturas en Manizales",
-   "lugar": "Manizales",
-   "publicado": "2026-12-09T12:26:27.000Z",
-   "resumen": "La articulación entre el sistema de videovigilancia y las patrullas de la Policía Nacional continúa entregando resultados positivos para la…",
-   "enlace": "https://www.policia.gov.co/noticia/camaras-vigilancia-rapida-reaccion-policial-permiten-tres-capturas-en-manizales"
-  },
-  {
-   "id": "mas-4000-policias-acompanaran-las-familias-cundinamarca-durante-navidad-ano-nuevo",
-   "titulo": "Más de 4.000 policías acompañarán a las familias de Cundinamarca durante Navidad y Año Nuevo",
-   "lugar": "Cundinamarca",
-   "publicado": "2026-12-09T10:08:50.000Z",
-   "resumen": "La Policía Nacional tiene preparado un amplio dispositivo de seguridad para acompañar y proteger a las familias cundinamarquesas durante las…",
-   "enlace": "https://www.policia.gov.co/noticia/mas-4000-policias-acompanaran-las-familias-cundinamarca-durante-navidad-ano-nuevo"
-  },
-  {
-   "id": "desarticulada-estructura-criminal-que-generaba-violencia-rentas-ilegales-en-centro-cali",
-   "titulo": "Desarticulada estructura criminal que generaba violencia y rentas ilegales en el centro de Cali",
-   "lugar": "Cali",
-   "publicado": "2026-12-08T23:20:00.000Z",
-   "resumen": "En desarrollo de la estrategia institucional contra el crimen y la corrupción, la Policía Nacional de Colombia, a través de la Dirección de…",
-   "enlace": "https://www.policia.gov.co/noticia/desarticulada-estructura-criminal-que-generaba-violencia-rentas-ilegales-en-centro-cali"
-  },
-  {
-   "id": "policia-nacional-protege-vida-silvestre-con-rescate-un-mono-titi-en-narino",
-   "titulo": "Policía Nacional protege la vida silvestre con el rescate de un mono tití en Nariño",
-   "lugar": "Pupiales",
-   "publicado": "2026-12-08T22:45:34.000Z",
-   "resumen": "La protección de nuestra riqueza natural también se construye con acciones que salvan vidas.",
-   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-protege-vida-silvestre-con-rescate-un-mono-titi-en-narino"
-  },
-  {
-   "id": "policia-nacional-acompana-magia-navidad-protege-alegria-las-familias-en-neiva",
-   "titulo": "Policía Nacional acompaña la magia de la Navidad y protege la alegría de las familias en Neiva",
-   "lugar": "Neiva",
-   "publicado": "2026-12-08T21:37:47.000Z",
-   "resumen": "En medio de un ambiente de alegría, luces y espíritu navideño, la Policía Nacional acompañó a cientos de familias durante el Gran Desfile Navideño…",
-   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-acompana-magia-navidad-protege-alegria-las-familias-en-neiva"
-  },
-  {
-   "id": "policia-nacional-actua-para-proteger-las-mujeres-capturado-un-hombre-por-violencia",
-   "titulo": "Policía Nacional actúa para proteger a las mujeres: capturado un hombre por violencia intrafamiliar en Manizales",
-   "lugar": "Manizales",
-   "publicado": "2026-12-08T21:04:22.000Z",
-   "resumen": "En una acción orientada a proteger la vida, la integridad y los derechos de las mujeres, la Policía Nacional, a través de la Seccional de…",
-   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-actua-para-proteger-las-mujeres-capturado-un-hombre-por-violencia"
-  },
-  {
-   "id": "policia-nacional-protege-patrimonio-los-ganaderos-del-guaviare-con-dos-capturas-por",
-   "titulo": "Policía Nacional protege el patrimonio de los ganaderos del Guaviare con dos capturas por extorsión",
-   "lugar": "San José del Guaviare",
-   "publicado": "2026-12-08T20:48:01.000Z",
-   "resumen": "En una acción para proteger el patrimonio y la tranquilidad de los productores ganaderos, la Policía Nacional, a través del Grupo de Acción…",
-   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-protege-patrimonio-los-ganaderos-del-guaviare-con-dos-capturas-por"
-  },
-  {
-   "id": "policia-nacional-llega-los-hogares-san-pelayo-para-escuchar-proteger-las-familias",
-   "titulo": "Policía Nacional llega a los hogares de San Pelayo para escuchar y proteger a las familias",
-   "lugar": "San Pelayo",
-   "publicado": "2026-12-08T20:35:53.000Z",
-   "resumen": "Porque la seguridad también se construye escuchando a los ciudadanos, la Policía Nacional, a través del Grupo de Policía Comunitaria del municipio…",
-   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-llega-los-hogares-san-pelayo-para-escuchar-proteger-las-familias"
-  },
-  {
-   "id": "campo-tambien-cuenta-con-nuestra-proteccion-policia-nacional-acompana-campesinos",
-   "titulo": "¡El campo también cuenta con nuestra protección! Policía Nacional acompaña a campesinos y productores de Cereté",
-   "lugar": "Cereté",
-   "publicado": "2026-12-08T20:32:05.000Z",
-   "resumen": "Con el compromiso de proteger a quienes trabajan diariamente por el desarrollo del campo, la Policía Nacional, a través de la Seccional de…",
-   "enlace": "https://www.policia.gov.co/noticia/campo-tambien-cuenta-con-nuestra-proteccion-policia-nacional-acompana-campesinos"
-  },
-  {
-   "id": "policia-nacional-ilumina-seguridad-confianza-noche-velitas-en-monteria",
-   "titulo": "Policía Nacional ilumina de seguridad y confianza la Noche de Velitas en Montería",
-   "lugar": "Montería",
-   "publicado": "2026-12-08T20:28:38.000Z",
-   "resumen": "En una noche llena de luz, alegría y unión familiar, la Policía Nacional acompañó a cientos de ciudadanos durante la tradicional Noche de Velitas…",
-   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-ilumina-seguridad-confianza-noche-velitas-en-monteria"
   }
  ]
 }
