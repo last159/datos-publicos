@@ -1,8 +1,16 @@
 {
  "fuente": "Policía Nacional de Colombia",
  "url": "https://www.policia.gov.co/noticias",
- "descargado": "2026-12-15T08:45:27.785651Z",
+ "descargado": "2026-12-16T05:05:22.330422Z",
  "noticias": [
+  {
+   "id": "policia-nacional-protege-las-familias-turistas-baru-con-acciones-seguridad-prevencion",
+   "titulo": "Policía Nacional protege a las familias y turistas de Barú con acciones de seguridad y prevención",
+   "lugar": "Cartagena",
+   "publicado": "2026-12-14T20:46:13.000Z",
+   "resumen": "Cartagena, Bolívar. Con el propósito de que las familias y turistas disfruten de una temporada decembrina segura y tranquila, la…",
+   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-protege-las-familias-turistas-baru-con-acciones-seguridad-prevencion"
+  },
   {
    "id": "policia-nacional-graduo-16-ciudadanos-en-formacion-en-derechos-humanos-en-sachica-boyaca",
    "titulo": "Policía Nacional graduó a 16 ciudadanos en formación en Derechos Humanos en Sáchica, Boyacá",
@@ -20,6 +28,46 @@
    "enlace": "https://www.policia.gov.co/noticia/policia-nacional-golpea-las-finanzas-criminales-los-m-retira-375-kilos-marihuana"
   },
   {
+   "id": "policia-nacional-retira-circulacion-un-revolver-cinco-cartuchos-para-proteger-seguridad-en",
+   "titulo": "Policía Nacional retira de circulación un revólver y cinco cartuchos para proteger la seguridad en Cartagena",
+   "lugar": "Cartagena",
+   "publicado": "2026-12-12T21:39:57.000Z",
+   "resumen": "Cartagena, Bolívar. Como resultado de las acciones permanentes para proteger la vida y brindar tranquilidad a los ciudadanos, la…",
+   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-retira-circulacion-un-revolver-cinco-cartuchos-para-proteger-seguridad-en"
+  },
+  {
+   "id": "policia-nacional-recupera-motocicleta-electrica-turista-extranjero-captura-alias-arana-en",
+   "titulo": "Policía Nacional recupera motocicleta eléctrica de turista extranjero y captura a alias “Araña” en Cartagena",
+   "lugar": "Cartagena",
+   "publicado": "2026-12-11T16:21:52.000Z",
+   "resumen": "Cartagena, Bolívar. Como resultado de las acciones de vigilancia y prevención orientadas a proteger el patrimonio de ciudadanos y…",
+   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-recupera-motocicleta-electrica-turista-extranjero-captura-alias-arana-en"
+  },
+  {
+   "id": "policia-nacional-recupera-motocicleta-hurtada-protege-patrimonio-los-ciudadanos-en",
+   "titulo": "Policía Nacional recupera motocicleta hurtada y protege el patrimonio de los ciudadanos en Villavicencio",
+   "lugar": "Villavicencio",
+   "publicado": "2026-12-11T16:15:46.000Z",
+   "resumen": "Villavicencio, Meta. Como resultado de las acciones permanentes para proteger el patrimonio de los ciudadanos y prevenir el…",
+   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-recupera-motocicleta-hurtada-protege-patrimonio-los-ciudadanos-en"
+  },
+  {
+   "id": "policia-nacional-reconoce-labor-lideres-defensores-derechos-humanos",
+   "titulo": "La Policía Nacional reconoce la labor de líderes y defensores de derechos humanos",
+   "lugar": "Cúcuta",
+   "publicado": "2026-12-11T16:05:37.000Z",
+   "resumen": "En el marco de la conmemoración del día internacional de los derechos humanos, la policía metropolitana de cúcuta realizó un encuentro especial…",
+   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-reconoce-labor-lideres-defensores-derechos-humanos"
+  },
+  {
+   "id": "mas-diez-anos-transformando-servicio-policial-traves-del-dialogo-liderazgo",
+   "titulo": "Más de diez años transformando el servicio policial a través del diálogo y el liderazgo",
+   "lugar": "Bogotá",
+   "publicado": "2026-12-11T16:02:45.000Z",
+   "resumen": "La alianza de cooperación internacional entre la Policía Nacional de Colombia y la Policía de Suecia suma más de diez años construyendo confianza…",
+   "enlace": "https://www.policia.gov.co/noticia/mas-diez-anos-transformando-servicio-policial-traves-del-dialogo-liderazgo"
+  },
+  {
    "id": "policia-nacional-fortalece-convivencia-participacion-juvenil-durante-festival-comunitario",
    "titulo": "Policía Nacional fortalece la convivencia y la participación juvenil durante festival comunitario en Montería",
    "lugar": "Montería",
@@ -28,12 +76,28 @@
    "enlace": "https://www.policia.gov.co/noticia/policia-nacional-fortalece-convivencia-participacion-juvenil-durante-festival-comunitario"
   },
   {
+   "id": "policia-nacional-fortalece-seguridad-en-ipiales-con-captura-una-mujer-incautacion-40-dosis",
+   "titulo": "Policía Nacional fortalece la seguridad en Ipiales con la captura de una mujer y la incautación de 40 dosis de estupefacientes",
+   "lugar": "Ipiales",
+   "publicado": "2026-12-11T15:05:09.000Z",
+   "resumen": "En desarrollo de las acciones de vigilancia, prevención y control para fortalecer la seguridad ciudadana en el municipio de Ipiales, la Policía…",
+   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-fortalece-seguridad-en-ipiales-con-captura-una-mujer-incautacion-40-dosis"
+  },
+  {
    "id": "policia-nacional-promueve-una-navidad-sin-polvora-para-proteger-las-familias-en-tumaco",
    "titulo": "Policía Nacional promueve una Navidad sin pólvora para proteger a las familias en Tumaco",
    "lugar": "Tumaco",
    "publicado": "2026-12-11T14:44:58.000Z",
    "resumen": "Con el propósito de proteger la vida y contribuir a que las familias disfruten de unas festividades decembrinas seguras, la Policía Nacional, a…",
    "enlace": "https://www.policia.gov.co/noticia/policia-nacional-promueve-una-navidad-sin-polvora-para-proteger-las-familias-en-tumaco"
+  },
+  {
+   "id": "policia-nacional-recupera-elementos-telecomunicaciones-captura-un-hombre-por-presunto-hurto",
+   "titulo": "Policía Nacional recupera elementos de telecomunicaciones y captura a un hombre por presunto hurto en Armenia",
+   "lugar": "Armenia",
+   "publicado": "2026-12-11T14:41:12.000Z",
+   "resumen": "En desarrollo de las acciones de vigilancia y control para fortalecer la seguridad ciudadana, la Policía Nacional, a través de uniformados…",
+   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-recupera-elementos-telecomunicaciones-captura-un-hombre-por-presunto-hurto"
   },
   {
    "id": "policia-nacional-protege-patrimonio-ganaderos-transportadores-con-seis-detenciones-por",
@@ -178,70 +242,6 @@
    "publicado": "2026-12-10T19:27:09.000Z",
    "resumen": "Como resultado de las acciones permanentes para proteger la vida y brindar tranquilidad a los ciudadanos, la Policía Nacional logró retirar de…",
    "enlace": "https://www.policia.gov.co/noticia/policia-nacional-retira-circulacion-un-arma-fuego-nueve-cartuchos-para-proteger-seguridad"
-  },
-  {
-   "id": "mas-6000-articulos-pirotecnicos-fuera-circulacion-para-proteger-las-familias-en-villa-del",
-   "titulo": "Más de 6.000 artículos pirotécnicos fuera de circulación para proteger a las familias en Villa del Rosario",
-   "lugar": "Cúcuta",
-   "publicado": "2026-12-10T18:45:33.000Z",
-   "resumen": "Con el propósito de proteger la vida y la integridad de las familias durante las celebraciones de Navidad y fin de año, la Policía Nacional, a…",
-   "enlace": "https://www.policia.gov.co/noticia/mas-6000-articulos-pirotecnicos-fuera-circulacion-para-proteger-las-familias-en-villa-del"
-  },
-  {
-   "id": "rapida-respuesta-policia-nacional-permite-ubicar-capturar-dos-presuntos-implicados-en-un",
-   "titulo": "Rápida respuesta de la Policía Nacional permite ubicar y capturar a dos presuntos implicados en un homicidio en Manizales",
-   "lugar": "Manizales",
-   "publicado": "2026-12-10T17:06:02.000Z",
-   "resumen": "La Policía Nacional continúa entregando resultados para la protección de la vida y la seguridad de los habitantes de Manizales.",
-   "enlace": "https://www.policia.gov.co/noticia/rapida-respuesta-policia-nacional-permite-ubicar-capturar-dos-presuntos-implicados-en-un"
-  },
-  {
-   "id": "policia-nacional-protege-ninos-ninas-adolescentes-del-trafico-drogas-en-ipiales",
-   "titulo": "Policía Nacional protege a niños, niñas y adolescentes del tráfico de drogas en Ipiales",
-   "lugar": "Ipiales",
-   "publicado": "2026-12-10T16:13:27.000Z",
-   "resumen": "En desarrollo de acciones investigativas y operativas orientadas a proteger la integridad de niños, niñas y adolescentes, la Policía Nacional…",
-   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-protege-ninos-ninas-adolescentes-del-trafico-drogas-en-ipiales"
-  },
-  {
-   "id": "controles-policia-nacional-en-terminal-transporte-armenia-permiten-capturar-un-requerido",
-   "titulo": "Controles de la Policía Nacional en la Terminal de Transporte de Armenia permiten capturar a un requerido por la justicia",
-   "lugar": "Armenia",
-   "publicado": "2026-12-10T15:57:53.000Z",
-   "resumen": "Como resultado de las actividades de prevención y control desarrolladas para garantizar la seguridad de los ciudadanos, la Policía Nacional, en…",
-   "enlace": "https://www.policia.gov.co/noticia/controles-policia-nacional-en-terminal-transporte-armenia-permiten-capturar-un-requerido"
-  },
-  {
-   "id": "presencia-policial-fortalece-seguridad-comerciantes-ciudadanos-en-monteria",
-   "titulo": "Presencia policial fortalece la seguridad de comerciantes y ciudadanos en Montería",
-   "lugar": "Montería",
-   "publicado": "2026-12-09T16:36:43.000Z",
-   "resumen": "En el marco de las estrategias institucionales orientadas a preservar la convivencia y la seguridad ciudadana, la Policía Metropolitana de…",
-   "enlace": "https://www.policia.gov.co/noticia/presencia-policial-fortalece-seguridad-comerciantes-ciudadanos-en-monteria"
-  },
-  {
-   "id": "ciudadana-ejemplar-fue-homenajeada-por-su-compromiso-con-convivencia-bienestar-san-pelayo",
-   "titulo": "Ciudadana ejemplar fue homenajeada por su compromiso con la convivencia y el bienestar de San Pelayo",
-   "lugar": "San Pelayo",
-   "publicado": "2026-12-09T16:33:10.000Z",
-   "resumen": "En una significativa muestra de cercanía y reconocimiento a los ciudadanos que aportan al desarrollo de sus comunidades, la Policía Nacional…",
-   "enlace": "https://www.policia.gov.co/noticia/ciudadana-ejemplar-fue-homenajeada-por-su-compromiso-con-convivencia-bienestar-san-pelayo"
-  },
-  {
-   "id": "policia-comunitaria-fortalece-seguridad-prevencion-junto-los-habitantes-cienaga-oro",
-   "titulo": "Policía Comunitaria fortalece la seguridad y la prevención junto a los habitantes de Ciénaga de Oro",
-   "lugar": "Ciénaga de Oro",
-   "publicado": "2026-12-09T16:29:16.000Z",
-   "resumen": "La Policía Nacional, a través de la Policía Comunitaria, desarrolló actividades de prevención puerta a puerta en el barrio San José, con el…",
-   "enlace": "https://www.policia.gov.co/noticia/policia-comunitaria-fortalece-seguridad-prevencion-junto-los-habitantes-cienaga-oro"
-  },
-  {
-   "id": "motocicleta-requerida-por-hurto-fue-recuperada-puesta-nuevamente-disposicion-las",
-   "titulo": "Motocicleta requerida por hurto fue recuperada y puesta nuevamente a disposición de las autoridades",
-   "lugar": "Montería",
-   "publicado": "2026-12-09T16:22:17.000Z",
-   "resumen": "En desarrollo de las estrategias de prevención y control orientadas a combatir el delito y fortalecer la seguridad ciudadana, uniformados de la…",
-   "enlace": "https://www.policia.gov.co/noticia/motocicleta-requerida-por-hurto-fue-recuperada-puesta-nuevamente-disposicion-las"
   }
  ]
 }
