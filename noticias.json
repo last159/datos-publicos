@@ -1,7 +1,7 @@
 {
  "fuente": "Policía Nacional de Colombia",
  "url": "https://www.policia.gov.co/noticias",
- "descargado": "2026-12-16T05:05:22.330422Z",
+ "descargado": "2026-12-16T20:21:11.848962Z",
  "noticias": [
   {
    "id": "policia-nacional-protege-las-familias-turistas-baru-con-acciones-seguridad-prevencion",
@@ -34,6 +34,14 @@
    "publicado": "2026-12-12T21:39:57.000Z",
    "resumen": "Cartagena, Bolívar. Como resultado de las acciones permanentes para proteger la vida y brindar tranquilidad a los ciudadanos, la…",
    "enlace": "https://www.policia.gov.co/noticia/policia-nacional-retira-circulacion-un-revolver-cinco-cartuchos-para-proteger-seguridad-en"
+  },
+  {
+   "id": "policia-nacional-fortalece-seguridad-en-tumaco-con-contundente-golpe-estructura-armada",
+   "titulo": "Policía Nacional fortalece la seguridad en Tumaco con contundente golpe a estructura armada residual",
+   "lugar": "Tumaco",
+   "publicado": "2026-12-11T16:52:10.000Z",
+   "resumen": "En desarrollo de las acciones orientadas a fortalecer la seguridad y proteger la tranquilidad de los habitantes de Tumaco, la Policía Nacional, en…",
+   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-fortalece-seguridad-en-tumaco-con-contundente-golpe-estructura-armada"
   },
   {
    "id": "policia-nacional-recupera-motocicleta-electrica-turista-extranjero-captura-alias-arana-en",
@@ -234,14 +242,6 @@
    "publicado": "2026-12-10T20:24:14.000Z",
    "resumen": "Montería, Córdoba. En una acción orientada a proteger la vida, la integridad y la tranquilidad de los ciudadanos, la Policía…",
    "enlace": "https://www.policia.gov.co/noticia/rapida-reaccion-policia-nacional-permite-capturar-presunto-agresor-proteger-seguridad-en"
-  },
-  {
-   "id": "policia-nacional-retira-circulacion-un-arma-fuego-nueve-cartuchos-para-proteger-seguridad",
-   "titulo": "Policía Nacional retira de circulación un arma de fuego y nueve cartuchos para proteger la seguridad en Taminango",
-   "lugar": "Taminango",
-   "publicado": "2026-12-10T19:27:09.000Z",
-   "resumen": "Como resultado de las acciones permanentes para proteger la vida y brindar tranquilidad a los ciudadanos, la Policía Nacional logró retirar de…",
-   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-retira-circulacion-un-arma-fuego-nueve-cartuchos-para-proteger-seguridad"
   }
  ]
 }
