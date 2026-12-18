@@ -1,8 +1,32 @@
 {
  "fuente": "Policía Nacional de Colombia",
  "url": "https://www.policia.gov.co/noticias",
- "descargado": "2026-12-17T21:22:43.839470Z",
+ "descargado": "2026-12-18T02:29:26.276509Z",
  "noticias": [
+  {
+   "id": "rapida-reaccion-policia-nacional-permite-recuperar-elemento-hurtado-capturar-un-hombre-en",
+   "titulo": "Rápida reacción de la Policía Nacional permite recuperar elemento hurtado y capturar a un hombre en Montería",
+   "lugar": "Montería",
+   "publicado": "2026-12-16T21:59:59.000Z",
+   "resumen": "Montería, Córdoba. En desarrollo de las estrategias institucionales orientadas a proteger el patrimonio económico de los…",
+   "enlace": "https://www.policia.gov.co/noticia/rapida-reaccion-policia-nacional-permite-recuperar-elemento-hurtado-capturar-un-hombre-en"
+  },
+  {
+   "id": "policia-nacional-refuerza-seguridad-en-mercadito-del-sur-para-unas-compras-navidenas",
+   "titulo": "Policía Nacional refuerza la seguridad en el Mercadito del Sur para unas compras navideñas tranquilas",
+   "lugar": "Montería",
+   "publicado": "2026-12-16T21:53:26.000Z",
+   "resumen": "Montería, Córdoba. Con el propósito de fortalecer la seguridad ciudadana y brindar tranquilidad a las familias durante las…",
+   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-refuerza-seguridad-en-mercadito-del-sur-para-unas-compras-navidenas"
+  },
+  {
+   "id": "policia-nacional-refuerza-seguridad-en-monteria-con-captura-por-presunto-trafico",
+   "titulo": "Policía Nacional refuerza la seguridad en Montería con captura por presunto tráfico de estupefacientes",
+   "lugar": "Montería",
+   "publicado": "2026-12-16T21:50:17.000Z",
+   "resumen": "Montería, Córdoba. En desarrollo de las estrategias institucionales orientadas a fortalecer la seguridad ciudadana, proteger la…",
+   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-refuerza-seguridad-en-monteria-con-captura-por-presunto-trafico"
+  },
   {
    "id": "policia-nacional-captura-alias-camaleon-fortalece-seguridad-en-centro-historico",
    "titulo": "Policía Nacional captura a alias “Camaleón” y fortalece la seguridad en el Centro Histórico",
@@ -20,12 +44,44 @@
    "enlace": "https://www.policia.gov.co/noticia/policia-nacional-incauta-12-kilos-polvora-refuerza-seguridad-durante-temporada-navidena-en"
   },
   {
+   "id": "3266-estudiantes-inician-su-formacion-policial-con-compromiso-servir-proteger-colombia",
+   "titulo": "3.266 estudiantes inician su formación policial con el compromiso de servir y proteger a Colombia",
+   "lugar": "Bogotá",
+   "publicado": "2026-12-16T16:49:03.000Z",
+   "resumen": "Con la vocación de servir, proteger la vida y contribuir a la seguridad de los colombianos, 3.266 estudiantes inician su proceso de…",
+   "enlace": "https://www.policia.gov.co/noticia/3266-estudiantes-inician-su-formacion-policial-con-compromiso-servir-proteger-colombia"
+  },
+  {
+   "id": "policia-nacional-protege-los-derechos-ninez-con-captura-por-presunto-delito-sexual-en-choco",
+   "titulo": "Policía Nacional protege los derechos de la niñez con captura por presunto delito sexual en Chocó",
+   "lugar": "Istmina",
+   "publicado": "2026-12-16T16:42:29.000Z",
+   "resumen": "Istmina, Chocó. En desarrollo de las acciones institucionales orientadas a proteger la integridad y los derechos de los niños,…",
+   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-protege-los-derechos-ninez-con-captura-por-presunto-delito-sexual-en-choco"
+  },
+  {
+   "id": "20-anos-seleccionando-vocaciones-servicio-direccion-incorporacion-proyecta-futuro-policia",
+   "titulo": "20 años seleccionando vocaciones de servicio: la Dirección de Incorporación proyecta el futuro de la Policía Nacional",
+   "lugar": "Bogotá",
+   "publicado": "2026-12-16T16:42:19.000Z",
+   "resumen": "La Dirección de Incorporación de la Policía Nacional conmemora 20 años de trayectoria institucional , consolidándose como una…",
+   "enlace": "https://www.policia.gov.co/noticia/20-anos-seleccionando-vocaciones-servicio-direccion-incorporacion-proyecta-futuro-policia"
+  },
+  {
    "id": "policia-nacional-lleva-alegria-esperanza-familias-campesinas-monteria-durante-navidad",
    "titulo": "Policía Nacional lleva alegría y esperanza a familias campesinas de Montería durante la Navidad",
    "lugar": "Montería",
    "publicado": "2026-12-16T15:25:43.000Z",
    "resumen": "Montería, Córdoba. Con el propósito de fortalecer los lazos de confianza, promover la integración comunitaria y llevar un mensaje…",
    "enlace": "https://www.policia.gov.co/noticia/policia-nacional-lleva-alegria-esperanza-familias-campesinas-monteria-durante-navidad"
+  },
+  {
+   "id": "policia-nacional-fortalece-proteccion-las-familias-con-captura-por-orden-judicial-en-choco",
+   "titulo": "Policía Nacional fortalece la protección de las familias con captura por orden judicial en Chocó",
+   "lugar": "Quibdó",
+   "publicado": "2026-12-16T15:21:01.000Z",
+   "resumen": "En desarrollo de las actividades de registro, control y verificación de antecedentes, uniformados de la Policía Nacional, adscritos a la Estación…",
+   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-fortalece-proteccion-las-familias-con-captura-por-orden-judicial-en-choco"
   },
   {
    "id": "policia-nacional-incauta-cinco-celulares-en-monteria-refuerza-los-controles-contra-comercio",
@@ -66,6 +122,14 @@
    "publicado": "2026-12-15T19:28:53.000Z",
    "resumen": "En el marco de la ofensiva permanente contra el hurto de automotores y la receptación, la Policía Nacional, a través de la Unidad Básica de…",
    "enlace": "https://www.policia.gov.co/noticia/policia-nacional-recupera-vehiculos-autopartes-avaluados-en-620-millones-en-santander"
+  },
+  {
+   "id": "rapida-reaccion-policia-nacional-permite-capturar-un-hombre-senalado-hurtar-40-millones",
+   "titulo": "Rápida reacción de la Policía Nacional permite capturar a un hombre señalado de hurtar 40 millones de pesos en Valledupar",
+   "lugar": "Valledupar",
+   "publicado": "2026-12-15T17:21:54.000Z",
+   "resumen": "La rápida reacción de las patrullas de vigilancia de la Policía Nacional permitió la captura en flagrancia de un hombre de 42 años, señalado de…",
+   "enlace": "https://www.policia.gov.co/noticia/rapida-reaccion-policia-nacional-permite-capturar-un-hombre-senalado-hurtar-40-millones"
   },
   {
    "id": "policia-nacional-fortalece-su-capacidad-respuesta-con-32-nuevos-medios-movilidad-en",
@@ -178,70 +242,6 @@
    "publicado": "2026-12-14T19:29:08.000Z",
    "resumen": "Porque los sueños no tienen edad y nunca es tarde para vivir momentos inolvidables, la Policía Nacional, a través de la Policía Comunitaria de la…",
    "enlace": "https://www.policia.gov.co/noticia/los-suenos-no-tienen-edad-policia-nacional-celebro-los-quince-anos-30-mujeres-adultas"
-  },
-  {
-   "id": "policia-nacional-graduo-16-ciudadanos-en-formacion-en-derechos-humanos-en-sachica-boyaca",
-   "titulo": "Policía Nacional graduó a 16 ciudadanos en formación en Derechos Humanos en Sáchica, Boyacá",
-   "lugar": "Sáchica",
-   "publicado": "2026-12-14T18:42:01.000Z",
-   "resumen": "En el municipio de Sáchica, Boyacá, la Policía Nacional, en articulación con las autoridades político-administrativas, desarrolló el taller en…",
-   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-graduo-16-ciudadanos-en-formacion-en-derechos-humanos-en-sachica-boyaca"
-  },
-  {
-   "id": "policia-nacional-evita-comercializacion-240-cigarrillos-marihuana-captura-dos-personas-en",
-   "titulo": "Policía Nacional evita la comercialización de 240 cigarrillos de marihuana y captura a dos personas en Cúcuta",
-   "lugar": "Cúcuta",
-   "publicado": "2026-12-14T15:12:33.000Z",
-   "resumen": "En desarrollo de la estrategia \"Esmeralda\", orientada a contrarrestar el tráfico local de estupefacientes y enmarcada en el Bloque Operativo de…",
-   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-evita-comercializacion-240-cigarrillos-marihuana-captura-dos-personas-en"
-  },
-  {
-   "id": "policia-nacional-logra-seis-capturas-recupera-tres-motocicletas-durante-operativos-en-neiva",
-   "titulo": "Policía Nacional logra seis capturas y recupera tres motocicletas durante operativos en Neiva",
-   "lugar": "Neiva",
-   "publicado": "2026-12-14T15:05:56.000Z",
-   "resumen": "En desarrollo de las actividades de prevención, vigilancia y control contempladas en el Plan Cazador, la Policía Nacional, a través de la Policía…",
-   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-logra-seis-capturas-recupera-tres-motocicletas-durante-operativos-en-neiva"
-  },
-  {
-   "id": "policia-nacional-recupera-3600000-hurtados-una-docente-mediante-modalidad-del-cambiazo",
-   "titulo": "Policía Nacional recupera $3.600.000 hurtados a una docente mediante la modalidad del \"cambiazo\"",
-   "lugar": "La Plata",
-   "publicado": "2026-12-14T14:59:59.000Z",
-   "resumen": "En desarrollo del Plan Navidad 2026, bajo el lema \"Servir es estar presentes\", y como parte de las acciones de prevención, vigilancia y…",
-   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-recupera-3600000-hurtados-una-docente-mediante-modalidad-del-cambiazo"
-  },
-  {
-   "id": "policia-nacional-retira-circulacion-cinco-armas-fuego-captura-tres-personas-en-paipa",
-   "titulo": "Policía Nacional retira de circulación cinco armas de fuego y captura a tres personas en Paipa",
-   "lugar": "Paipa",
-   "publicado": "2026-12-14T14:19:23.000Z",
-   "resumen": "En desarrollo de las acciones operativas y preventivas orientadas a proteger la vida, contrarrestar el porte ilegal de armas de fuego y garantizar…",
-   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-retira-circulacion-cinco-armas-fuego-captura-tres-personas-en-paipa"
-  },
-  {
-   "id": "axel-canino-policia-nacional-que-detecto-una-encomienda-con-marihuana-en-manizales",
-   "titulo": "Axel, el canino de la Policía Nacional que detectó una encomienda con marihuana en Manizales",
-   "lugar": "Manizales",
-   "publicado": "2026-12-13T21:48:37.000Z",
-   "resumen": "En desarrollo de las acciones de prevención y control orientadas a contrarrestar el tráfico de estupefacientes y proteger la seguridad ciudadana,…",
-   "enlace": "https://www.policia.gov.co/noticia/axel-canino-policia-nacional-que-detecto-una-encomienda-con-marihuana-en-manizales"
-  },
-  {
-   "id": "policia-nacional-golpea-las-finanzas-criminales-los-m-retira-375-kilos-marihuana",
-   "titulo": "Policía Nacional golpea las finanzas criminales de “Los de la M” y retira 37,5 kilos de marihuana de circulación",
-   "lugar": "Barrancabermeja",
-   "publicado": "2026-12-13T16:01:05.000Z",
-   "resumen": "La Policía Nacional continúa obteniendo resultados contundentes para proteger a las comunidades y contrarrestar las economías ilícitas.",
-   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-golpea-las-finanzas-criminales-los-m-retira-375-kilos-marihuana"
-  },
-  {
-   "id": "policia-nacional-retira-circulacion-un-revolver-cinco-cartuchos-para-proteger-seguridad-en",
-   "titulo": "Policía Nacional retira de circulación un revólver y cinco cartuchos para proteger la seguridad en Cartagena",
-   "lugar": "Cartagena",
-   "publicado": "2026-12-12T21:39:57.000Z",
-   "resumen": "Cartagena, Bolívar. Como resultado de las acciones permanentes para proteger la vida y brindar tranquilidad a los ciudadanos, la…",
-   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-retira-circulacion-un-revolver-cinco-cartuchos-para-proteger-seguridad-en"
   }
  ]
 }
