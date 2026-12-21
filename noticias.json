@@ -1,8 +1,16 @@
 {
  "fuente": "Policía Nacional de Colombia",
  "url": "https://www.policia.gov.co/noticias",
- "descargado": "2026-12-18T02:29:26.276509Z",
+ "descargado": "2026-12-21T20:19:26.026536Z",
  "noticias": [
+  {
+   "id": "operacion-internacional-permitio-rescatar-29-victimas-explotacion-sexual-capturar-14",
+   "titulo": "Operación internacional permitió rescatar 29 víctimas de explotación sexual y capturar a 14 integrantes de “Los Soles”.",
+   "lugar": "El Cerrito",
+   "publicado": "2026-12-21T12:00:00.000Z",
+   "resumen": "Una operación internacional permitió liberar a 29 víctimas de explotación sexual y capturar a 14 presuntos integrantes de la red…",
+   "enlace": "https://www.policia.gov.co/noticia/operacion-internacional-permitio-rescatar-29-victimas-explotacion-sexual-capturar-14"
+  },
   {
    "id": "rapida-reaccion-policia-nacional-permite-recuperar-elemento-hurtado-capturar-un-hombre-en",
    "titulo": "Rápida reacción de la Policía Nacional permite recuperar elemento hurtado y capturar a un hombre en Montería",
@@ -234,14 +242,6 @@
    "publicado": "2026-12-14T19:39:44.000Z",
    "resumen": "En desarrollo de las acciones de vigilancia y prevención orientadas a proteger la vida, preservar la tranquilidad y garantizar la convivencia…",
    "enlace": "https://www.policia.gov.co/noticia/policia-nacional-interviene-oportunamente-en-una-rina-captura-una-mujer-en-pijao"
-  },
-  {
-   "id": "los-suenos-no-tienen-edad-policia-nacional-celebro-los-quince-anos-30-mujeres-adultas",
-   "titulo": "¡Los sueños no tienen edad! Policía Nacional celebró los quince años de 30 mujeres adultas mayores en Cúcuta",
-   "lugar": "Cúcuta",
-   "publicado": "2026-12-14T19:29:08.000Z",
-   "resumen": "Porque los sueños no tienen edad y nunca es tarde para vivir momentos inolvidables, la Policía Nacional, a través de la Policía Comunitaria de la…",
-   "enlace": "https://www.policia.gov.co/noticia/los-suenos-no-tienen-edad-policia-nacional-celebro-los-quince-anos-30-mujeres-adultas"
   }
  ]
 }
