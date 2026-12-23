@@ -1,7 +1,7 @@
 {
  "fuente": "Policía Nacional de Colombia",
  "url": "https://www.policia.gov.co/noticias",
- "descargado": "2026-12-22T18:01:14.921893Z",
+ "descargado": "2026-12-23T03:23:43.246382Z",
  "noticias": [
   {
    "id": "controles-policiales-en-armenia-permiten-capturar-un-hombre-e-incautar-un-arma-fuego",
@@ -116,12 +116,36 @@
    "enlace": "https://www.policia.gov.co/noticia/operacion-internacional-permitio-rescatar-29-victimas-explotacion-sexual-capturar-14"
   },
   {
+   "id": "30-cajas-polvora-fueron-detectadas-por-policia-nacional-en-controles-para-proteger-vida-en",
+   "titulo": "30 cajas de pólvora fueron detectadas por la Policía Nacional en controles para proteger la vida en Guaviare",
+   "lugar": "San José del Guaviare",
+   "publicado": "2026-12-20T22:16:42.000Z",
+   "resumen": "Con el propósito de proteger la vida, prevenir accidentes y fortalecer la seguridad durante las celebraciones de fin de año, la Policía Nacional,…",
+   "enlace": "https://www.policia.gov.co/noticia/30-cajas-polvora-fueron-detectadas-por-policia-nacional-en-controles-para-proteger-vida-en"
+  },
+  {
    "id": "policia-nacional-entrega-resultados-que-contribuyen-una-navidad-mas-segura-en-neiva-11",
    "titulo": "Policía Nacional entrega resultados que contribuyen a una Navidad más segura en Neiva: 11 capturados y seis motocicletas recuperadas",
    "lugar": "Neiva",
    "publicado": "2026-12-20T21:46:53.000Z",
    "resumen": "En el marco del Plan Navidad, \"En Navidad, servir es estar presentes\", la Policía Nacional en Neiva continúa desplegando sus capacidades…",
    "enlace": "https://www.policia.gov.co/noticia/policia-nacional-entrega-resultados-que-contribuyen-una-navidad-mas-segura-en-neiva-11"
+  },
+  {
+   "id": "policia-nacional-promueve-una-navidad-segura-para-proteger-ninos-ninas-adolescentes-en",
+   "titulo": "Policía Nacional promueve una Navidad segura para proteger a niños, niñas y adolescentes en Neiva",
+   "lugar": "Neiva",
+   "publicado": "2026-12-20T21:10:51.000Z",
+   "resumen": "Con el propósito de proteger la vida y la integridad de niños, niñas y adolescentes durante las celebraciones de fin de año, la Policía Nacional,…",
+   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-promueve-una-navidad-segura-para-proteger-ninos-ninas-adolescentes-en"
+  },
+  {
+   "id": "una-navidad-que-transforma-vidas-policia-nacional-llevo-bienestar-esperanza-una-familia-en",
+   "titulo": "Una Navidad que transforma vidas: Policía Nacional llevó bienestar y esperanza a una familia en Neiva",
+   "lugar": "Neiva",
+   "publicado": "2026-12-20T21:06:27.000Z",
+   "resumen": "En el marco del Plan Navidad \"En Navidad, servir es estar presentes\", la Policía Nacional, a través del Grupo de Policía Comunitaria, llegó al…",
+   "enlace": "https://www.policia.gov.co/noticia/una-navidad-que-transforma-vidas-policia-nacional-llevo-bienestar-esperanza-una-familia-en"
   },
   {
    "id": "policia-nacional-retira-circulacion-811-articulos-pirotecnicos-para-proteger-ninez-en",
@@ -218,30 +242,6 @@
    "publicado": "2026-12-17T13:41:48.000Z",
    "resumen": "Santa Rosa de Cabal, Risaralda. En desarrollo de las estrategias operativas orientadas a fortalecer la seguridad ciudadana,…",
    "enlace": "https://www.policia.gov.co/noticia/policia-nacional-golpea-microtrafico-en-santa-rosa-cabal-con-dos-capturas-incautacion-un"
-  },
-  {
-   "id": "policia-nacional-protege-al-gremio-bicitaxistas-en-soacha-con-dos-capturas-por-extorsion",
-   "titulo": "Policía Nacional protege al gremio de bicitaxistas en Soacha con dos capturas por extorsión",
-   "lugar": "Soacha",
-   "publicado": "2026-12-16T23:55:11.000Z",
-   "resumen": "Soacha, Cundinamarca. En desarrollo de las acciones operativas orientadas a proteger la integridad y el patrimonio económico de…",
-   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-protege-al-gremio-bicitaxistas-en-soacha-con-dos-capturas-por-extorsion"
-  },
-  {
-   "id": "rapida-reaccion-policia-nacional-permite-recuperar-elemento-hurtado-capturar-un-hombre-en",
-   "titulo": "Rápida reacción de la Policía Nacional permite recuperar elemento hurtado y capturar a un hombre en Montería",
-   "lugar": "Montería",
-   "publicado": "2026-12-16T21:59:59.000Z",
-   "resumen": "Montería, Córdoba. En desarrollo de las estrategias institucionales orientadas a proteger el patrimonio económico de los…",
-   "enlace": "https://www.policia.gov.co/noticia/rapida-reaccion-policia-nacional-permite-recuperar-elemento-hurtado-capturar-un-hombre-en"
-  },
-  {
-   "id": "policia-nacional-refuerza-seguridad-en-mercadito-del-sur-para-unas-compras-navidenas",
-   "titulo": "Policía Nacional refuerza la seguridad en el Mercadito del Sur para unas compras navideñas tranquilas",
-   "lugar": "Montería",
-   "publicado": "2026-12-16T21:53:26.000Z",
-   "resumen": "Montería, Córdoba. Con el propósito de fortalecer la seguridad ciudadana y brindar tranquilidad a las familias durante las…",
-   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-refuerza-seguridad-en-mercadito-del-sur-para-unas-compras-navidenas"
   }
  ]
 }
