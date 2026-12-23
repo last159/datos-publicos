@@ -1,8 +1,72 @@
 {
  "fuente": "Policía Nacional de Colombia",
  "url": "https://www.policia.gov.co/noticias",
- "descargado": "2026-12-23T03:23:43.246382Z",
+ "descargado": "2026-12-23T17:57:39.722281Z",
  "noticias": [
+  {
+   "id": "policia-nacional-capturo-en-flagrancia-alias-teo-por-extorsion-en-centro-manizales",
+   "titulo": "La Policía Nacional capturó en flagrancia a alias “teo” por extorsión en el centro de manizales",
+   "lugar": "Manizales",
+   "publicado": "2026-12-23T00:40:17.000Z",
+   "resumen": "En desarrollo de las acciones contra la extorsión, la Policía Metropolitana de Manizales, a través del GAULA y en coordinación con la…",
+   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-capturo-en-flagrancia-alias-teo-por-extorsion-en-centro-manizales"
+  },
+  {
+   "id": "policia-nacional-presenta-estrategia-seguridad-para-feria-cali-en-su-version-ndeg-69",
+   "titulo": "La Policía Nacional presenta la estrategia de seguridad para la Feria de Cali en su versión N° 69",
+   "lugar": "Cali",
+   "publicado": "2026-12-22T22:48:40.000Z",
+   "resumen": "La Policía Nacional ya tiene listos los dispositivos de seguridad para la versión Nro.",
+   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-presenta-estrategia-seguridad-para-feria-cali-en-su-version-ndeg-69"
+  },
+  {
+   "id": "policia-nacional-capturo-en-flagrancia-un-hombre-por-delito-homicidio-en-tame-arauca",
+   "titulo": "Policía Nacional capturó en flagrancia a un hombre por el delito de homicidio en Tame, Arauca",
+   "lugar": "Tame",
+   "publicado": "2026-12-22T22:36:48.000Z",
+   "resumen": "Arauca.",
+   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-capturo-en-flagrancia-un-hombre-por-delito-homicidio-en-tame-arauca"
+  },
+  {
+   "id": "policia-capturo-un-hombre-recupero-motocicleta-hurtada-en-barrio-las-granjas-neiva",
+   "titulo": "Policía capturó a un hombre y recuperó motocicleta hurtada en el barrio Las Granjas de Neiva",
+   "lugar": "Neiva",
+   "publicado": "2026-12-22T22:30:16.000Z",
+   "resumen": "Neiva - Huila.",
+   "enlace": "https://www.policia.gov.co/noticia/policia-capturo-un-hombre-recupero-motocicleta-hurtada-en-barrio-las-granjas-neiva"
+  },
+  {
+   "id": "en-controles-preventivos-policia-capturo-un-hombre-por-porte-ilegal-arma-fuego-en",
+   "titulo": "En controles preventivos, la Policía capturó a un hombre por porte ilegal de arma de fuego en Villavicencio",
+   "lugar": "Villavicencio",
+   "publicado": "2026-12-22T22:15:14.000Z",
+   "resumen": "Villavicencio, Meta. En desarrollo de las actividades de prevención, registro y control, la Policía Nacional, adscritos al…",
+   "enlace": "https://www.policia.gov.co/noticia/en-controles-preventivos-policia-capturo-un-hombre-por-porte-ilegal-arma-fuego-en"
+  },
+  {
+   "id": "hallazgo-e-incautacion-estupefacientes-en-modalidad-encomienda",
+   "titulo": "Hallazgo e incautación de estupefacientes en modalidad de encomienda",
+   "lugar": "Sincelejo",
+   "publicado": "2026-12-22T21:57:42.000Z",
+   "resumen": "Sincelejo. La Policía Nacional en el departamento de Sucre continúa fortaleciendo las acciones de prevención y control contra el…",
+   "enlace": "https://www.policia.gov.co/noticia/hallazgo-e-incautacion-estupefacientes-en-modalidad-encomienda"
+  },
+  {
+   "id": "cayo-alias-winny-pooh-senalado-cabecilla-un-grupo-armado-ilegal",
+   "titulo": "Cayó alias “Winny Pooh”, señalado cabecilla de un grupo armado ilegal",
+   "lugar": "Soacha",
+   "publicado": "2026-12-22T15:50:58.000Z",
+   "resumen": "En un importante resultado operacional contra las estructuras criminales, la Policía Nacional, a través de la Seccional de Investigación Criminal…",
+   "enlace": "https://www.policia.gov.co/noticia/cayo-alias-winny-pooh-senalado-cabecilla-un-grupo-armado-ilegal"
+  },
+  {
+   "id": "policia-nacional-refuerza-controles-en-expendios-licor-para-proteger-ninos-ninas",
+   "titulo": "La Policía Nacional refuerza controles en expendios de licor para proteger a niños, niñas y adolescentes en montería",
+   "lugar": "Montería",
+   "publicado": "2026-12-22T13:38:36.000Z",
+   "resumen": "Montería, Córdoba. En el marco de la estrategia de Protección a la Adolescencia e Infancia Segura y bajo el lema institucional «…",
+   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-refuerza-controles-en-expendios-licor-para-proteger-ninos-ninas"
+  },
   {
    "id": "controles-policiales-en-armenia-permiten-capturar-un-hombre-e-incautar-un-arma-fuego",
    "titulo": "Controles policiales en Armenia permiten capturar a un hombre e incautar un arma de fuego",
@@ -18,6 +82,14 @@
    "publicado": "2026-12-21T23:07:04.000Z",
    "resumen": "La articulación de las capacidades tecnológicas y operativas de la Policía Nacional continúa dando resultados para proteger la vida y la seguridad…",
    "enlace": "https://www.policia.gov.co/noticia/camaras-seguridad-rapida-reaccion-policial-permiten-capturar-un-hombre-armado-en-manizales"
+  },
+  {
+   "id": "policia-nacional-captura-por-orden-judicial-un-hombre-por-presuntos-actos-sexuales-con",
+   "titulo": "Policía Nacional captura por orden judicial a un hombre por presuntos actos sexuales con menor de 14 años en Neiva",
+   "lugar": "Neiva",
+   "publicado": "2026-12-21T22:28:06.000Z",
+   "resumen": "Neiva – Huila.",
+   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-captura-por-orden-judicial-un-hombre-por-presuntos-actos-sexuales-con"
   },
   {
    "id": "policia-nacional-promueve-vacaciones-seguras-en-neiva-con-controles-preventivos-en-piscinas",
@@ -170,78 +242,6 @@
    "publicado": "2026-12-20T16:55:37.000Z",
    "resumen": "En desarrollo de las estrategias operativas para fortalecer la seguridad y la convivencia ciudadana, la Policía Nacional, a través de sus unidades…",
    "enlace": "https://www.policia.gov.co/noticia/policia-nacional-fortalece-seguridad-en-monteria-evita-circulacion-25-cigarrillos-con"
-  },
-  {
-   "id": "policia-nacional-exalta-vocacion-servicio-46-uniformados-que-trabajan-por-seguridad-los",
-   "titulo": "Policía Nacional exalta la vocación de servicio de 46 uniformados que trabajan por la seguridad de los magdalenenses",
-   "lugar": "Santa Marta",
-   "publicado": "2026-12-19T20:32:30.000Z",
-   "resumen": "La Policía Nacional en el Magdalena rindió homenaje a 46 uniformados que, con su compromiso, disciplina y vocación de servicio, han contribuido a…",
-   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-exalta-vocacion-servicio-46-uniformados-que-trabajan-por-seguridad-los"
-  },
-  {
-   "id": "policia-nacional-golpea-las-finanzas-del-grupo-delincuencial-los-zombis-con-ocho-capturas",
-   "titulo": "Policía Nacional golpea las finanzas del grupo delincuencial \"Los Zombis\" con ocho capturas en Apartadó",
-   "lugar": "Apartadó",
-   "publicado": "2026-12-17T20:23:30.000Z",
-   "resumen": "Apartadó, Antioquia. En desarrollo de las estrategias operativas orientadas a fortalecer la seguridad ciudadana y contrarrestar…",
-   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-golpea-las-finanzas-del-grupo-delincuencial-los-zombis-con-ocho-capturas"
-  },
-  {
-   "id": "comandante-policia-en-choco-asciende-coronel-un-reconocimiento-su-trayectoria-vocacion",
-   "titulo": "Comandante de la Policía en Chocó asciende a coronel, un reconocimiento a su trayectoria y vocación de servicio",
-   "lugar": "Quibdó",
-   "publicado": "2026-12-17T19:57:24.000Z",
-   "resumen": "Quibdó, Chocó. En reconocimiento a su trayectoria institucional, liderazgo y vocación de servicio, el comandante del Departamento…",
-   "enlace": "https://www.policia.gov.co/noticia/comandante-policia-en-choco-asciende-coronel-un-reconocimiento-su-trayectoria-vocacion"
-  },
-  {
-   "id": "policia-nacional-acompana-las-compras-navidenas-en-neiva-con-vigilancia-prevencion-en",
-   "titulo": "Policía Nacional acompaña las compras navideñas en Neiva con vigilancia y prevención en centros comerciales",
-   "lugar": "Neiva",
-   "publicado": "2026-12-17T16:36:06.000Z",
-   "resumen": "Neiva, Huila. Con el propósito de brindar tranquilidad a las familias y garantizar espacios seguros durante las compras navideñas…",
-   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-acompana-las-compras-navidenas-en-neiva-con-vigilancia-prevencion-en"
-  },
-  {
-   "id": "policia-nacional-hace-efectiva-orden-captura-en-neiva-avanza-en-las-acciones-contra-porte",
-   "titulo": "Policía Nacional hace efectiva orden de captura en Neiva y avanza en las acciones contra el porte ilegal de armas",
-   "lugar": "Neiva",
-   "publicado": "2026-12-17T16:29:27.000Z",
-   "resumen": "Neiva, Huila. En desarrollo de las estrategias institucionales orientadas a fortalecer la seguridad ciudadana y contrarrestar los…",
-   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-hace-efectiva-orden-captura-en-neiva-avanza-en-las-acciones-contra-porte"
-  },
-  {
-   "id": "policia-nacional-forma-una-nueva-generacion-lideres-ambientales-con-graduacion-los",
-   "titulo": "Policía Nacional forma una nueva generación de líderes ambientales con la graduación de los Carabineritos en Manizales",
-   "lugar": "Manizales",
-   "publicado": "2026-12-17T14:23:45.000Z",
-   "resumen": "Con el propósito de fortalecer los valores ciudadanos, promover el liderazgo juvenil y fomentar el cuidado del medio ambiente, la Policía Nacional…",
-   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-forma-una-nueva-generacion-lideres-ambientales-con-graduacion-los"
-  },
-  {
-   "id": "policia-nacional-avanza-en-esclarecimiento-un-homicidio-en-calarca-con-dos-capturas-por",
-   "titulo": "Policía Nacional avanza en el esclarecimiento de un homicidio en Calarcá con dos capturas por orden judicial",
-   "lugar": "Calarcá",
-   "publicado": "2026-12-17T13:50:46.000Z",
-   "resumen": "Calarcá, Quindío. En desarrollo de las estrategias institucionales orientadas a proteger la vida, esclarecer hechos violentos y…",
-   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-avanza-en-esclarecimiento-un-homicidio-en-calarca-con-dos-capturas-por"
-  },
-  {
-   "id": "policia-nacional-esclarece-hurtos-superiores-11-millones-captura-alias-frenton",
-   "titulo": "Policía Nacional esclarece hurtos superiores a $11 millones y captura a alias \"El Frentón\"",
-   "lugar": "Medellín",
-   "publicado": "2026-12-17T13:48:50.000Z",
-   "resumen": "En desarrollo de las estrategias institucionales orientadas a proteger el patrimonio económico de los ciudadanos y fortalecer la seguridad del…",
-   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-esclarece-hurtos-superiores-11-millones-captura-alias-frenton"
-  },
-  {
-   "id": "policia-nacional-golpea-microtrafico-en-santa-rosa-cabal-con-dos-capturas-incautacion-un",
-   "titulo": "Policía Nacional golpea el microtráfico en Santa Rosa de Cabal con dos capturas y la incautación de un arma de fuego",
-   "lugar": "Santa Rosa de Cabal",
-   "publicado": "2026-12-17T13:41:48.000Z",
-   "resumen": "Santa Rosa de Cabal, Risaralda. En desarrollo de las estrategias operativas orientadas a fortalecer la seguridad ciudadana,…",
-   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-golpea-microtrafico-en-santa-rosa-cabal-con-dos-capturas-incautacion-un"
   }
  ]
 }
