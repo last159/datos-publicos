@@ -1,8 +1,24 @@
 {
  "fuente": "Policía Nacional de Colombia",
  "url": "https://www.policia.gov.co/noticias",
- "descargado": "2026-12-24T03:26:44.418807Z",
+ "descargado": "2026-12-24T17:49:43.948964Z",
  "noticias": [
+  {
+   "id": "policia-nacional-hace-efectiva-orden-judicial-por-delito-contra-integridad-menores-edad-en",
+   "titulo": "Policía Nacional hace efectiva orden judicial por delito contra la integridad de menores de edad en Armenia",
+   "lugar": "Armenia",
+   "publicado": "2026-12-23T14:55:38.000Z",
+   "resumen": "Armenia, Quindío. En desarrollo de las acciones orientadas a proteger los derechos y la integridad de los niños, niñas y…",
+   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-hace-efectiva-orden-judicial-por-delito-contra-integridad-menores-edad-en"
+  },
+  {
+   "id": "policia-nacional-golpea-estructura-criminal-los-shottas-con-captura-alias-liviston-en-cali",
+   "titulo": "Policía Nacional golpea la estructura criminal \"Los Shottas\" con la captura de alias \"Liviston\" en Cali",
+   "lugar": "Cali",
+   "publicado": "2026-12-23T14:40:47.000Z",
+   "resumen": "Cali, Valle del Cauca, En un contundente resultado contra el crimen organizado, la Policía Nacional, mediante sus capacidades de…",
+   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-golpea-estructura-criminal-los-shottas-con-captura-alias-liviston-en-cali"
+  },
   {
    "id": "policia-nacional-capturo-en-flagrancia-alias-teo-por-extorsion-en-centro-manizales",
    "titulo": "La Policía Nacional capturó en flagrancia a alias “teo” por extorsión en el centro de manizales",
@@ -50,6 +66,38 @@
    "publicado": "2026-12-22T21:57:42.000Z",
    "resumen": "Sincelejo. La Policía Nacional en el departamento de Sucre continúa fortaleciendo las acciones de prevención y control contra el…",
    "enlace": "https://www.policia.gov.co/noticia/hallazgo-e-incautacion-estupefacientes-en-modalidad-encomienda"
+  },
+  {
+   "id": "15-anos-gratitud-colombia-reconoce-con-miles-mensajes-entrega-sus-soldados-policias",
+   "titulo": "15 años de gratitud: Colombia reconoce con miles de mensajes la entrega de sus soldados y policías",
+   "lugar": "Bogotá",
+   "publicado": "2026-12-22T21:28:47.000Z",
+   "resumen": "En una muestra de cariño, admiración y reconocimiento a quienes dedican su vida a proteger a los colombianos, la iniciativa \"Te llevo en mi…",
+   "enlace": "https://www.policia.gov.co/noticia/15-anos-gratitud-colombia-reconoce-con-miles-mensajes-entrega-sus-soldados-policias"
+  },
+  {
+   "id": "policia-nacional-refuerza-proteccion-los-ninos-ninas-frente-al-uso-polvora-en-bahia-solano",
+   "titulo": "Policía Nacional refuerza la protección de los niños y niñas frente al uso de pólvora en Bahía Solano",
+   "lugar": "Bahía Solano",
+   "publicado": "2026-12-22T20:28:09.000Z",
+   "resumen": "En el marco del Plan Navidad Segura, la Policía Nacional continúa fortaleciendo las acciones de prevención y control para proteger la vida y…",
+   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-refuerza-proteccion-los-ninos-ninas-frente-al-uso-polvora-en-bahia-solano"
+  },
+  {
+   "id": "policia-nacional-fortalece-seguridad-convivencia-en-manizales-villamaria-con-expulsion-13",
+   "titulo": "Policía Nacional fortalece la seguridad y la convivencia en Manizales y Villamaría con la expulsión de 13 ciudadanos extranjeros",
+   "lugar": "Manizales",
+   "publicado": "2026-12-22T20:23:04.000Z",
+   "resumen": "Como parte de las estrategias para fortalecer la seguridad, proteger la tranquilidad de las comunidades y promover el cumplimiento de la ley, la…",
+   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-fortalece-seguridad-convivencia-en-manizales-villamaria-con-expulsion-13"
+  },
+  {
+   "id": "mas-55000-articulos-contrabando-fueron-retirados-del-comercio-ilegal-en-cartagena",
+   "titulo": "Más de 55.000 artículos de contrabando fueron retirados del comercio ilegal en Cartagena",
+   "lugar": "Cartagena",
+   "publicado": "2026-12-22T16:12:56.000Z",
+   "resumen": "La Policía Nacional, a través de la Dirección de Gestión de Policía Fiscal y Aduanera, logró un importante resultado en la lucha contra el…",
+   "enlace": "https://www.policia.gov.co/noticia/mas-55000-articulos-contrabando-fueron-retirados-del-comercio-ilegal-en-cartagena"
   },
   {
    "id": "rapida-reaccion-policia-nacional-permitio-capturar-presunto-agresor-un-guarda-seguridad-en",
@@ -194,54 +242,6 @@
    "publicado": "2026-12-21T15:52:28.000Z",
    "resumen": "En desarrollo de las acciones para proteger la vida, prevenir accidentes durante la temporada navideña y combatir el contrabando en la frontera…",
    "enlace": "https://www.policia.gov.co/noticia/mas-30000-elementos-pirotecnicos-fueron-retirados-circulacion-para-proteger-vida-durante"
-  },
-  {
-   "id": "policia-nacional-fortalece-proteccion-comerciantes-transportadores-con-captura-alias",
-   "titulo": "Policía Nacional fortalece la protección de comerciantes y transportadores con la captura de alias \"Muelitas\" en Quibdó",
-   "lugar": "Quibdó",
-   "publicado": "2026-12-21T14:47:30.000Z",
-   "resumen": "En desarrollo de las acciones para combatir la extorsión y fortalecer la seguridad ciudadana, la Policía Nacional, en coordinación con la Fiscalía…",
-   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-fortalece-proteccion-comerciantes-transportadores-con-captura-alias"
-  },
-  {
-   "id": "policia-nacional-evito-que-10-millones-producto-una-extorsion-llegaran-manos-delincuentes",
-   "titulo": "Policía Nacional evitó que $10 millones producto de una extorsión llegaran a manos de delincuentes en Los Patios",
-   "lugar": "Los Patios",
-   "publicado": "2026-12-21T14:41:01.000Z",
-   "resumen": "En desarrollo del Bloque Operativo de Seguridad Urbana y de las acciones para combatir la extorsión, uniformados del Grupo de Acción Unificada por…",
-   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-evito-que-10-millones-producto-una-extorsion-llegaran-manos-delincuentes"
-  },
-  {
-   "id": "operacion-internacional-permitio-rescatar-29-victimas-explotacion-sexual-capturar-14",
-   "titulo": "Operación internacional permitió rescatar 29 víctimas de explotación sexual y capturar a 14 integrantes de “Los Soles”.",
-   "lugar": "El Cerrito",
-   "publicado": "2026-12-21T12:00:00.000Z",
-   "resumen": "Una operación internacional permitió liberar a 29 víctimas de explotación sexual y capturar a 14 presuntos integrantes de la red…",
-   "enlace": "https://www.policia.gov.co/noticia/operacion-internacional-permitio-rescatar-29-victimas-explotacion-sexual-capturar-14"
-  },
-  {
-   "id": "30-cajas-polvora-fueron-detectadas-por-policia-nacional-en-controles-para-proteger-vida-en",
-   "titulo": "30 cajas de pólvora fueron detectadas por la Policía Nacional en controles para proteger la vida en Guaviare",
-   "lugar": "San José del Guaviare",
-   "publicado": "2026-12-20T22:16:42.000Z",
-   "resumen": "Con el propósito de proteger la vida, prevenir accidentes y fortalecer la seguridad durante las celebraciones de fin de año, la Policía Nacional,…",
-   "enlace": "https://www.policia.gov.co/noticia/30-cajas-polvora-fueron-detectadas-por-policia-nacional-en-controles-para-proteger-vida-en"
-  },
-  {
-   "id": "policia-nacional-entrega-resultados-que-contribuyen-una-navidad-mas-segura-en-neiva-11",
-   "titulo": "Policía Nacional entrega resultados que contribuyen a una Navidad más segura en Neiva: 11 capturados y seis motocicletas recuperadas",
-   "lugar": "Neiva",
-   "publicado": "2026-12-20T21:46:53.000Z",
-   "resumen": "En el marco del Plan Navidad, \"En Navidad, servir es estar presentes\", la Policía Nacional en Neiva continúa desplegando sus capacidades…",
-   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-entrega-resultados-que-contribuyen-una-navidad-mas-segura-en-neiva-11"
-  },
-  {
-   "id": "policia-nacional-promueve-una-navidad-segura-para-proteger-ninos-ninas-adolescentes-en",
-   "titulo": "Policía Nacional promueve una Navidad segura para proteger a niños, niñas y adolescentes en Neiva",
-   "lugar": "Neiva",
-   "publicado": "2026-12-20T21:10:51.000Z",
-   "resumen": "Con el propósito de proteger la vida y la integridad de niños, niñas y adolescentes durante las celebraciones de fin de año, la Policía Nacional,…",
-   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-promueve-una-navidad-segura-para-proteger-ninos-ninas-adolescentes-en"
   }
  ]
 }
