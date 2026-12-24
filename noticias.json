@@ -1,7 +1,7 @@
 {
  "fuente": "Policía Nacional de Colombia",
  "url": "https://www.policia.gov.co/noticias",
- "descargado": "2026-12-23T17:57:39.722281Z",
+ "descargado": "2026-12-24T03:26:44.418807Z",
  "noticias": [
   {
    "id": "policia-nacional-capturo-en-flagrancia-alias-teo-por-extorsion-en-centro-manizales",
@@ -52,12 +52,36 @@
    "enlace": "https://www.policia.gov.co/noticia/hallazgo-e-incautacion-estupefacientes-en-modalidad-encomienda"
   },
   {
+   "id": "rapida-reaccion-policia-nacional-permitio-capturar-presunto-agresor-un-guarda-seguridad-en",
+   "titulo": "Rápida reacción de la Policía Nacional permitió capturar a presunto agresor de un guarda de seguridad en Cali",
+   "lugar": "Cali",
+   "publicado": "2026-12-22T15:59:24.000Z",
+   "resumen": "La solidaridad ciudadana y la oportuna reacción de la Policía Nacional fueron fundamentales para controlar una situación de violencia registrada…",
+   "enlace": "https://www.policia.gov.co/noticia/rapida-reaccion-policia-nacional-permitio-capturar-presunto-agresor-un-guarda-seguridad-en"
+  },
+  {
    "id": "cayo-alias-winny-pooh-senalado-cabecilla-un-grupo-armado-ilegal",
    "titulo": "Cayó alias “Winny Pooh”, señalado cabecilla de un grupo armado ilegal",
    "lugar": "Soacha",
    "publicado": "2026-12-22T15:50:58.000Z",
    "resumen": "En un importante resultado operacional contra las estructuras criminales, la Policía Nacional, a través de la Seccional de Investigación Criminal…",
    "enlace": "https://www.policia.gov.co/noticia/cayo-alias-winny-pooh-senalado-cabecilla-un-grupo-armado-ilegal"
+  },
+  {
+   "id": "barranquilla-contara-con-100-policias-especializados-para-fortalecer-seguridad-lucha-contra",
+   "titulo": "Barranquilla contará con 100 policías especializados para fortalecer la seguridad y la lucha contra el crimen",
+   "lugar": "Barranquilla",
+   "publicado": "2026-12-22T14:32:39.000Z",
+   "resumen": "Con el propósito de fortalecer la seguridad, proteger la tranquilidad de las familias y avanzar en la lucha contra las organizaciones criminales,…",
+   "enlace": "https://www.policia.gov.co/noticia/barranquilla-contara-con-100-policias-especializados-para-fortalecer-seguridad-lucha-contra"
+  },
+  {
+   "id": "policia-nacional-fortalece-seguridad-en-barranquilla-con-47-capturas-un-contundente-golpe",
+   "titulo": "Policía Nacional fortalece la seguridad en Barranquilla con 47 capturas y un contundente golpe a cuatro estructuras criminales",
+   "lugar": "Barranquilla",
+   "publicado": "2026-12-22T14:06:30.000Z",
+   "resumen": "Un contundente resultado en la protección de la vida, la tranquilidad y la seguridad ciudadana logró la Policía Nacional con la operación \"…",
+   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-fortalece-seguridad-en-barranquilla-con-47-capturas-un-contundente-golpe"
   },
   {
    "id": "policia-nacional-refuerza-controles-en-expendios-licor-para-proteger-ninos-ninas",
@@ -74,6 +98,14 @@
    "publicado": "2026-12-22T12:34:25.000Z",
    "resumen": "Como resultado de las acciones permanentes de vigilancia, prevención y control adelantadas por la Policía Nacional en el departamento del Quindío…",
    "enlace": "https://www.policia.gov.co/noticia/controles-policiales-en-armenia-permiten-capturar-un-hombre-e-incautar-un-arma-fuego"
+  },
+  {
+   "id": "tres-capturas-nuevas-armas-fuera-circulacion-fortalecen-seguridad-residentes-turistas-en",
+   "titulo": "Tres capturas y nuevas armas fuera de circulación fortalecen la seguridad de residentes y turistas en Cartagena",
+   "lugar": "Cartagena",
+   "publicado": "2026-12-21T23:29:45.000Z",
+   "resumen": "Con tres nuevas capturas y la incautación de armas de fuego y estupefacientes, la Policía Nacional continúa fortaleciendo la seguridad de…",
+   "enlace": "https://www.policia.gov.co/noticia/tres-capturas-nuevas-armas-fuera-circulacion-fortalecen-seguridad-residentes-turistas-en"
   },
   {
    "id": "camaras-seguridad-rapida-reaccion-policial-permiten-capturar-un-hombre-armado-en-manizales",
@@ -210,38 +242,6 @@
    "publicado": "2026-12-20T21:10:51.000Z",
    "resumen": "Con el propósito de proteger la vida y la integridad de niños, niñas y adolescentes durante las celebraciones de fin de año, la Policía Nacional,…",
    "enlace": "https://www.policia.gov.co/noticia/policia-nacional-promueve-una-navidad-segura-para-proteger-ninos-ninas-adolescentes-en"
-  },
-  {
-   "id": "una-navidad-que-transforma-vidas-policia-nacional-llevo-bienestar-esperanza-una-familia-en",
-   "titulo": "Una Navidad que transforma vidas: Policía Nacional llevó bienestar y esperanza a una familia en Neiva",
-   "lugar": "Neiva",
-   "publicado": "2026-12-20T21:06:27.000Z",
-   "resumen": "En el marco del Plan Navidad \"En Navidad, servir es estar presentes\", la Policía Nacional, a través del Grupo de Policía Comunitaria, llegó al…",
-   "enlace": "https://www.policia.gov.co/noticia/una-navidad-que-transforma-vidas-policia-nacional-llevo-bienestar-esperanza-una-familia-en"
-  },
-  {
-   "id": "policia-nacional-retira-circulacion-811-articulos-pirotecnicos-para-proteger-ninez-en",
-   "titulo": "Policía Nacional retira de circulación 811 artículos pirotécnicos para proteger a la niñez en Montería",
-   "lugar": "Montería",
-   "publicado": "2026-12-20T17:07:08.000Z",
-   "resumen": "Con el propósito de proteger la vida y garantizar unas festividades seguras para las familias, la Policía Nacional, a través del Grupo de…",
-   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-retira-circulacion-811-articulos-pirotecnicos-para-proteger-ninez-en"
-  },
-  {
-   "id": "policia-nacional-evita-riesgos-para-comunidad-con-incautacion-media-tonelada-polvora-en",
-   "titulo": "Policía Nacional evita riesgos para la comunidad con la incautación de media tonelada de pólvora en Montería",
-   "lugar": "Montería",
-   "publicado": "2026-12-20T17:01:29.000Z",
-   "resumen": "En desarrollo de las estrategias de prevención y control durante la temporada decembrina, la Policía Nacional, a través de unidades de…",
-   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-evita-riesgos-para-comunidad-con-incautacion-media-tonelada-polvora-en"
-  },
-  {
-   "id": "policia-nacional-fortalece-seguridad-en-monteria-evita-circulacion-25-cigarrillos-con",
-   "titulo": "Policía Nacional fortalece la seguridad en Montería y evita la circulación de 25 cigarrillos con estupefacientes",
-   "lugar": "Montería",
-   "publicado": "2026-12-20T16:55:37.000Z",
-   "resumen": "En desarrollo de las estrategias operativas para fortalecer la seguridad y la convivencia ciudadana, la Policía Nacional, a través de sus unidades…",
-   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-fortalece-seguridad-en-monteria-evita-circulacion-25-cigarrillos-con"
   }
  ]
 }
