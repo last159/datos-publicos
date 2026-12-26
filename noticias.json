@@ -1,8 +1,48 @@
 {
  "fuente": "Policía Nacional de Colombia",
  "url": "https://www.policia.gov.co/noticias",
- "descargado": "2026-12-24T17:49:43.948964Z",
+ "descargado": "2026-12-26T03:07:48.835870Z",
  "noticias": [
+  {
+   "id": "policia-nacional-protege-las-familias-barranquilla-con-innovadora-campana-para-celebrar-sin",
+   "titulo": "Policía Nacional protege a las familias de Barranquilla con innovadora campaña para celebrar sin pólvora",
+   "lugar": "Barranquilla",
+   "publicado": "2026-12-24T14:09:33.000Z",
+   "resumen": "Barranquilla, Atlántico. Con el propósito de proteger la vida y prevenir lesiones ocasionadas por la manipulación de pólvora…",
+   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-protege-las-familias-barranquilla-con-innovadora-campana-para-celebrar-sin"
+  },
+  {
+   "id": "policia-nacional-eleva-un-mensaje-esperanza-solidaridad-por-regreso-los-uniformados",
+   "titulo": "Policía Nacional eleva un mensaje de esperanza y solidaridad por el regreso de los uniformados secuestrados",
+   "lugar": "Quibdó",
+   "publicado": "2026-12-24T13:06:37.000Z",
+   "resumen": "Quibdó, Chocó. En un acto de fe, solidaridad y esperanza, hombres y mujeres de la Policía Nacional se reunieron frente al pesebre…",
+   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-eleva-un-mensaje-esperanza-solidaridad-por-regreso-los-uniformados"
+  },
+  {
+   "id": "policia-nacional-transforma-solidaridad-en-bienestar-con-entrega-silla-ruedas-una-mujer-en",
+   "titulo": "Policía Nacional transforma la solidaridad en bienestar con entrega de silla de ruedas a una mujer en Bello",
+   "lugar": "Bello",
+   "publicado": "2026-12-23T23:00:12.000Z",
+   "resumen": "Bello, Antioquia. En una muestra de solidaridad, vocación de servicio y cercanía con la comunidad, la Policía Nacional, a través…",
+   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-transforma-solidaridad-en-bienestar-con-entrega-silla-ruedas-una-mujer-en"
+  },
+  {
+   "id": "policia-nacional-golpea-las-finanzas-del-clan-del-golfo-en-choco-con-captura-alias-aleja-o",
+   "titulo": "Policía Nacional golpea las finanzas del Clan del Golfo en Chocó con la captura de alias \"Aleja\" o \"Yésica\"",
+   "lugar": "Cértegui",
+   "publicado": "2026-12-23T22:35:16.000Z",
+   "resumen": "Cértegui, Chocó. En desarrollo de las estrategias institucionales orientadas a fortalecer la seguridad ciudadana, proteger las…",
+   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-golpea-las-finanzas-del-clan-del-golfo-en-choco-con-captura-alias-aleja-o"
+  },
+  {
+   "id": "policia-nacional-incauta-20-kilogramos-polvora-en-monteria-para-prevenir-accidentes-durante",
+   "titulo": "Policía Nacional incauta 20 kilogramos de pólvora en Montería para prevenir accidentes durante la Navidad",
+   "lugar": "Montería",
+   "publicado": "2026-12-23T15:10:31.000Z",
+   "resumen": "Montería, Córdoba. En desarrollo de las estrategias institucionales orientadas a proteger la vida y prevenir accidentes durante…",
+   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-incauta-20-kilogramos-polvora-en-monteria-para-prevenir-accidentes-durante"
+  },
   {
    "id": "policia-nacional-hace-efectiva-orden-judicial-por-delito-contra-integridad-menores-edad-en",
    "titulo": "Policía Nacional hace efectiva orden judicial por delito contra la integridad de menores de edad en Armenia",
@@ -18,6 +58,14 @@
    "publicado": "2026-12-23T14:40:47.000Z",
    "resumen": "Cali, Valle del Cauca, En un contundente resultado contra el crimen organizado, la Policía Nacional, mediante sus capacidades de…",
    "enlace": "https://www.policia.gov.co/noticia/policia-nacional-golpea-estructura-criminal-los-shottas-con-captura-alias-liviston-en-cali"
+  },
+  {
+   "id": "policia-nacional-lleva-alegria-compania-adultos-mayores-monteria-durante-navidad",
+   "titulo": "Policía Nacional lleva alegría y compañía a adultos mayores de Montería durante la Navidad",
+   "lugar": "Montería",
+   "publicado": "2026-12-23T14:29:42.000Z",
+   "resumen": "Montería, Córdoba. En una muestra de solidaridad, cercanía y vocación de servicio, la Policía Nacional, a través del Grupo de…",
+   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-lleva-alegria-compania-adultos-mayores-monteria-durante-navidad"
   },
   {
    "id": "policia-nacional-capturo-en-flagrancia-alias-teo-por-extorsion-en-centro-manizales",
@@ -194,54 +242,6 @@
    "publicado": "2026-12-21T20:16:51.000Z",
    "resumen": "La Policía Nacional, a través de la patrulla de vigilancia N.º 8, adscrita al CAI Centro, logró la captura de un hombre de 59 años, conocido como…",
    "enlace": "https://www.policia.gov.co/noticia/reaccion-inmediata-policia-nacional-permite-capturar-presunto-agresor-brindar-proteccion"
-  },
-  {
-   "id": "policia-nacional-afecta-capacidad-armada-los-shottas-durante-operacion-en-buenaventura",
-   "titulo": "Policía Nacional afecta capacidad armada de \"Los Shottas\" durante operación en Buenaventura",
-   "lugar": "Buenaventura",
-   "publicado": "2026-12-21T19:07:24.000Z",
-   "resumen": "En desarrollo del Plan Distrital \"Buenaventura Renace Segura\", la Policía Nacional, a través de unidades de Inteligencia Policial (SIPOL) e…",
-   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-afecta-capacidad-armada-los-shottas-durante-operacion-en-buenaventura"
-  },
-  {
-   "id": "policia-nacional-protege-los-recursos-naturales-buenaventura-con-intervencion-mineria",
-   "titulo": "Policía Nacional protege los recursos naturales de Buenaventura con intervención a minería ilegal avaluada en $500 millones",
-   "lugar": "Buenaventura",
-   "publicado": "2026-12-21T19:01:11.000Z",
-   "resumen": "En desarrollo de las acciones operacionales para proteger el medioambiente y contrarrestar la explotación ilícita de recursos naturales, la…",
-   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-protege-los-recursos-naturales-buenaventura-con-intervencion-mineria"
-  },
-  {
-   "id": "buenaventura-avanza-en-seguridad-50-homicidios-menos-21-capturas-contra-estructuras",
-   "titulo": "Buenaventura avanza en seguridad: 50 homicidios menos y 21 capturas contra estructuras criminales",
-   "lugar": "Buenaventura",
-   "publicado": "2026-12-21T16:29:16.000Z",
-   "resumen": "La protección de la vida y la tranquilidad de los bonaverenses continúa siendo una prioridad para la Policía Nacional, que, en articulación con…",
-   "enlace": "https://www.policia.gov.co/noticia/buenaventura-avanza-en-seguridad-50-homicidios-menos-21-capturas-contra-estructuras"
-  },
-  {
-   "id": "500-policias-protegen-movilidad-seguridad-los-viajeros-en-panamericana",
-   "titulo": "500 policías protegen la movilidad y seguridad de los viajeros en la Vía Panamericana",
-   "lugar": "Palmira",
-   "publicado": "2026-12-21T16:24:52.000Z",
-   "resumen": "Con el propósito de proteger la vida, el patrimonio y garantizar desplazamientos seguros por el suroccidente colombiano, la Policía Nacional…",
-   "enlace": "https://www.policia.gov.co/noticia/500-policias-protegen-movilidad-seguridad-los-viajeros-en-panamericana"
-  },
-  {
-   "id": "mas-cuatro-kilos-marihuana-otras-sustancias-ilicitas-fueron-retirados-circulacion-en",
-   "titulo": "Más de cuatro kilos de marihuana y otras sustancias ilícitas fueron retirados de circulación en Guadalajara de Buga",
-   "lugar": "Guadalajara de Buga",
-   "publicado": "2026-12-21T16:21:36.000Z",
-   "resumen": "En desarrollo de las acciones para fortalecer la seguridad ciudadana y combatir el tráfico de estupefacientes y el porte ilegal de armas de fuego…",
-   "enlace": "https://www.policia.gov.co/noticia/mas-cuatro-kilos-marihuana-otras-sustancias-ilicitas-fueron-retirados-circulacion-en"
-  },
-  {
-   "id": "mas-30000-elementos-pirotecnicos-fueron-retirados-circulacion-para-proteger-vida-durante",
-   "titulo": "Más de 30.000 elementos pirotécnicos fueron retirados de circulación para proteger la vida durante la Navidad",
-   "lugar": "Cúcuta",
-   "publicado": "2026-12-21T15:52:28.000Z",
-   "resumen": "En desarrollo de las acciones para proteger la vida, prevenir accidentes durante la temporada navideña y combatir el contrabando en la frontera…",
-   "enlace": "https://www.policia.gov.co/noticia/mas-30000-elementos-pirotecnicos-fueron-retirados-circulacion-para-proteger-vida-durante"
   }
  ]
 }
