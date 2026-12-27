@@ -1,7 +1,7 @@
 {
  "fuente": "Policía Nacional de Colombia",
  "url": "https://www.policia.gov.co/noticias",
- "descargado": "2026-12-26T03:07:48.835870Z",
+ "descargado": "2026-12-27T17:26:24.345989Z",
  "noticias": [
   {
    "id": "policia-nacional-protege-las-familias-barranquilla-con-innovadora-campana-para-celebrar-sin",
@@ -10,6 +10,14 @@
    "publicado": "2026-12-24T14:09:33.000Z",
    "resumen": "Barranquilla, Atlántico. Con el propósito de proteger la vida y prevenir lesiones ocasionadas por la manipulación de pólvora…",
    "enlace": "https://www.policia.gov.co/noticia/policia-nacional-protege-las-familias-barranquilla-con-innovadora-campana-para-celebrar-sin"
+  },
+  {
+   "id": "policia-nacional-acompana-los-viajeros-en-barranquilla-para-garantizar-desplazamientos",
+   "titulo": "Policía Nacional acompaña a los viajeros en Barranquilla para garantizar desplazamientos seguros durante la Navidad",
+   "lugar": "Barranquilla",
+   "publicado": "2026-12-24T13:46:13.000Z",
+   "resumen": "Barranquilla, Atlántico. Con el propósito de fortalecer la seguridad ciudadana y brindar tranquilidad a las familias durante sus…",
+   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-acompana-los-viajeros-en-barranquilla-para-garantizar-desplazamientos"
   },
   {
    "id": "policia-nacional-eleva-un-mensaje-esperanza-solidaridad-por-regreso-los-uniformados",
@@ -34,6 +42,14 @@
    "publicado": "2026-12-23T22:35:16.000Z",
    "resumen": "Cértegui, Chocó. En desarrollo de las estrategias institucionales orientadas a fortalecer la seguridad ciudadana, proteger las…",
    "enlace": "https://www.policia.gov.co/noticia/policia-nacional-golpea-las-finanzas-del-clan-del-golfo-en-choco-con-captura-alias-aleja-o"
+  },
+  {
+   "id": "policia-nacional-golpea-redes-internacionales-del-narcotrafico-con-retencion-alias-cogollo",
+   "titulo": "Policía Nacional golpea redes internacionales del narcotráfico con la retención de alias \"Cogollo\" en Antioquia",
+   "lugar": "Bogotá",
+   "publicado": "2026-12-23T16:15:00.000Z",
+   "resumen": "Rionegro, Antioquia. En un contundente resultado contra el narcotráfico transnacional y las estructuras del crimen organizado, la…",
+   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-golpea-redes-internacionales-del-narcotrafico-con-retencion-alias-cogollo"
   },
   {
    "id": "policia-nacional-incauta-20-kilogramos-polvora-en-monteria-para-prevenir-accidentes-durante",
@@ -226,22 +242,6 @@
    "publicado": "2026-12-21T22:17:00.000Z",
    "resumen": "Con el propósito de proteger la vida, prevenir accidentes y brindar tranquilidad a las familias durante la temporada decembrina, la Policía…",
    "enlace": "https://www.policia.gov.co/noticia/policia-nacional-promueve-vacaciones-seguras-en-neiva-con-controles-preventivos-en-piscinas"
-  },
-  {
-   "id": "articulacion-entre-policia-nacional-cti-ejercito-permite-capturar-hombre-requerido-por",
-   "titulo": "Articulación entre Policía Nacional, CTI y Ejército permite capturar a hombre requerido por tentativa de homicidio en Armenia",
-   "lugar": "Armenia",
-   "publicado": "2026-12-21T21:18:59.000Z",
-   "resumen": "La Policía Nacional, en coordinación con el Cuerpo Técnico de Investigación (CTI) y con el apoyo del Ejército Nacional, logró la captura mediante…",
-   "enlace": "https://www.policia.gov.co/noticia/articulacion-entre-policia-nacional-cti-ejercito-permite-capturar-hombre-requerido-por"
-  },
-  {
-   "id": "reaccion-inmediata-policia-nacional-permite-capturar-presunto-agresor-brindar-proteccion",
-   "titulo": "Reacción inmediata de la Policía Nacional permite capturar a presunto agresor y brindar protección a una mujer en Manizales",
-   "lugar": "Manizales",
-   "publicado": "2026-12-21T20:16:51.000Z",
-   "resumen": "La Policía Nacional, a través de la patrulla de vigilancia N.º 8, adscrita al CAI Centro, logró la captura de un hombre de 59 años, conocido como…",
-   "enlace": "https://www.policia.gov.co/noticia/reaccion-inmediata-policia-nacional-permite-capturar-presunto-agresor-brindar-proteccion"
   }
  ]
 }
