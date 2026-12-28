@@ -1,8 +1,56 @@
 {
  "fuente": "Policía Nacional de Colombia",
  "url": "https://www.policia.gov.co/noticias",
- "descargado": "2026-12-27T17:26:24.345989Z",
+ "descargado": "2026-12-28T21:34:53.824139Z",
  "noticias": [
+  {
+   "id": "gracias-oportuna-denuncia-ciudadana-policia-nacional-frustro-un-hurto-capturo-un-hombre",
+   "titulo": "Gracias a la oportuna denuncia ciudadana, la Policía Nacional frustró un hurto y capturó a un hombre armado en Soledad",
+   "lugar": "Barranquilla",
+   "publicado": "2026-12-28T12:37:04.000Z",
+   "resumen": "La oportuna información suministrada por la ciudadanía y la rápida reacción de la Policía Nacional permitieron frustrar un presunto hurto y…",
+   "enlace": "https://www.policia.gov.co/noticia/gracias-oportuna-denuncia-ciudadana-policia-nacional-frustro-un-hurto-capturo-un-hombre"
+  },
+  {
+   "id": "policia-nacional-refuerza-controles-viales-en-monteria-para-proteger-vida-conductores",
+   "titulo": "Policía Nacional refuerza controles viales en Montería para proteger la vida de conductores y viajeros",
+   "lugar": "Montería",
+   "publicado": "2026-12-27T17:50:46.000Z",
+   "resumen": "a { text-decoration: none; color: #464feb; } tr th, tr td { border: 1px solid #e6e6e6; } tr th { background-color: #f5f5f5; }",
+   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-refuerza-controles-viales-en-monteria-para-proteger-vida-conductores"
+  },
+  {
+   "id": "policia-nacional-fortalece-seguridad-en-monteria-con-controles-acciones-preventivas-durante",
+   "titulo": "Policía Nacional fortalece la seguridad en Montería con controles y acciones preventivas durante las festividades de fin de año",
+   "lugar": "Montería",
+   "publicado": "2026-12-27T17:45:07.000Z",
+   "resumen": "a { text-decoration: none; color: #464feb; } tr th, tr td { border: 1px solid #e6e6e6; } tr th { background-color: #f5f5f5; }",
+   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-fortalece-seguridad-en-monteria-con-controles-acciones-preventivas-durante"
+  },
+  {
+   "id": "mas-1000-policias-desplegados-en-monteria-para-proteger-las-familias-durante-navidad",
+   "titulo": "Más de 1.000 policías desplegados en Montería para proteger a las familias durante la Navidad",
+   "lugar": "Montería",
+   "publicado": "2026-12-27T17:16:27.000Z",
+   "resumen": "Montería, Córdoba. Con el propósito de que las familias monterianas disfruten de una Navidad segura, en paz y unión familiar, la…",
+   "enlace": "https://www.policia.gov.co/noticia/mas-1000-policias-desplegados-en-monteria-para-proteger-las-familias-durante-navidad"
+  },
+  {
+   "id": "navidad-en-monteria-deja-una-reduccion-del-157-en-requerimientos-policiales-del-455-en",
+   "titulo": "Navidad en Montería deja una reducción del 15,7 % en requerimientos policiales y del 45,5 % en siniestros viales",
+   "lugar": "Montería",
+   "publicado": "2026-12-25T19:42:02.000Z",
+   "resumen": "Montería, Córdoba. Como resultado del seguimiento a las condiciones de seguridad y convivencia durante la noche de Navidad, la…",
+   "enlace": "https://www.policia.gov.co/noticia/navidad-en-monteria-deja-una-reduccion-del-157-en-requerimientos-policiales-del-455-en"
+  },
+  {
+   "id": "policia-nacional-refuerza-su-presencia-en-las-calles-monteria-para-brindar-una-navidad",
+   "titulo": "Policía Nacional refuerza su presencia en las calles de Montería para brindar una Navidad segura a las familias",
+   "lugar": "Montería",
+   "publicado": "2026-12-25T17:31:17.000Z",
+   "resumen": "Montería, Córdoba. Con el propósito de proteger la vida, prevenir el delito y brindar mayor tranquilidad a las familias durante…",
+   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-refuerza-su-presencia-en-las-calles-monteria-para-brindar-una-navidad"
+  },
   {
    "id": "policia-nacional-protege-las-familias-barranquilla-con-innovadora-campana-para-celebrar-sin",
    "titulo": "Policía Nacional protege a las familias de Barranquilla con innovadora campaña para celebrar sin pólvora",
@@ -26,6 +74,14 @@
    "publicado": "2026-12-24T13:06:37.000Z",
    "resumen": "Quibdó, Chocó. En un acto de fe, solidaridad y esperanza, hombres y mujeres de la Policía Nacional se reunieron frente al pesebre…",
    "enlace": "https://www.policia.gov.co/noticia/policia-nacional-eleva-un-mensaje-esperanza-solidaridad-por-regreso-los-uniformados"
+  },
+  {
+   "id": "una-luz-esperanza-por-nuestros-policias-secuestrados-policia-nacional-se-une-en-oracion-por",
+   "titulo": "Una luz de esperanza por nuestros policías secuestrados: la Policía Nacional se une en oración por su pronto regreso",
+   "lugar": "Manizales",
+   "publicado": "2026-12-23T23:20:02.000Z",
+   "resumen": "En un ambiente de fe, reflexión y solidaridad, la Policía Metropolitana de Manizales realizó la Novena de Navidad denominada \"Una luz de esperanza…",
+   "enlace": "https://www.policia.gov.co/noticia/una-luz-esperanza-por-nuestros-policias-secuestrados-policia-nacional-se-une-en-oracion-por"
   },
   {
    "id": "policia-nacional-transforma-solidaridad-en-bienestar-con-entrega-silla-ruedas-una-mujer-en",
@@ -186,62 +242,6 @@
    "publicado": "2026-12-22T14:32:39.000Z",
    "resumen": "Con el propósito de fortalecer la seguridad, proteger la tranquilidad de las familias y avanzar en la lucha contra las organizaciones criminales,…",
    "enlace": "https://www.policia.gov.co/noticia/barranquilla-contara-con-100-policias-especializados-para-fortalecer-seguridad-lucha-contra"
-  },
-  {
-   "id": "policia-nacional-fortalece-seguridad-en-barranquilla-con-47-capturas-un-contundente-golpe",
-   "titulo": "Policía Nacional fortalece la seguridad en Barranquilla con 47 capturas y un contundente golpe a cuatro estructuras criminales",
-   "lugar": "Barranquilla",
-   "publicado": "2026-12-22T14:06:30.000Z",
-   "resumen": "Un contundente resultado en la protección de la vida, la tranquilidad y la seguridad ciudadana logró la Policía Nacional con la operación \"…",
-   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-fortalece-seguridad-en-barranquilla-con-47-capturas-un-contundente-golpe"
-  },
-  {
-   "id": "policia-nacional-refuerza-controles-en-expendios-licor-para-proteger-ninos-ninas",
-   "titulo": "La Policía Nacional refuerza controles en expendios de licor para proteger a niños, niñas y adolescentes en montería",
-   "lugar": "Montería",
-   "publicado": "2026-12-22T13:38:36.000Z",
-   "resumen": "Montería, Córdoba. En el marco de la estrategia de Protección a la Adolescencia e Infancia Segura y bajo el lema institucional «…",
-   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-refuerza-controles-en-expendios-licor-para-proteger-ninos-ninas"
-  },
-  {
-   "id": "controles-policiales-en-armenia-permiten-capturar-un-hombre-e-incautar-un-arma-fuego",
-   "titulo": "Controles policiales en Armenia permiten capturar a un hombre e incautar un arma de fuego",
-   "lugar": "Armenia",
-   "publicado": "2026-12-22T12:34:25.000Z",
-   "resumen": "Como resultado de las acciones permanentes de vigilancia, prevención y control adelantadas por la Policía Nacional en el departamento del Quindío…",
-   "enlace": "https://www.policia.gov.co/noticia/controles-policiales-en-armenia-permiten-capturar-un-hombre-e-incautar-un-arma-fuego"
-  },
-  {
-   "id": "tres-capturas-nuevas-armas-fuera-circulacion-fortalecen-seguridad-residentes-turistas-en",
-   "titulo": "Tres capturas y nuevas armas fuera de circulación fortalecen la seguridad de residentes y turistas en Cartagena",
-   "lugar": "Cartagena",
-   "publicado": "2026-12-21T23:29:45.000Z",
-   "resumen": "Con tres nuevas capturas y la incautación de armas de fuego y estupefacientes, la Policía Nacional continúa fortaleciendo la seguridad de…",
-   "enlace": "https://www.policia.gov.co/noticia/tres-capturas-nuevas-armas-fuera-circulacion-fortalecen-seguridad-residentes-turistas-en"
-  },
-  {
-   "id": "camaras-seguridad-rapida-reaccion-policial-permiten-capturar-un-hombre-armado-en-manizales",
-   "titulo": "Cámaras de seguridad y rápida reacción policial permiten capturar a un hombre armado en Manizales",
-   "lugar": "Manizales",
-   "publicado": "2026-12-21T23:07:04.000Z",
-   "resumen": "La articulación de las capacidades tecnológicas y operativas de la Policía Nacional continúa dando resultados para proteger la vida y la seguridad…",
-   "enlace": "https://www.policia.gov.co/noticia/camaras-seguridad-rapida-reaccion-policial-permiten-capturar-un-hombre-armado-en-manizales"
-  },
-  {
-   "id": "policia-nacional-captura-por-orden-judicial-un-hombre-por-presuntos-actos-sexuales-con",
-   "titulo": "Policía Nacional captura por orden judicial a un hombre por presuntos actos sexuales con menor de 14 años en Neiva",
-   "lugar": "Neiva",
-   "publicado": "2026-12-21T22:28:06.000Z",
-   "resumen": "Neiva – Huila.",
-   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-captura-por-orden-judicial-un-hombre-por-presuntos-actos-sexuales-con"
-  },
-  {
-   "id": "policia-nacional-promueve-vacaciones-seguras-en-neiva-con-controles-preventivos-en-piscinas",
-   "titulo": "Policía Nacional promueve vacaciones seguras en Neiva con controles preventivos en piscinas y centros vacacionales",
-   "lugar": "Neiva",
-   "publicado": "2026-12-21T22:17:00.000Z",
-   "resumen": "Con el propósito de proteger la vida, prevenir accidentes y brindar tranquilidad a las familias durante la temporada decembrina, la Policía…",
-   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-promueve-vacaciones-seguras-en-neiva-con-controles-preventivos-en-piscinas"
   }
  ]
 }
