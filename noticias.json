@@ -1,8 +1,48 @@
 {
  "fuente": "Policía Nacional de Colombia",
  "url": "https://www.policia.gov.co/noticias",
- "descargado": "2026-12-28T21:34:53.824139Z",
+ "descargado": "2026-12-29T04:42:27.867201Z",
  "noticias": [
+  {
+   "id": "policia-nacional-protege-economia-nacional-con-aprehension-mercancia-avaluada-en-mas-5900",
+   "titulo": "Policía Nacional protege la economía nacional con la aprehensión de mercancía avaluada en más de $5.900 millones en Buenaventura",
+   "lugar": "Buenaventura",
+   "publicado": "2026-12-28T21:56:04.000Z",
+   "resumen": "En desarrollo de las acciones orientadas a contrarrestar el contrabando, proteger la industria nacional y fortalecer el comercio legal, la Policía…",
+   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-protege-economia-nacional-con-aprehension-mercancia-avaluada-en-mas-5900"
+  },
+  {
+   "id": "policia-nacional-golpea-las-finanzas-del-narcotrafico-con-cuatro-capturas-presuntos",
+   "titulo": "Policía Nacional golpea las finanzas del narcotráfico con cuatro capturas de presuntos integrantes de \"Los Caucanitos\" en Cauca",
+   "lugar": "Palmira",
+   "publicado": "2026-12-28T21:53:44.000Z",
+   "resumen": "En desarrollo de la ofensiva contra el narcotráfico y como parte de las acciones para fortalecer la seguridad ciudadana, la Policía Nacional, con…",
+   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-golpea-las-finanzas-del-narcotrafico-con-cuatro-capturas-presuntos"
+  },
+  {
+   "id": "policia-nacional-protege-fauna-silvestre-en-neiva-promueve-una-navidad-sin-polvora",
+   "titulo": "Policía Nacional protege la fauna silvestre en Neiva y promueve una Navidad sin pólvora",
+   "lugar": "Neiva",
+   "publicado": "2026-12-28T21:38:58.000Z",
+   "resumen": "Con el propósito de proteger la vida animal y preservar la biodiversidad, la Policía Nacional, a través del Grupo de Protección Ambiental y…",
+   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-protege-fauna-silvestre-en-neiva-promueve-una-navidad-sin-polvora"
+  },
+  {
+   "id": "canino-thor-permitio-policia-nacional-detectar-mas-un-kilogramo-marihuana-en-armenia",
+   "titulo": "Canino \"Thor\" permitió a la Policía Nacional detectar más de un kilogramo de marihuana en Armenia",
+   "lugar": "Armenia",
+   "publicado": "2026-12-28T19:54:49.000Z",
+   "resumen": "En desarrollo de la Estrategia Esmeralda y como parte de las acciones para fortalecer la seguridad y la convivencia ciudadana, la Policía Nacional…",
+   "enlace": "https://www.policia.gov.co/noticia/canino-thor-permitio-policia-nacional-detectar-mas-un-kilogramo-marihuana-en-armenia"
+  },
+  {
+   "id": "policia-nacional-fortalece-seguridad-los-turistas-previene-estafas-en-alojamientos-durante",
+   "titulo": "Policía Nacional fortalece la seguridad de los turistas y previene estafas en alojamientos durante las vacaciones en Huila",
+   "lugar": "Neiva",
+   "publicado": "2026-12-28T16:43:00.000Z",
+   "resumen": "Con el propósito de proteger el patrimonio económico de las familias y promover un turismo seguro, la Policía Nacional, a través del Grupo de…",
+   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-fortalece-seguridad-los-turistas-previene-estafas-en-alojamientos-durante"
+  },
   {
    "id": "gracias-oportuna-denuncia-ciudadana-policia-nacional-frustro-un-hurto-capturo-un-hombre",
    "titulo": "Gracias a la oportuna denuncia ciudadana, la Policía Nacional frustró un hurto y capturó a un hombre armado en Soledad",
@@ -36,6 +76,22 @@
    "enlace": "https://www.policia.gov.co/noticia/mas-1000-policias-desplegados-en-monteria-para-proteger-las-familias-durante-navidad"
   },
   {
+   "id": "rapida-reaccion-policia-nacional-permitio-recuperar-dinero-hurtado-capturar-dos-hombres-en",
+   "titulo": "Rápida reacción de la Policía Nacional permitió recuperar dinero hurtado y capturar a dos hombres en Palmira",
+   "lugar": "Palmira",
+   "publicado": "2026-12-26T21:45:46.000Z",
+   "resumen": "En desarrollo de las acciones operativas y preventivas para proteger el patrimonio económico de los ciudadanos y fortalecer la seguridad, la…",
+   "enlace": "https://www.policia.gov.co/noticia/rapida-reaccion-policia-nacional-permitio-recuperar-dinero-hurtado-capturar-dos-hombres-en"
+  },
+  {
+   "id": "policia-nacional-fortalece-seguridad-turistica-para-disfrutar-del-valle-del-cauca-en-esta",
+   "titulo": "Policía Nacional fortalece la seguridad turística para disfrutar del Valle del Cauca en esta temporada navideña",
+   "lugar": "Guadalajara de Buga",
+   "publicado": "2026-12-26T21:42:49.000Z",
+   "resumen": "Con el propósito de brindar seguridad, orientación y acompañamiento a quienes disfrutan de los atractivos turísticos de la región, la Policía…",
+   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-fortalece-seguridad-turistica-para-disfrutar-del-valle-del-cauca-en-esta"
+  },
+  {
    "id": "navidad-en-monteria-deja-una-reduccion-del-157-en-requerimientos-policiales-del-455-en",
    "titulo": "Navidad en Montería deja una reducción del 15,7 % en requerimientos policiales y del 45,5 % en siniestros viales",
    "lugar": "Montería",
@@ -50,6 +106,14 @@
    "publicado": "2026-12-25T17:31:17.000Z",
    "resumen": "Montería, Córdoba. Con el propósito de proteger la vida, prevenir el delito y brindar mayor tranquilidad a las familias durante…",
    "enlace": "https://www.policia.gov.co/noticia/policia-nacional-refuerza-su-presencia-en-las-calles-monteria-para-brindar-una-navidad"
+  },
+  {
+   "id": "policia-nacional-desarticulo-los-geckos-fortalecio-proteccion-ninos-ninas-adolescentes",
+   "titulo": "Policía Nacional desarticuló a \"Los Geckos\" y fortaleció la protección de niños, niñas y adolescentes frente al tráfico de estupefacientes en Huila",
+   "lugar": "Garzón",
+   "publicado": "2026-12-24T21:38:36.000Z",
+   "resumen": "En desarrollo de las acciones operativas y de investigación orientadas a proteger a la ciudadanía y contrarrestar el tráfico local de…",
+   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-desarticulo-los-geckos-fortalecio-proteccion-ninos-ninas-adolescentes"
   },
   {
    "id": "policia-nacional-protege-las-familias-barranquilla-con-innovadora-campana-para-celebrar-sin",
@@ -178,70 +242,6 @@
    "publicado": "2026-12-22T22:15:14.000Z",
    "resumen": "Villavicencio, Meta. En desarrollo de las actividades de prevención, registro y control, la Policía Nacional, adscritos al…",
    "enlace": "https://www.policia.gov.co/noticia/en-controles-preventivos-policia-capturo-un-hombre-por-porte-ilegal-arma-fuego-en"
-  },
-  {
-   "id": "hallazgo-e-incautacion-estupefacientes-en-modalidad-encomienda",
-   "titulo": "Hallazgo e incautación de estupefacientes en modalidad de encomienda",
-   "lugar": "Sincelejo",
-   "publicado": "2026-12-22T21:57:42.000Z",
-   "resumen": "Sincelejo. La Policía Nacional en el departamento de Sucre continúa fortaleciendo las acciones de prevención y control contra el…",
-   "enlace": "https://www.policia.gov.co/noticia/hallazgo-e-incautacion-estupefacientes-en-modalidad-encomienda"
-  },
-  {
-   "id": "15-anos-gratitud-colombia-reconoce-con-miles-mensajes-entrega-sus-soldados-policias",
-   "titulo": "15 años de gratitud: Colombia reconoce con miles de mensajes la entrega de sus soldados y policías",
-   "lugar": "Bogotá",
-   "publicado": "2026-12-22T21:28:47.000Z",
-   "resumen": "En una muestra de cariño, admiración y reconocimiento a quienes dedican su vida a proteger a los colombianos, la iniciativa \"Te llevo en mi…",
-   "enlace": "https://www.policia.gov.co/noticia/15-anos-gratitud-colombia-reconoce-con-miles-mensajes-entrega-sus-soldados-policias"
-  },
-  {
-   "id": "policia-nacional-refuerza-proteccion-los-ninos-ninas-frente-al-uso-polvora-en-bahia-solano",
-   "titulo": "Policía Nacional refuerza la protección de los niños y niñas frente al uso de pólvora en Bahía Solano",
-   "lugar": "Bahía Solano",
-   "publicado": "2026-12-22T20:28:09.000Z",
-   "resumen": "En el marco del Plan Navidad Segura, la Policía Nacional continúa fortaleciendo las acciones de prevención y control para proteger la vida y…",
-   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-refuerza-proteccion-los-ninos-ninas-frente-al-uso-polvora-en-bahia-solano"
-  },
-  {
-   "id": "policia-nacional-fortalece-seguridad-convivencia-en-manizales-villamaria-con-expulsion-13",
-   "titulo": "Policía Nacional fortalece la seguridad y la convivencia en Manizales y Villamaría con la expulsión de 13 ciudadanos extranjeros",
-   "lugar": "Manizales",
-   "publicado": "2026-12-22T20:23:04.000Z",
-   "resumen": "Como parte de las estrategias para fortalecer la seguridad, proteger la tranquilidad de las comunidades y promover el cumplimiento de la ley, la…",
-   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-fortalece-seguridad-convivencia-en-manizales-villamaria-con-expulsion-13"
-  },
-  {
-   "id": "mas-55000-articulos-contrabando-fueron-retirados-del-comercio-ilegal-en-cartagena",
-   "titulo": "Más de 55.000 artículos de contrabando fueron retirados del comercio ilegal en Cartagena",
-   "lugar": "Cartagena",
-   "publicado": "2026-12-22T16:12:56.000Z",
-   "resumen": "La Policía Nacional, a través de la Dirección de Gestión de Policía Fiscal y Aduanera, logró un importante resultado en la lucha contra el…",
-   "enlace": "https://www.policia.gov.co/noticia/mas-55000-articulos-contrabando-fueron-retirados-del-comercio-ilegal-en-cartagena"
-  },
-  {
-   "id": "rapida-reaccion-policia-nacional-permitio-capturar-presunto-agresor-un-guarda-seguridad-en",
-   "titulo": "Rápida reacción de la Policía Nacional permitió capturar a presunto agresor de un guarda de seguridad en Cali",
-   "lugar": "Cali",
-   "publicado": "2026-12-22T15:59:24.000Z",
-   "resumen": "La solidaridad ciudadana y la oportuna reacción de la Policía Nacional fueron fundamentales para controlar una situación de violencia registrada…",
-   "enlace": "https://www.policia.gov.co/noticia/rapida-reaccion-policia-nacional-permitio-capturar-presunto-agresor-un-guarda-seguridad-en"
-  },
-  {
-   "id": "cayo-alias-winny-pooh-senalado-cabecilla-un-grupo-armado-ilegal",
-   "titulo": "Cayó alias “Winny Pooh”, señalado cabecilla de un grupo armado ilegal",
-   "lugar": "Soacha",
-   "publicado": "2026-12-22T15:50:58.000Z",
-   "resumen": "En un importante resultado operacional contra las estructuras criminales, la Policía Nacional, a través de la Seccional de Investigación Criminal…",
-   "enlace": "https://www.policia.gov.co/noticia/cayo-alias-winny-pooh-senalado-cabecilla-un-grupo-armado-ilegal"
-  },
-  {
-   "id": "barranquilla-contara-con-100-policias-especializados-para-fortalecer-seguridad-lucha-contra",
-   "titulo": "Barranquilla contará con 100 policías especializados para fortalecer la seguridad y la lucha contra el crimen",
-   "lugar": "Barranquilla",
-   "publicado": "2026-12-22T14:32:39.000Z",
-   "resumen": "Con el propósito de fortalecer la seguridad, proteger la tranquilidad de las familias y avanzar en la lucha contra las organizaciones criminales,…",
-   "enlace": "https://www.policia.gov.co/noticia/barranquilla-contara-con-100-policias-especializados-para-fortalecer-seguridad-lucha-contra"
   }
  ]
 }
