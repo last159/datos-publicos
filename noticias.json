@@ -1,7 +1,7 @@
 {
  "fuente": "Policía Nacional de Colombia",
  "url": "https://www.policia.gov.co/noticias",
- "descargado": "2026-12-29T04:42:27.867201Z",
+ "descargado": "2026-12-30T03:34:38.197627Z",
  "noticias": [
   {
    "id": "policia-nacional-protege-economia-nacional-con-aprehension-mercancia-avaluada-en-mas-5900",
@@ -90,6 +90,30 @@
    "publicado": "2026-12-26T21:42:49.000Z",
    "resumen": "Con el propósito de brindar seguridad, orientación y acompañamiento a quienes disfrutan de los atractivos turísticos de la región, la Policía…",
    "enlace": "https://www.policia.gov.co/noticia/policia-nacional-fortalece-seguridad-turistica-para-disfrutar-del-valle-del-cauca-en-esta"
+  },
+  {
+   "id": "en-plena-nochebuena-capturamos-un-hombre-con-un-revolver-mas-3900-dosis-cocaina-en",
+   "titulo": "en plena nochebuena, capturamos a un hombre con un revólver y más de 3.900 dosis de cocaína en el suroccidente de barranquilla",
+   "lugar": "Barranquilla",
+   "publicado": "2026-12-26T20:29:32.000Z",
+   "resumen": "En desarrollo de los diferentes planes operativos y de prevención desplegados durante la Nochebuena, la Policía Nacional logró la captura en…",
+   "enlace": "https://www.policia.gov.co/noticia/en-plena-nochebuena-capturamos-un-hombre-con-un-revolver-mas-3900-dosis-cocaina-en"
+  },
+  {
+   "id": "axel-heroe-cuatro-patas-que-fortalece-lucha-contra-narcotrafico-en-manizales-0",
+   "titulo": "Axel, el héroe de cuatro patas que fortalece la lucha contra el narcotráfico en Manizales",
+   "lugar": "Manizales",
+   "publicado": "2026-12-26T15:55:46.000Z",
+   "resumen": "En el marco de las acciones permanentes para fortalecer la seguridad y combatir el tráfico de estupefacientes, la Policía Nacional a través del…",
+   "enlace": "https://www.policia.gov.co/noticia/axel-heroe-cuatro-patas-que-fortalece-lucha-contra-narcotrafico-en-manizales-0"
+  },
+  {
+   "id": "policia-capturo-un-hombre-por-presunto-homicidio-su-padrastro",
+   "titulo": "Policía capturó a un hombre por el presunto homicidio de su padrastro",
+   "lugar": "Manizales",
+   "publicado": "2026-12-26T15:52:53.000Z",
+   "resumen": "La oportuna reacción de las patrullas de vigilancia de la Policía Nacional en Manizales permitió la captura en flagrancia de un hombre, señalado…",
+   "enlace": "https://www.policia.gov.co/noticia/policia-capturo-un-hombre-por-presunto-homicidio-su-padrastro"
   },
   {
    "id": "navidad-en-monteria-deja-una-reduccion-del-157-en-requerimientos-policiales-del-455-en",
@@ -218,30 +242,6 @@
    "publicado": "2026-12-22T22:48:40.000Z",
    "resumen": "La Policía Nacional ya tiene listos los dispositivos de seguridad para la versión Nro.",
    "enlace": "https://www.policia.gov.co/noticia/policia-nacional-presenta-estrategia-seguridad-para-feria-cali-en-su-version-ndeg-69"
-  },
-  {
-   "id": "policia-nacional-capturo-en-flagrancia-un-hombre-por-delito-homicidio-en-tame-arauca",
-   "titulo": "Policía Nacional capturó en flagrancia a un hombre por el delito de homicidio en Tame, Arauca",
-   "lugar": "Tame",
-   "publicado": "2026-12-22T22:36:48.000Z",
-   "resumen": "Arauca.",
-   "enlace": "https://www.policia.gov.co/noticia/policia-nacional-capturo-en-flagrancia-un-hombre-por-delito-homicidio-en-tame-arauca"
-  },
-  {
-   "id": "policia-capturo-un-hombre-recupero-motocicleta-hurtada-en-barrio-las-granjas-neiva",
-   "titulo": "Policía capturó a un hombre y recuperó motocicleta hurtada en el barrio Las Granjas de Neiva",
-   "lugar": "Neiva",
-   "publicado": "2026-12-22T22:30:16.000Z",
-   "resumen": "Neiva - Huila.",
-   "enlace": "https://www.policia.gov.co/noticia/policia-capturo-un-hombre-recupero-motocicleta-hurtada-en-barrio-las-granjas-neiva"
-  },
-  {
-   "id": "en-controles-preventivos-policia-capturo-un-hombre-por-porte-ilegal-arma-fuego-en",
-   "titulo": "En controles preventivos, la Policía capturó a un hombre por porte ilegal de arma de fuego en Villavicencio",
-   "lugar": "Villavicencio",
-   "publicado": "2026-12-22T22:15:14.000Z",
-   "resumen": "Villavicencio, Meta. En desarrollo de las actividades de prevención, registro y control, la Policía Nacional, adscritos al…",
-   "enlace": "https://www.policia.gov.co/noticia/en-controles-preventivos-policia-capturo-un-hombre-por-porte-ilegal-arma-fuego-en"
   }
  ]
 }
